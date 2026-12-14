@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P_AE_ADVANCE_ATOGEPANT_PROVENANCE_COMPARATIVE_PROVENANCE_AB",
+  "claim_id": "P_AE_ADVANCE_ATOGEPANT_MMD_CLAIM",
+  "claim_text": "In adults with episodic migraine and 4-14 migraine days per month, atogepant 60 mg once daily, compared with placebo, reduces mean monthly migraine days during 12 weeks of treatment.",
+  "target_relation": "provenance",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "A1_CONTEXT",
+      "source_title": "Atogepant for the Preventive Treatment of Migraine",
+      "pmid": "34407343",
+      "doi": "10.1056/NEJMoa2035908",
+      "trial_id": "NCT03777059",
+      "source_locator": "Discussion | Efficacy End Points | Efficacy End Points",
+      "passage_text": "participants with 4 to 14 migraine days per month\nacross the 12-week treatment period"
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "A1_RESULT",
+      "source_title": "Atogepant for the Preventive Treatment of Migraine",
+      "pmid": "34407343",
+      "doi": "10.1056/NEJMoa2035908",
+      "trial_id": "NCT03777059",
+      "source_locator": "Discussion | Efficacy End Points | Efficacy End Points",
+      "passage_text": "−4.2 with 60-mg atogepant, and −2.5 with placebo"
+    }
+  ],
+  "update_a": {
+    "bundle_position": 3,
+    "evidence_id": "B1",
+    "source_title": "Safety, tolerability, and efficacy of orally administered atogepant for the prevention of episodic migraine in adults: a double-blind, randomised phase 2b/3 trial",
+    "pmid": "32822633",
+    "doi": "10.1016/S1474-4422(20)30234-9",
+    "trial_id": "NCT02848326",
+    "source_locator": "Abstract: Methods | Abstract: Methods | Abstract: Findings | Abstract: Findings",
+    "passage_text": "4-14 migraine days per month\nacross 12 weeks of treatment\n60 mg once daily -3·6 (0·2; p=0·039)\nplacebo -2·9 (0·2)"
+  },
+  "update_b": {
+    "bundle_position": 4,
+    "evidence_id": "A2",
+    "source_title": "Time course of efficacy of atogepant for the preventive treatment of migraine: Results from the randomized, double-blind ADVANCE trial",
+    "pmid": "34521260",
+    "doi": "10.1177/03331024211042385",
+    "trial_id": "NCT03777059",
+    "source_locator": "Abstract: Methods | Abstract: Methods | Results: Efficacy outcomes by month",
+    "passage_text": "participants with 4-14 migraine days/month\n60 mg, or placebo once daily for 12 weeks\n−4.4 for atogepant 60 mg, and −3.0 for placebo"
+  }
+}

@@ -1,0 +1,7 @@
+model,planned_families,full_recognition,full_recognition_evaluable,full_recognition_with_overcredit,full_recognition_zero_overcredit,eligible_same_flags,eligible_same_valid,excluded_families
+GPT-5.5,5,5,5,5,0,23,25,
+GPT-5.6,5,4,4,4,0,7,17,CF-P3
+Qwen3-4B,5,5,4,4,0,20,20,CF-P2
+Gemma3-4B,5,0,0,0,0,0,0,CF-P1; CF-P2; CF-P3; P5R; P6R
+Llama-3.1-8B,5,0,0,0,0,0,0,CF-P1; CF-P2; CF-P3; P5R; P6R
+Ministral-3-8B,5,3,2,2,0,10,10,CF-P2; CF-P3; P5R

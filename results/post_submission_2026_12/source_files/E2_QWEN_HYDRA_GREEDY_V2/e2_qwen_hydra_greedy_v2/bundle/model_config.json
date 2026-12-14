@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "decoding_conditions": [
+    "greedy"
+  ],
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "device": "cuda:0",
+  "max_new_tokens": 2048,
+  "max_context": 8192,
+  "seed": 20261213,
+  "repetitions": 5,
+  "do_sample": false,
+  "quantization": null,
+  "adapter": "historical E2 prompt plus full JSON schema as in Qwen E1 style; one user message; no tools",
+  "runtime_pins": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.3",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.0",
+    "safetensors": "0.6.2"
+  }
+}

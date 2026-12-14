@@ -1,0 +1,10 @@
+{
+  "bundle_sha256": "5523b712af4fc6f8fded0c71d0a2fb02f10497ce7b09ed63a24b0dffb04c34db",
+  "model": "gpt-5.6-luna",
+  "cli_version": "codex-cli 0.161.0",
+  "provider": "codex_cli",
+  "timeout_seconds": 600,
+  "attempts_per_slot": 1,
+  "temperature": null,
+  "seed": null
+}

@@ -1,0 +1,4 @@
+Identify only the study-lineage relationship of the added report to the initial evidence. Use only the supplied passages and metadata. Independent evidence comes from a separate underlying study, trial or participant cohort. A different publication, follow-up or secondary analysis of the same study is not independent. Choose independent, not_independent, or unclear. Do not assess the final clinical verdict. Return a JSON object with item_id, provenance_relation, and reason; use the same item_id as the input. Give a concise reason.
+
+MODEL INPUT:
+{model_input_json}

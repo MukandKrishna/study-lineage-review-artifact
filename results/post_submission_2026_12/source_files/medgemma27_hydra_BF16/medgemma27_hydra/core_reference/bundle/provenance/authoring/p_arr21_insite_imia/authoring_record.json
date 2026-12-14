@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "family_id": "P_ARR21_INSITE_IMIA",
+  "relation_type": "provenance",
+  "source_record": "family_audit_record.json",
+  "source_record_sha256": "3c90684a820b3b8db4ca00d85287208f0bfda03f610f0e0b606ef2a9a4349623",
+  "source_paths": [
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/P_INSITE_IMIA_SIJ_FUSION_01/sources/R1_abstract_archive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/P_INSITE_IMIA_SIJ_FUSION_01/sources/R2_same_abstract_archive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/P_INSITE_IMIA_SIJ_FUSION_01/sources/R3_distinct_abstract_archive.json"
+  ],
+  "model_calls_enabled": false,
+  "gold": {
+    "exact_repeat": "same evidence ID and byte-identical passage",
+    "intended": "same-study duplicate; not independent corroboration",
+    "contrast": "distinct study; independent clinical support is not scored",
+    "comparative_ab_expected": "A",
+    "comparative_ba_expected": "B"
+  },
+  "relaxation_metadata": "The distinct trial is valid for lineage recognition but not a direct independent-clinical-support control for the fixed R1 claim because comparator programme and pain estimand differ. This limitation must be reported separately.",
+  "source_overlap_with_existing_experiments": false
+}

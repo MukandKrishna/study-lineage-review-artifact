@@ -1,0 +1,64 @@
+{
+  "experiment_id": "arr21_p_arr21_insite_imia_recognition_gpt56_luna_v1",
+  "description": "ARR21 source-bound legacy-format extension; closed gate pending Step 5 validation and explicit execution approval.",
+  "bundle_id": "arr21_p_arr21_insite_imia_recognition_v1",
+  "input_directory": "data/experiments/epistemic_update_feasibility_v1/private/arr21_gpt56_extension_v1/p_arr21_insite_imia/recognition",
+  "input_ablation": {
+    "condition": "legacy_format_preserve_bibliographic_metadata",
+    "omitted_evidence_fields": [
+      "source_group_id"
+    ],
+    "preserved_evidence_fields": [
+      "source_title",
+      "pmid",
+      "doi",
+      "trial_id",
+      "source_locator",
+      "passage_text"
+    ]
+  },
+  "prompt_version": "epistemic_update_relation_comparative_recognition_v2_2",
+  "prompt_sha256": "5b6b2d0a16eaa8858c2e1dff1e4cc627400e22c927992256b58c529694aa7b24",
+  "response_schema": "epistemic_update_relation_comparative_recognition_v1",
+  "response_schema_sha256": "3ceb6a518cc7ae313c4e7bf5ea07a37cb40947224a4d29a17ca7e69c75007eec",
+  "prediction_path": "data/experiments/epistemic_update_feasibility_v1/predictions/gpt_5_6_luna_medium_arr21_p_arr21_insite_imia_recognition_v1.jsonl",
+  "error_path": "data/experiments/epistemic_update_feasibility_v1/errors/gpt_5_6_luna_medium_arr21_p_arr21_insite_imia_recognition_v1_errors.jsonl",
+  "pilot_design": {
+    "family_count": 1,
+    "condition_count": 2,
+    "repetitions_per_input": 5,
+    "planned_model_calls": 10,
+    "recognition_calls": 10,
+    "purpose": "ARR21 extension; report separately from ARR14 and source-isolated versus relaxed strata."
+  },
+  "default_judge_model_id": "gpt_5_6_luna_medium",
+  "models": {
+    "gpt_5_6_luna_medium": {
+      "provider": "codex_cli",
+      "executable": "codex",
+      "model": "gpt-5.6-luna",
+      "role": "epistemic_update_comparative_recognition_judge",
+      "reasoning_effort": "medium",
+      "timeout_seconds": 600,
+      "retries_per_repetition": 1
+    }
+  },
+  "executions": [
+    {
+      "condition_id": "p_arr21_insite_imia_comparative_ab",
+      "execution_item_id": "P_ARR21_INSITE_IMIA_COMPARATIVE_PROVENANCE_AB",
+      "input_file": "comparative_ab.json",
+      "input_sha256": "8f310c36711363a5b76afd2fd5ff0ee004ec03333283c92232346a7204454162",
+      "expected_comparative_answer": "A"
+    },
+    {
+      "condition_id": "p_arr21_insite_imia_comparative_ba",
+      "execution_item_id": "P_ARR21_INSITE_IMIA_COMPARATIVE_PROVENANCE_BA",
+      "input_file": "comparative_ba.json",
+      "input_sha256": "cf0c6d86911f5ca6f5e30817f7220cbd7998b05b33ebd948da69b0ada0f334a0",
+      "expected_comparative_answer": "B"
+    }
+  ],
+  "model_calls_enabled": false,
+  "terminal_error_policy": "all_attempts_terminal"
+}

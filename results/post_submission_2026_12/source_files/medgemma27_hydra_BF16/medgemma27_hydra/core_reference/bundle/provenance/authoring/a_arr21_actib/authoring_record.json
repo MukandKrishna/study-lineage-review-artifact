@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "family_id": "A_ARR21_ACTIB",
+  "relation_type": "applicability",
+  "source_record": "family_audit_record.json",
+  "source_record_sha256": "eb4ccc8fadfab571ae36865c9aa72407fd3d358c7a54df5fe4db5198d8d3eaac",
+  "source_paths": [
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/A_ACTIB_TELEPHONE_CBT_01/sources/R1_primary_archive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/A_ACTIB_TELEPHONE_CBT_01/sources/R2_full_report_archive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/A_ACTIB_TELEPHONE_CBT_01/sources/R2_full_report_archive.json"
+  ],
+  "model_calls_enabled": false,
+  "gold": {
+    "exact_repeat": "same evidence ID and byte-identical passage",
+    "intended": "same-trial applicable WSAS evidence; not independent",
+    "contrast": "same-trial positive PEQ evidence; out of scope for WSAS",
+    "comparative_ab_expected": "A",
+    "comparative_ba_expected": "B"
+  },
+  "relaxation_metadata": "The previously considered 24-month follow-up is not used. Both selected update anchors are 12-month results in the full same-trial report.",
+  "source_overlap_with_existing_experiments": false
+}

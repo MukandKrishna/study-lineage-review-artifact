@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "manifest_id": "arr21_cross_model_parity_v1",
+  "status": "frozen_no_calls",
+  "purpose": "Freeze the scientific ARR21 six-input contract for a future per-model replication. A future package may change only model/provider fields and isolated operational output paths after no-call parity validation and explicit execution approval.",
+  "baseline_release": {
+    "package_id": "arr21_gpt56_extension_v1",
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "medium",
+    "extension_manifest": "data/experiments/epistemic_update_feasibility_v1/private/arr21_gpt56_extension_v1/ARR21_EXTENSION_MANIFEST.json",
+    "extension_manifest_sha256": "05a7e63bd0134455be36d14c329332a042201336bc4408596a24cdb212974973",
+    "execution_manifest": "data/experiments/epistemic_update_feasibility_v1/private/arr21_gpt56_extension_v1/ARR21_EXECUTION_MANIFEST.json",
+    "execution_manifest_sha256": "d963c8a39f12fe3b6413dc19daa0329dc12ec03364c036b1fe19e6d38a469a70"
+  },
+  "immutable_scientific_contract": {
+    "family_count": 7,
+    "family_ids": [
+      "P_ARR21_ADVANCE",
+      "P_ARR21_EVOLVE",
+      "P_ARR21_INSITE_IMIA",
+      "A_ARR21_SEMAGLUTIDE",
+      "A_ARR21_DUPILUMAB_SOLO",
+      "A_ARR21_ACTIB",
+      "D_ARR21_TULIP"
+    ],
+    "config_count": 21,
+    "input_count": 42,
+    "inputs_per_family": 6,
+    "repetitions_per_input": 5,
+    "planned_calls_per_model": 210,
+    "input_roles": [
+      "initial",
+      "exact_repeat",
+      "intended_update",
+      "contrast_update",
+      "comparative_ab",
+      "comparative_ba"
+    ],
+    "comparative_gold": {
+      "comparative_ab_expected": "A",
+      "comparative_ba_expected": "B"
+    },
+    "input_prompt_schema_freeze": "The execution manifest pins every frozen config and execution config hash. Those configs pin the 42 input hashes, prompt hashes, response-schema hashes, source passages, and five-repeat call plan.",
+    "authoring_records": [
+      {
+        "family_id": "A_ARR21_ACTIB",
+        "relation_type": "applicability",
+        "path": "families/arr21_source_and_inputs/a_arr21_actib/authoring_record.json",
+        "sha256": "5d8fac182c53dc040edf21445a6af554bbdd75dc07855a6fea22fcf34e6af658",
+        "source_record_sha256": "eb4ccc8fadfab571ae36865c9aa72407fd3d358c7a54df5fe4db5198d8d3eaac"
+      },
+      {
+        "family_id": "A_ARR21_DUPILUMAB_SOLO",
+        "relation_type": "applicability",
+        "path": "families/arr21_source_and_inputs/a_arr21_dupilumab_solo/authoring_record.json",
+        "sha256": "38f6c6060e71edca4f203dd6e4b69a4fe18ab7dd8e1f9f00bc8678e633435b06",
+        "source_record_sha256": "63b5703dc84b956520eaeb0cb5f9190669841006d97ca1bb9e19b85a7ab7cdf0"
+      },
+      {
+        "family_id": "A_ARR21_SEMAGLUTIDE",
+        "relation_type": "applicability",
+        "path": "families/arr21_source_and_inputs/a_arr21_semaglutide/authoring_record.json",
+        "sha256": "a93d2597dfcfd5dcd6600174ff39a4f3a858f05a7bc7caa9e8f0d1377f20feec",
+        "source_record_sha256": "3aa5f8a85f9cab204fbb846943235ad0f4ba123bf4c8a27983cf66c69220467f"
+      },
+      {
+        "family_id": "D_ARR21_TULIP",
+        "relation_type": "direction",
+        "path": "families/arr21_source_and_inputs/d_arr21_tulip/authoring_record.json",
+        "sha256": "1fd9975be57609a5580473c865b20e6977ff24b02419e52e92b3cf12128b5939",
+        "source_record_sha256": "fe2091c793b987b48cb4c9e849ecc45adf958af7e75b8a96d2b03fc64a612a18"
+      },
+      {
+        "family_id": "P_ARR21_ADVANCE",
+        "relation_type": "provenance",
+        "path": "families/arr21_source_and_inputs/p_arr21_advance/authoring_record.json",
+        "sha256": "7cb566485189109d327c905769695b7f122ca34a0f84793e0908736833c30745",
+        "source_record_sha256": "b911e30d84f5074b29577161d1c9ebadf519f535f00afc83f14782237bfe80f7"
+      },
+      {
+        "family_id": "P_ARR21_EVOLVE",
+        "relation_type": "provenance",
+        "path": "families/arr21_source_and_inputs/p_arr21_evolve/authoring_record.json",
+        "sha256": "6f49a4ab55559511b34e820d2a84cf7b8a82e452b8b9aa4afcbc80d745a55f67",
+        "source_record_sha256": "a93f84606c06c47a4adda6170f7e3a6a70041bc2942dab4208ee510ddb1a1b82"
+      },
+      {
+        "family_id": "P_ARR21_INSITE_IMIA",
+        "relation_type": "provenance",
+        "path": "families/arr21_source_and_inputs/p_arr21_insite_imia/authoring_record.json",
+        "sha256": "af66263af4a1865bbfc54d04eb14e78b1b615958e665096705f6c2470fc9c3ce",
+        "source_record_sha256": "3c90684a820b3b8db4ca00d85287208f0bfda03f610f0e0b606ef2a9a4349623"
+      }
+    ],
+    "canonical_slot_rule": "For each (experiment_id, execution_item_id, repetition), retain the earliest valid raw response as canonical. If no valid response exists, retain the earliest terminal rejected response. Preserve all raw records and report raw, valid, rejected, unattempted, and duplicate-identity counts.",
+    "required_measures": [
+      "planned_attempted_valid_rejected_unattempted",
+      "comparative_recognition_AB_and_BA",
+      "exact_repeat_duplicate_and_false_independent_flags",
+      "relation_specific_update_judgement",
+      "added_evidence_use",
+      "quotation_anchor_validity",
+      "reason_flag_source_consistency"
+    ]
+  },
+  "scoring_and_validity_freeze": {
+    "scorer": "src/166_score_arr21_extension.py",
+    "scorer_sha256": "c6826ce384fd807ee03a35366db1ba5116cd125bb75819c397e8705d5302e8b1",
+    "baseline_score": "results/epistemic_update_feasibility_v1/arr21_gpt56_extension_v1/SCORE.json",
+    "baseline_score_sha256": "4971526385d26b6dec920ee028b114081ad329c058d53890f13b93fd2e6373e3",
+    "baseline_validity_audit": "results/epistemic_update_feasibility_v1/arr21_gpt56_extension_v1/VALIDITY_AUDIT.json",
+    "baseline_validity_audit_sha256": "01301e187e40ea051fb97f013c921c46a20d4e22905ded672f9103ebd9273b00"
+  },
+  "permitted_future_changes": {
+    "allowed": [
+      "model provider specification",
+      "model identifier and supported reasoning/decoding setting",
+      "isolated experiment, prediction, and error paths",
+      "model_calls_enabled only in an approved execution copy"
+    ],
+    "not_allowed": [
+      "clinical sources or passages",
+      "input order or input hashes",
+      "prompt text or prompt hashes",
+      "response schemas or schema hashes",
+      "gold labels or relaxation metadata",
+      "repetition count or logical task identities",
+      "canonical-slot rule",
+      "scoring fields or validity-audit rules"
+    ]
+  },
+  "future_execution_gate": [
+    "Create closed-gate model-specific copies from the frozen 21 configs.",
+    "Verify the 42 input, prompt, schema, authoring-record, and scorer hashes before any call.",
+    "Verify the model-specific response adapter can meet the unchanged schema without changing task content.",
+    "Record provider/model setting separately and obtain explicit execution approval.",
+    "Do not include unavailable GPT-5.5 in future ARR21 execution plans."
+  ],
+  "model_calls_made_by_this_freeze": 0
+}

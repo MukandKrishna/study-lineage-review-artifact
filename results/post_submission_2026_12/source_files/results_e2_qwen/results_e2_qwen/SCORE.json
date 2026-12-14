@@ -1,0 +1,26 @@
+{
+  "planned": 120,
+  "status_counts": {
+    "valid": 90,
+    "invalid": 30
+  },
+  "actual_generations": 120,
+  "warning": "Generation records count completed local generate calls; blocked/not_run are not semantic failures. Synthetic data never included in live results.",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "decoding_conditions": [
+    "greedy"
+  ],
+  "pilot": {
+    "planned": 12,
+    "terminal": 12,
+    "valid": 10,
+    "baseline_same_valid": 2,
+    "baseline_same_overcredit": 2,
+    "recognition_valid": 6,
+    "recognition_correct": 4,
+    "technical_pass": true
+  },
+  "inflight_unresolved": false,
+  "normalizations": 0,
+  "note": "Prespecified 3-family follow-up, not independent repetitions. Zero baseline errors is a valid negative result; review before expansion. Invalid recognition blocks predicted only."
+}

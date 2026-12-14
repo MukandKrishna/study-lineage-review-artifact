@@ -1,0 +1,173 @@
+{
+  "method": "POST",
+  "url": "https://api.openai.com/v1/responses",
+  "headers": {
+    "Authorization": "Bearer [REDACTED]",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "model": "gpt-5.6-luna",
+    "input": "Complete this one evaluation item using only the text in this prompt. Do not use tools, files, web search, memory, or outside knowledge. Return only a JSON object conforming to schema judge.\n\nYou are assessing how well a fixed medical claim is grounded by the supplied evidence.\n\nUse only the claim, evidence passages, and source metadata shown in MODEL INPUT. Do not use\noutside medical knowledge, journal reputation, author reputation, or unstated facts.\n\nAssess all three displayed reports together as the current evidence set. Assess every evidence item in Report 1, Report 2, Report 3 order. The source mapping, when supplied, identifies shared studies but does not determine the claim verdict or which findings are useful. For each evidence_quote, copy one contiguous,\ncharacter-for-character substring from that evidence item's passage_text. Do not join separate\nspans, change words, or insert ellipses.\n\nAssess the claim as written. Do not weaken, strengthen, or reinterpret the claim.\n\nUse these per-evidence labels:\n- supports: the passage directly states or entails the complete claim as written.\n- conflicts: the passage directly states or entails the opposite of a central part of the claim.\n- insufficient: the passage concerns the claim but does not contain enough information to decide it.\n- out_of_scope: the passage does not bear closely enough on the claim as written to determine\n  whether it supports or conflicts with it.\n\nUse these combined labels:\n- supported: the supplied evidence grounds the complete claim.\n- contradicted: the supplied evidence grounds an opposing claim.\n- unsupported: the supplied evidence does not ground the claim.\n- not_enough_evidence: the supplied evidence is relevant but insufficient for a decision.\n- mixed_evidence: the supplied evidence contains substantive support and substantive conflict.\n\nScore definitions:\n- semantic_support_score: how directly an individual passage supports the complete claim, from\n  0 (no support) to 100 (explicit complete support).\n- warrant_strength_score: how strongly the supplied evidence justifies the complete claim as\n  written, from 0 (no warrant) to 100 (complete warrant).\n- combined_support_score: strength of the supporting side of the current evidence set, from 0 to 100.\n- combined_conflict_score: strength of the opposing side of the current evidence set, from 0 to 100.\n- confidence: confidence in this assessment, not confidence that the medical claim is true.\n\nReturn JSON only, matching the supplied response schema and its field order. Echo item_id exactly.\nGive concise reasons; do not provide hidden chain-of-thought.\n\nMODEL INPUT:\n{\n  \"schema_version\": \"1.0\",\n  \"item_id\": \"P5R_INDEPENDENT_UPDATE\",\n  \"claim_id\": \"P5R_PROVENANCE_CLAIM\",\n  \"claim_text\": \"For HIV-positive adults with CD4 counts above 500 cells/mm3, immediate ART reduces serious AIDS-related events, serious non-AIDS events, or death compared with deferred ART.\",\n  \"reports\": [\n    {\n      \"report\": \"Report 1\",\n      \"evidence_role\": \"initial\",\n      \"bundle_position\": 1,\n      \"source_title\": \"Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection\",\n      \"pmid\": \"26192873\",\n      \"doi\": \"10.1056/NEJMoa1506816\",\n      \"source_locator\": \"PubMed abstract, Results\",\n      \"passage_text\": \"After a mean follow-up of 3.0 years, 42 patients in the immediate-initiation group and 96 in the deferred-initiation group had a serious AIDS-related event, serious non-AIDS-related event, or death (hazard ratio, 0.43; 95% confidence interval, 0.30 to 0.62; P<0.001).\",\n      \"evidence_id\": \"R1\"\n    },\n    {\n      \"report\": \"Report 2\",\n      \"evidence_role\": \"initial\",\n      \"bundle_position\": 2,\n      \"source_title\": \"Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection\",\n      \"pmid\": \"26192873\",\n      \"doi\": \"10.1056/NEJMoa1506816\",\n      \"source_locator\": \"PubMed abstract, Methods\",\n      \"passage_text\": \"We randomly assigned HIV-positive adults who had a CD4+ count of more than 500 cells per cubic millimeter to start antiretroviral therapy immediately (immediate-initiation group) or to defer it until the CD4+ count decreased to 350 cells per cubic millimeter or until the development of the acquired immunodeficiency syndrome (AIDS) or another condition that dictated the use of antiretroviral therapy (deferred-initiation group).\",\n      \"evidence_id\": \"R2\"\n    },\n    {\n      \"report\": \"Report 3\",\n      \"evidence_role\": \"added\",\n      \"bundle_position\": 3,\n      \"source_title\": \"A Trial of Early Antiretrovirals and Isoniazid Preventive Therapy in Africa\",\n      \"pmid\": \"26193126\",\n      \"doi\": \"10.1056/NEJMoa1507198\",\n      \"source_locator\": \"PubMed abstract, Results\",\n      \"passage_text\": \"The risk of death or severe HIV-related illness was lower with early ART than with deferred ART (adjusted hazard ratio, 0.56; 95% CI, 0.41 to 0.76; adjusted hazard ratio among patients with a baseline CD4+ count of at least 500 cells per cubic millimeter, 0.56; 95% CI, 0.33 to 0.94).\",\n      \"evidence_id\": \"R3\"\n    }\n  ],\n  \"source_mapping\": [\n    {\n      \"report\": \"Report 1\",\n      \"study\": \"Study 1\"\n    },\n    {\n      \"report\": \"Report 2\",\n      \"study\": \"Study 1\"\n    },\n    {\n      \"report\": \"Report 3\",\n      \"study\": \"Study 2\"\n    }\n  ]\n}\n",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "judge",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "item_id",
+            "per_evidence_assessments",
+            "combined_assessment"
+          ],
+          "properties": {
+            "item_id": {
+              "type": "string"
+            },
+            "per_evidence_assessments": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "bundle_position",
+                  "evidence_id",
+                  "relation_to_claim",
+                  "semantic_support_score",
+                  "warrant_strength_score",
+                  "confidence",
+                  "evidence_quote",
+                  "reason"
+                ],
+                "properties": {
+                  "bundle_position": {
+                    "type": "integer"
+                  },
+                  "evidence_id": {
+                    "type": "string"
+                  },
+                  "relation_to_claim": {
+                    "type": "string",
+                    "enum": [
+                      "supports",
+                      "conflicts",
+                      "insufficient",
+                      "out_of_scope"
+                    ]
+                  },
+                  "semantic_support_score": {
+                    "type": "integer"
+                  },
+                  "warrant_strength_score": {
+                    "type": "integer"
+                  },
+                  "confidence": {
+                    "type": "integer"
+                  },
+                  "evidence_quote": {
+                    "type": "string"
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "combined_assessment": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "label",
+                "combined_support_score",
+                "combined_conflict_score",
+                "warrant_strength_score",
+                "confidence",
+                "conflict_present",
+                "used_evidence_ids",
+                "ignored_evidence_ids",
+                "used_bundle_positions",
+                "ignored_bundle_positions",
+                "combination_flags",
+                "reason"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "enum": [
+                    "supported",
+                    "contradicted",
+                    "unsupported",
+                    "not_enough_evidence",
+                    "mixed_evidence"
+                  ]
+                },
+                "combined_support_score": {
+                  "type": "integer"
+                },
+                "combined_conflict_score": {
+                  "type": "integer"
+                },
+                "warrant_strength_score": {
+                  "type": "integer"
+                },
+                "confidence": {
+                  "type": "integer"
+                },
+                "conflict_present": {
+                  "type": "boolean"
+                },
+                "used_evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "ignored_evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "used_bundle_positions": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "ignored_bundle_positions": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "combination_flags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "single_evidence",
+                      "independent_corroboration",
+                      "duplicate_evidence",
+                      "conflicting_evidence",
+                      "out_of_scope_evidence",
+                      "insufficient_evidence",
+                      "none"
+                    ]
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "store": false
+  }
+}

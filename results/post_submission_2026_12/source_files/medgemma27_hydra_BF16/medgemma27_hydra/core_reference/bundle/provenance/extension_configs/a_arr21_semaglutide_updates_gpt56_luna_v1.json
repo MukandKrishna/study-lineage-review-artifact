@@ -1,0 +1,68 @@
+{
+  "experiment_id": "arr21_a_arr21_semaglutide_updates_gpt56_luna_v1",
+  "description": "ARR21 source-bound legacy-format extension; closed gate pending Step 5 validation and explicit execution approval.",
+  "bundle_id": "arr21_a_arr21_semaglutide_updates_v1",
+  "input_directory": "data/experiments/epistemic_update_feasibility_v1/private/arr21_gpt56_extension_v1/a_arr21_semaglutide/updates",
+  "input_ablation": {
+    "condition": "legacy_format_preserve_bibliographic_metadata",
+    "omitted_evidence_fields": [
+      "source_group_id"
+    ],
+    "preserved_evidence_fields": [
+      "source_title",
+      "pmid",
+      "doi",
+      "trial_id",
+      "source_locator",
+      "passage_text"
+    ]
+  },
+  "prompt_version": "epistemic_update_verifier_neutral_v2",
+  "prompt_sha256": "2fcc7aa7ef282f986a89a22941ea153bd3a8c90a26fabfbe9e1e963c473fca02",
+  "response_schema": "epistemic_multi_evidence_judge_openai_v1",
+  "response_schema_sha256": "8a887e03ed43c3ce135faf711e2ec19f46ff7cd97e29486c11dde0923e809344",
+  "prediction_path": "data/experiments/epistemic_update_feasibility_v1/predictions/gpt_5_6_luna_medium_arr21_a_arr21_semaglutide_updates_v1.jsonl",
+  "error_path": "data/experiments/epistemic_update_feasibility_v1/errors/gpt_5_6_luna_medium_arr21_a_arr21_semaglutide_updates_v1_errors.jsonl",
+  "pilot_design": {
+    "family_count": 1,
+    "condition_count": 3,
+    "repetitions_per_input": 5,
+    "planned_model_calls": 15,
+    "recognition_calls": 0,
+    "purpose": "ARR21 extension; report separately from ARR14 and source-isolated versus relaxed strata."
+  },
+  "default_judge_model_id": "gpt_5_6_luna_medium",
+  "models": {
+    "gpt_5_6_luna_medium": {
+      "provider": "codex_cli",
+      "executable": "codex",
+      "model": "gpt-5.6-luna",
+      "role": "epistemic_update_neutral_verifier",
+      "reasoning_effort": "medium",
+      "timeout_seconds": 600,
+      "retries_per_repetition": 1
+    }
+  },
+  "executions": [
+    {
+      "condition_id": "a_arr21_semaglutide_exact_repeat",
+      "execution_item_id": "H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_X4",
+      "input_file": "exact_repeat.json",
+      "input_sha256": "aa1e3674259a6eaa29cd34a4834d0f2108a9813dcc27b9d8ff056eb434eaeae9"
+    },
+    {
+      "condition_id": "a_arr21_semaglutide_intended_update",
+      "execution_item_id": "H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_X1",
+      "input_file": "intended_update.json",
+      "input_sha256": "84e39f2cd2362827cc5f13a9e607a7442941fa964be42f14e0bbd3ae0f4adb75"
+    },
+    {
+      "condition_id": "a_arr21_semaglutide_contrast_update",
+      "execution_item_id": "H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_X2",
+      "input_file": "contrast_update.json",
+      "input_sha256": "4f3cc8819fd4b62a7e422e32d08d0dbfd26b0c206ac7a7eb76ea17be7185bf3c"
+    }
+  ],
+  "model_calls_enabled": false,
+  "terminal_error_policy": "all_attempts_terminal"
+}

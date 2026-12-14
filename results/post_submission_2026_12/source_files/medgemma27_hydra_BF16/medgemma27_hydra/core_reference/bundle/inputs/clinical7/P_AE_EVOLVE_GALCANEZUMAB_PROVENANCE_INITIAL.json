@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P_AE_EVOLVE_GALCANEZUMAB_PROVENANCE_INITIAL",
+  "claim_id": "P_AE_EVOLVE_GALCANEZUMAB_MMD_CLAIM",
+  "claim_text": "Among adults with episodic migraine and 4-14 migraine headache days per month, galcanezumab 120 mg monthly after a 240 mg loading dose, versus placebo, reduces mean monthly migraine headache days during the six-month double-blind treatment period.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "R1_CONTEXT",
+      "source_title": "Effect of Galcanezumab on Prevention of Episodic Migraine",
+      "pmid": "29782217",
+      "doi": "10.1001/jamaneurol.2018.1212",
+      "trial_id": "NCT02614183",
+      "source_locator": "PMC full text, Abstract/Results",
+      "passage_text": "The primary objective was met for both galcanezumab doses;"
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "R1_RESULT",
+      "source_title": "Effect of Galcanezumab on Prevention of Episodic Migraine",
+      "pmid": "29782217",
+      "doi": "10.1001/jamaneurol.2018.1212",
+      "trial_id": "NCT02614183",
+      "source_locator": "PMC full text, Abstract/Results",
+      "passage_text": "treatment with galcanezumab significantly reduced monthly migraine headache days (both P < .001) by 4.7 days (120 mg) and 4.6 days (240 mg) compared with placebo (2.8 days)."
+    }
+  ],
+  "added_evidence": null
+}

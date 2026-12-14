@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp_utc": "2026-11-29T18:02:02Z",
+    "logical_id": "E3_high__cf_p1_erenumab_provenance_initial__original",
+    "repetition": 1,
+    "event": "pre_response_schema_rejected",
+    "details": "Codex rejected the unsanitized verifier schema before returning a model output. The raw error remains in results/errors.jsonl and is excluded from scientific call-slot accounting."
+  },
+  {
+    "timestamp_utc": "2026-11-29T18:03Z",
+    "logical_id": "E3_high__cf_p1_erenumab_provenance_initial__original",
+    "repetition": 1,
+    "event": "post_response_validation_crash",
+    "details": "A response was returned, but the runner crashed before persistence because it failed to read the original config's source_group_id omission. No response payload was retained. The corrected repeat is separately timestamped and must not be represented as the original response."
+  }
+]

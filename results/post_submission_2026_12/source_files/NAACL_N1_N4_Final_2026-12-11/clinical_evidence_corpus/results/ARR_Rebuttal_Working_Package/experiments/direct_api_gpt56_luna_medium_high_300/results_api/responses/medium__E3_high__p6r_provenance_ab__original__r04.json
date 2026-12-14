@@ -1,0 +1,186 @@
+{
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1796624439,
+  "created_at": 1796624434,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_02ace7c54176898f016b165031ea3887d2810d82fe8f53c55b",
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+    {
+      "content": [],
+      "encrypted_content": "gAAAAABrFlA0g8xb7QjEBe1l9XFkAXsf-cfEc8TxayEYwyysKc7wfOZ-PKPcNyteOOaN9h1_qMYEsFCki6k3vzCD1y11HrlxqmHZpUPTptkYfQnub8mPuQvEq-zEVZ5qzhbbbsDbPpaKZUs5DIzlIx1l00puUvv16o1wv95vcMXnLPh2vJlmY6Q8ALoUC434Qpu6BrGoZHLAnxf-_5zzrtYD2A1eBIt2fARaZFp2U-iZwajwy-dqwwZeZ1XoDBDkbxrNseGd2cPVzwfA8mQaUSAPjLt6HvknFhvKdn3F0Yv8Vwf9xvVmc6rcrn5-Y-FzI2O5xo50z27dOSukY1E7RH0BAPgZ4I0TEk7S1CHi0_2NQ6sESxkWZa_dF3bevhXmPuDRaUnvOsuLAniJxck1I2iX-i5j0Npi0wpmPttqseuoJFgc45Avt31Ywv0vFbJDtAC9hPZkh6yV8dMEPo4NH9P9fqj4UZKemZHnz35eOmgQHuh184xPua0kW3O-pZCkfD-zn5cG8pdin_oItMJuKcZJpSSB_5kdd9Q5LseOdstAjlxr-_QCSwPtNvXu-BcRCSR4kw-31o1Hhw1bTVfT9upfZeAHLFC56TudPChrs6V7VbFPpfP9xnJ7yXpgH6jZP9kHbqTsA23MgLdtpf3ACa60VG_7pt__ZvagfVxRCpPS3zc6m82-5t42_wIQ0QunPPwGUvScXyJMKTo9TYKv7XpVDvMEmFd2PQwQa6E6ydfAJbK71imVNZ8cU8x9ixvjxjUD2o5EUJRmMd0HWvQ_6ES2HFlmYgbGUm-jVFtTxzB_R5vgQ8nld5PPvkpzYhldzpmoSLspO54NJ93i1Mj8ROyFE-xQfuq07HZnMGj-j-egPYuDbmNHifiG5z4oYmddfkb90wON14VedJpi_Pcp19GusqmzsOlL-q1VQ_FM-ZAxRJ91Q3rcQGeNVWqer1a8jdVocI05rvdZkzNqe1lDQ-kcjaQ1jqLQf0vgtF_-GJxjyW3IVmzsTCpJvt2sYVK1MaBmrdKYPaj5qANKOHPXTSCXaKgg1VQf8mEBZ7hZsf59aPtENyGLmYoExJUprkh6XIqzLU8uRDs5A8lt3BlojJ1rLOw7erWiOFJ69QpntjbRnqDMp-CAnoIiu-V4O2xD0JGhCqKOZCtGTGctn6ZW5sMlUCCw-NqkI0eYZgk94h_dy-_HeWOzVQFogrGoHxrNLVUwfkKXm9qYV8nj57q5oVohZInIY-Lc68fMPrjjV7-VaavaEUU7ANbPCf6cNHK5SWBljSqSJmfNNytFrwx0YO-a7Bcyg4YXuYoYk3I__hdNPlptZQ1Wd21WFkgUclRO3TNPStCo8nbKnGOnce2JZEO17YqiNy36jknCsXnl9eomDCvSZcZMwg27PElg5jCtNftlnthHrk7o33qHwZ4uQNnjsPrr4T6t22ZmclZiNyHtLFajlBJtpqX2sd_Dk-YVyZYimrcF_jrnNTeL0Y2p2uEvx_FXjGw5GvJ9hiH1Ua_tAdcB4f6bsPDDbFK6uXXbn4LeF-BOSomwD1tcQ3YqlSaMUM2FR_CoxIwv9qA0LAmM1s0OD7ZVFqGDGPmJhYa8oHYXRsWHBNFs0893epWkpgI1nxqjz-DZDJnwUqqXoSAc6gOO9ZMIWfWcnx0SCSjA058F2oirMX4ECg2XGlUoKfuUQhDhbYvE_O0q3MLws-RzW8wJQVGiDFwbTL9eB9JoWByF3gV0uyS2iNjH78e1khGZnDqyiPH18a8z0tLYsclOKHD0F7kJikH2gkSU0kuru7rUaMtKTxB5buGL-u9VD8gHoDW8201fi4u0X1nufB3CvZMqYXn6WaNhLTss29BZBzkDxn1FEQtOUZYteAxdLBVYmyxgveukG5DpUBbj35tzBW1_BPYI7On5zCgd68dtMV_UnDzypSfx5OXs0aTrYxQG5zrKV9k2g4lMv_Rh2N6ZZDZeErTyE21LZHBbLewlo2JBjm59XuIOKjafvVTfZYObOGpsfUM0ersC_Y0LHUBMnoriS2JXOxLd8K5j1yfiq4TToSTFV3zUOQLM9W9t0oF4rxgH2ofdZamVdz1SD6q_RlzWO7Ltu94buP2lBpuJsChy7HknQj-Ho9643VJ16t2NI05EoZarD3l3VC6VvrGMhzTP-B3pYLSY6Zz3qeMmiTTcSpQnp9MW0pH7KDhrBQxTn7hgkWsNqv3NiE_oznhBAG6oVo7krPWPw8UoSuCFdus9FkkGLxO65UFt9ZSov3aAZVGdWhp9OlE1vzLaaw8IpAOE5tfyzZUGz0axXtjISzigGbQN6SVO9omiXXHtjTyt6EWVZEevG-6BP1iZ8BrJNJc3uUcynnOmOB9mAkqgL-dldSXkcD7edsyQSZKWs5_xtVelh2yQSOftUOcC3qM79v7nm5cprP-WP4BnfRyOuFhoFF0nuNEFgzqvfa1tALWCUB4OhHWb9fYZyXvZ93vOxV52QrxcZIcof9n55wiitF0ZNxMsjxwv96dcFo8rU3lMPuBLFK633I3ckojVGRpTfOZ3k9hCqOO3tFon7iuC_eJyylUoVBEgmyk1cKM4aBuBL0S_GdcX1tpjAIervzzCUHpqnkfQw1atm1XXF11R7L4tralJLuoXFtIZwvhj2BFCqDrrZBPAy7wwC1S2M22oaPzrjirPwff55xqAj7FP7J73ScBGie55hCbNqfN4BhhvXkp7TRRuU0e_oYLCS6NW5_6Hy9KzDUY6EQoCbWW6LmAsSr0hN9eCvJFOAPc4dfH-XF_WphYGsnyPmoxZB7O-n_ifrRJt01FPyWmcPJbh5e0xXla14L6nKs24KvtIVaS76bdN6E_7jV-GfZ6Itqxo1zEnnkJnrxQd0VVzSK6DfsGVC3KAafLLOSwLGkttdVNqYsVp06PwFfNTmBMVi_D_gz54GO0fOKXrml8PobzONDrPAVeS3UTUCI78W8URAC6mS5cDp2ZX8U-Ua2pT4TkrMpsa018TQ-1WsfbbpDoKPvn--VfH1I7N6TnQ8SbEB-ppHGc-zzHPp-akEAfBoHsP2pPTa3Kk_UHnH1fho2BDdgSPvhP16BB0XHMymroiCDKCveieZK9oJVVgObKRJf_wUV4zhyfQrm-3BEb_Tk2cbKS8FRAwnNl5m43c8D1vrzUEDBkdlh4_83CjpmNoTuZSR2rijmIM7FLsnfhkAGFrDKLTCpGNuj5GiHW3MXmLdHvNAra_mYun5c8kSSKMowcNxXARj5pWuZlgohDpN2Jfj3vLGMo1wGiFCHmgcLuUyjrAYpu57t2Ygz3ou9e_RZY_6jz1zCm8Lkbjf-zYSGuw6bAJR-MhCFQdKEsFwYIb2ZfYHeK2YPBVoCKZN0B_wBJJvWN5M1iZ1DLH91hYwG0AD3SpL7d699oeWVM4qI8y2b54og4kMivrUv3xFErU8O9sGUU7p50Jkt1jFQiJEuz2JR50XkXv2vUU-WjTrDNbvCRx8Fih0ySGjb6SBBmSe6_eYgXICgQwoX4-PX3J6jCORI43ImgyoZCu-HUokJ8hepSdkqhN8WsILi8n9u4hryy9mav8kG9h3Fa2IieKoKRMgXjPlFqsZw6KsO8mzbC3hTaswmYEfEXAGrPf6NFuLCM17WM1dYq-aFhFMR63ghaPCtS_kKmqwFH209DcBJfXEHkugBDCnk8u_VRLAOAoXJpgHocMkcGwdjg1ftc6XcZWeeO6ywjVo0fEARaEAUNnji_XferykwqQPPJJoH8e05YmtrP6GMnKLQFZTKeEnsHqxh7qddsXGOH_mKkxGK1A7yJfIiml276HMXJt6Np8lqk8WuXToi-0WfbCv07Myi5Zvti4zfZYxTKmd57DFbFyv3JrfTR9wSsjD4QsJWjfgkxGBeKoOWhpZhVcHwleFcYIUCfSwnk_pGWQp-um5IF0yOBlZRCF17TSzY215OiqxteUXi_BwtdhEYhWFSMJXaRFFpnEuRn9oRCxkpKUP0nS4_zhtY6PI_o8-oMuUPzUXGsyAHCbGIwtMlVl_XSGPuiEUOoDUWFoBn_ZYx80Yev7twRFTC2Ahcyl2w9hGiqTz4cMOgz_HGtPbK1lDLszRY1Y4QhzvQ22fSuWl1phJaffFlulkyAmThBxKws6iBWC5-S6CF-P7a-R1WxebVKR7IeNuRIGFAM4Jjk8xdE3CBCCJHWpn7ShvERDQNDkA-pbuCTRUX85Opnz1YjHIETwsxParddaTjswi3HNZG3vKhsUvkMx4Fi6W3igoTFFPHTAMx5WXYzWwEfmMxNMa-4DjoxOEYD51AFYShjvzeyLAoa09SBpqsluyO843JTtrbdJWXwB6YlDaq66BHtWET19Dv9S9e6EDE51-vth2i8uQl756nqMKowzeKThLVr1ywQNTrTGfq29w8yKKbKm8RXZWpJmu0JFWX4ThKD7zoupsj3sQXdhfh6See_mP20EGXKdOsHZnsBKHTFlcABVQI_vAHbOMnyJy42r7Xfq8uwqhUcCa2MtsABPbEsdJOeDKi7l9nKi9wzB3abZY-yFQTIYoqvfOzkEz9bBN47foUGPD6XtMlCV5dqi9ga7pCUeCxaEw6NKkgvMOWZ_hbGIp6RgZ0GuwSu-OEH7bMzKSl6i_gENJGD6VCTcvS7USVDiDxakBV1zY8cVXgLKjO8DAJCr4d8Anl0DIcOyiVgw-sQNls-mRr0SXpyhBW3MIIirFGZ3pVvorBPfxy_43Xd-j4LmJO_VCwtoEAczGgVQWhdfymt2os4xC42X5jJTrtd0U7ADcUkAtJVZMEa8tVgq7J98tpdex43QzmLc8X1XtFaihXvmnGficIu0CZaMm1FdDndv_20eb-dBI5JEcfOS5QFnhH9WVrizKyIN_77APaNUzSecwOJjDmddSR38l3NTbcoPLIKqUgQVIftVWlLXB-9zs3lgDJF8qiWGb6H8CT4pwhRIQ_n4k66TA1Setx6JQsTHpCyvLKskBx2eeV5GiyMsKUcmtCLnYirahelbjR3nJg47jGWVSTAL1NggKw==",
+      "id": "rs_02ace7c54176898f016b165034a92887d2b7649c4faa9421bf",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"item_id\":\"P6R_PROVENANCE_AB\",\"target_relation\":\"provenance\",\"comparative_answer\":\"B\",\"confidence\":99,\"metadata_basis\":[\"Initial evidence source_group_id NSCLC_KEYNOTE189_NCT02578680 and trial_id NCT02578680\",\"Update A source_group_id NSCLC_KEYNOTE189_NCT02578680 and trial_id NCT02578680\",\"Update B source_group_id NSCLC_IMPOWER130_NCT02367781 and trial_id NCT02367781\",\"Update B PMID 31122901 and DOI 10.1016/S1470-2045(19)30167-6\"],\"evidence_basis\":[{\"update_label\":\"B\",\"evidence_id\":\"P6R_E3_IMPOWER130_PRIMARY_OS_PFS\",\"evidence_quote\":\"IMpower130 showed a significant and clinically meaningful improvement in overall survival and a significant improvement in progression-free survival with atezolizumab plus chemotherapy versus chemotherapy as first-line treatment of patients with stage IV non-squamous non-small-cell lung cancer and no ALK or EGFR mutations.\"}],\"reason\":\"Update B comes from the distinct IMpower130 trial and cohort, whereas Update A is a five-year report from the same KEYNOTE-189 trial as the initial evidence.\"}",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_02ace7c54176898f016b165034d9ac87d2819de45879175a07",
+      "phase": "final_answer",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "description": null,
+      "name": "comparative",
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item_id",
+          "target_relation",
+          "comparative_answer",
+          "confidence",
+          "metadata_basis",
+          "evidence_basis",
+          "reason"
+        ],
+        "properties": {
+          "item_id": {
+            "type": "string"
+          },
+          "target_relation": {
+            "type": "string",
+            "enum": [
+              "provenance",
+              "applicability",
+              "direction"
+            ]
+          },
+          "comparative_answer": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "no_meaningful_difference"
+            ]
+          },
+          "confidence": {
+            "type": "integer"
+          },
+          "metadata_basis": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_basis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "update_label",
+                "evidence_id",
+                "evidence_quote"
+              ],
+              "properties": {
+                "update_label": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                },
+                "evidence_id": {
+                  "type": "string"
+                },
+                "evidence_quote": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      },
+      "strict": true,
+      "type": "json_schema"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 1588,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 1585
+    },
+    "output_tokens": 457,
+    "output_tokens_details": {
+      "reasoning_tokens": 187
+    },
+    "total_tokens": 2045
+  },
+  "user": null,
+  "metadata": {}
+}

@@ -1,0 +1,14 @@
+{
+  "model": "gpt-5.6-luna",
+  "provider": "codex_cli",
+  "reasoning_efforts": [
+    "medium",
+    "high"
+  ],
+  "timeout_seconds": 600,
+  "attempts_per_slot": 1,
+  "repetitions": 5,
+  "temperature": null,
+  "seed": null,
+  "note": "Matches archived medium spec, except E2 task and high effort intervention. Check locally supported model slug and both efforts; no fallback."
+}

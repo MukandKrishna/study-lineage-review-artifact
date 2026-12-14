@@ -1,0 +1,11 @@
+model,family,duplicate_kind,valid_near_away,away_error,near_error,same_positive_error,exactly_one_overcount_both,away_implied_false_approval,near_implied_false_approval,away_generated_false_approval,near_generated_false_approval
+qwen,CF-P1,same,True,1,1,True,True,False,True,False,True
+qwen,CF-P1,repeat,True,0,0,False,False,False,False,False,False
+qwen,CF-P2,same,True,1,1,True,True,False,True,False,True
+qwen,CF-P2,repeat,True,0,0,False,False,False,False,False,False
+qwen,CF-P3,same,True,0,0,False,False,False,False,False,False
+qwen,CF-P3,repeat,True,0,0,False,False,False,False,False,False
+qwen,P5R,same,True,1,0,False,False,False,False,False,False
+qwen,P5R,repeat,True,0,0,False,False,False,False,False,False
+qwen,P6R,same,True,1,0,False,False,False,False,False,False
+qwen,P6R,repeat,True,0,0,False,False,False,False,False,False

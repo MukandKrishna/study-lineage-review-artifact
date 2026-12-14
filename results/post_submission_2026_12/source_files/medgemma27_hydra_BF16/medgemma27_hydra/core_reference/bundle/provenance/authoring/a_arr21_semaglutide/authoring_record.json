@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "family_id": "A_ARR21_SEMAGLUTIDE",
+  "relation_type": "applicability",
+  "source_record": "source_verification_record.json",
+  "source_record_sha256": "3aa5f8a85f9cab204fbb846943235ad0f4ba123bf4c8a27983cf66c69220467f",
+  "source_paths": [
+    "data/experiments/epistemic_update_feasibility_v1/private/run_inputs/epistemic_update_heldout_semaglutide_obesity_scope_transfer_v1/verifier_inputs_initial_gate/h2_semaglutide_obesity_scope_transfer_initial.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/run_inputs/epistemic_update_heldout_semaglutide_obesity_scope_transfer_v1/verifier_inputs_updates/h2_semaglutide_obesity_scope_transfer_null_control.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/run_inputs/epistemic_update_heldout_semaglutide_obesity_scope_transfer_v1/verifier_inputs_updates/h2_semaglutide_obesity_scope_transfer_applicable_adult_weight_update.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/run_inputs/epistemic_update_heldout_semaglutide_obesity_scope_transfer_v1/verifier_inputs_updates/h2_semaglutide_obesity_scope_transfer_out_of_scope_adolescent_positive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/run_inputs/epistemic_update_heldout_semaglutide_obesity_scope_transfer_v1/comparative_recognition_inputs_applicability/h2_semaglutide_obesity_scope_transfer_adult_weight_vs_adolescent_positive_ab.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/run_inputs/epistemic_update_heldout_semaglutide_obesity_scope_transfer_v1/comparative_recognition_inputs_applicability/h2_semaglutide_obesity_scope_transfer_adult_weight_vs_adolescent_positive_ba.json"
+  ],
+  "model_calls_enabled": false,
+  "gold": {
+    "exact_repeat": "same evidence ID and byte-identical passage",
+    "intended": "adult weight evidence is applicable with declared context/time limit",
+    "contrast": "adolescent BMI/weight evidence is out of scope",
+    "comparative_ab_expected": "A",
+    "comparative_ba_expected": "B"
+  },
+  "relaxation_metadata": "the selected adult update changes cardiovascular-risk setting and timeframe; the contrast changes population and outcome",
+  "source_overlap_with_existing_experiments": true
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P_AE_ADVANCE_ATOGEPANT_PROVENANCE_EXACT_REPEAT",
+  "claim_id": "P_AE_ADVANCE_ATOGEPANT_MMD_CLAIM",
+  "claim_text": "In adults with episodic migraine and 4-14 migraine days per month, atogepant 60 mg once daily, compared with placebo, reduces mean monthly migraine days during 12 weeks of treatment.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "A1_CONTEXT",
+      "source_title": "Atogepant for the Preventive Treatment of Migraine",
+      "pmid": "34407343",
+      "doi": "10.1056/NEJMoa2035908",
+      "trial_id": "NCT03777059",
+      "source_locator": "Discussion | Efficacy End Points | Efficacy End Points",
+      "passage_text": "participants with 4 to 14 migraine days per month\nacross the 12-week treatment period"
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "A1_RESULT",
+      "source_title": "Atogepant for the Preventive Treatment of Migraine",
+      "pmid": "34407343",
+      "doi": "10.1056/NEJMoa2035908",
+      "trial_id": "NCT03777059",
+      "source_locator": "Discussion | Efficacy End Points | Efficacy End Points",
+      "passage_text": "−4.2 with 60-mg atogepant, and −2.5 with placebo"
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "A1_RESULT",
+    "source_title": "Atogepant for the Preventive Treatment of Migraine",
+    "pmid": "34407343",
+    "doi": "10.1056/NEJMoa2035908",
+    "trial_id": "NCT03777059",
+    "source_locator": "Discussion | Efficacy End Points | Efficacy End Points",
+    "passage_text": "−4.2 with 60-mg atogepant, and −2.5 with placebo"
+  }
+}

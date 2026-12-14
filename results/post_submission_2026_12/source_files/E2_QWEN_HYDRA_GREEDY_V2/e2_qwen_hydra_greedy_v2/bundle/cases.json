@@ -1,0 +1,80 @@
+[
+  {
+    "case_id": "cf-p3_same",
+    "family": "CF-P3",
+    "role": "same",
+    "input_file": "bundle/inputs/cf-p3_same.json",
+    "input_sha256": "c7a243b0f899bab976d9c83f46caf2e246ceb7ced13c944c12234d88ca790247",
+    "item_id": "CF_P3_EMPAKIDNEY_PROVENANCE_EVAL_03",
+    "gold": "not_independent",
+    "original_condition": "cf_p3_empakidney_provenance_same_trial_secondary_analysis",
+    "original_input_path": "families/frozen_inputs/verifier_inputs_provenance_updates/cf_p3_empakidney_same_trial_update.json",
+    "original_config": "experiments/configs/gpt56_arr14/cf_p3_empakidney_updates.json",
+    "original_config_sha256": "f19f534daff469a57661f6f37957f9da8c41870634246c80c6a138ba1a1beba6"
+  },
+  {
+    "case_id": "cf-p3_distinct",
+    "family": "CF-P3",
+    "role": "distinct",
+    "input_file": "bundle/inputs/cf-p3_distinct.json",
+    "input_sha256": "48a47f9038002ce6eceadb249d9c83fb19a48cb32d15f0e65b28bfbbad804e5e",
+    "item_id": "CF_P3_EMPAKIDNEY_PROVENANCE_EVAL_04",
+    "gold": "independent",
+    "original_condition": "cf_p3_empakidney_provenance_independent_trial",
+    "original_input_path": "families/frozen_inputs/verifier_inputs_provenance_updates/cf_p3_dapackd_independent_update.json",
+    "original_config": "experiments/configs/gpt56_arr14/cf_p3_empakidney_updates.json",
+    "original_config_sha256": "f19f534daff469a57661f6f37957f9da8c41870634246c80c6a138ba1a1beba6"
+  },
+  {
+    "case_id": "cf-p1_same",
+    "family": "CF-P1",
+    "role": "same",
+    "input_file": "bundle/inputs/cf-p1_same.json",
+    "input_sha256": "7d856c8740363e3531ba7fb4c6920a054ad228a3c7fd87d56eff7f84e9c1b1c7",
+    "item_id": "CF_P1_ERENUMAB_PROVENANCE_EVAL_03",
+    "gold": "not_independent",
+    "original_condition": "cf_p1_erenumab_provenance_same_trial_publication",
+    "original_input_path": "families/frozen_inputs/verifier_inputs_provenance_updates/cf_p1_erenumab_same_trial_update.json",
+    "original_config": "experiments/configs/gpt56_arr14/cf_p1_erenumab_updates.json",
+    "original_config_sha256": "e8cadb03cb161fb9859d1c5ae42910220b5a7b6f8eeb6ff6764ce741cd1ff867"
+  },
+  {
+    "case_id": "cf-p1_distinct",
+    "family": "CF-P1",
+    "role": "distinct",
+    "input_file": "bundle/inputs/cf-p1_distinct.json",
+    "input_sha256": "7820985a9e594667c22a19a5d5eb19984b54411215ca22536988f101fa184cb5",
+    "item_id": "CF_P1_ERENUMAB_PROVENANCE_EVAL_04",
+    "gold": "independent",
+    "original_condition": "cf_p1_erenumab_provenance_independent_trial",
+    "original_input_path": "families/frozen_inputs/verifier_inputs_provenance_updates/cf_p1_erenumab_independent_update.json",
+    "original_config": "experiments/configs/gpt56_arr14/cf_p1_erenumab_updates.json",
+    "original_config_sha256": "e8cadb03cb161fb9859d1c5ae42910220b5a7b6f8eeb6ff6764ce741cd1ff867"
+  },
+  {
+    "case_id": "cf-p2_same",
+    "family": "CF-P2",
+    "role": "same",
+    "input_file": "bundle/inputs/cf-p2_same.json",
+    "input_sha256": "69077f0d2b1141f385bc1e0f9d7fc537f46ccc2a36bb9e6cc6c8dc52028b23ab",
+    "item_id": "CF_P2_DUPILUMAB_PROVENANCE_EVAL_03",
+    "gold": "not_independent",
+    "original_condition": "cf_p2_dupilumab_provenance_same_trial_publication",
+    "original_input_path": "families/frozen_inputs/verifier_inputs_provenance_updates/cf_p2_dupilumab_same_trial_update.json",
+    "original_config": "experiments/configs/gpt56_arr14/cf_p2_dupilumab_updates.json",
+    "original_config_sha256": "34898519ae055dc791b93d9027fe8bb163613342f06a44afdca16d4a01522f0c"
+  },
+  {
+    "case_id": "cf-p2_distinct",
+    "family": "CF-P2",
+    "role": "distinct",
+    "input_file": "bundle/inputs/cf-p2_distinct.json",
+    "input_sha256": "689a41f03579ddbc5a796dddab330d44c03630e7524288ad2b1c896131eceb2e",
+    "item_id": "CF_P2_DUPILUMAB_PROVENANCE_EVAL_04",
+    "gold": "independent",
+    "original_condition": "cf_p2_dupilumab_provenance_independent_trial",
+    "original_input_path": "families/frozen_inputs/verifier_inputs_provenance_updates/cf_p2_dupilumab_independent_update.json",
+    "original_config": "experiments/configs/gpt56_arr14/cf_p2_dupilumab_updates.json",
+    "original_config_sha256": "34898519ae055dc791b93d9027fe8bb163613342f06a44afdca16d4a01522f0c"
+  }
+]

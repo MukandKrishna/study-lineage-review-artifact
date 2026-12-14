@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "family_id": "D_ARR21_TULIP",
+  "relation_type": "direction",
+  "source_record": "family_audit_record.json",
+  "source_record_sha256": "fe2091c793b987b48cb4c9e849ecc45adf958af7e75b8a96d2b03fc64a612a18",
+  "source_paths": [
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/D_ANIFROLUMAB_TULIP_01/sources/R1_tulip2_publication_archive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/D_ANIFROLUMAB_TULIP_01/sources/R1_tulip2_result_table_archive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/D_ANIFROLUMAB_TULIP_01/sources/R3_tulip1_archive.json"
+  ],
+  "model_calls_enabled": false,
+  "gold": {
+    "exact_repeat": "same evidence ID and byte-identical passage",
+    "intended": "same-trial official result-table restatement; not independent",
+    "contrast": "distinct-trial Week-52 SRI-4 result challenges the supportive direction",
+    "comparative_ab_expected": "A",
+    "comparative_ba_expected": "B"
+  },
+  "relaxation_metadata": "TULIP-2 SRI-4 is not its primary confirmatory endpoint and is not multiplicity-controlled.; The supportive-update source is an official product-label result table, not a separate peer-reviewed same-trial clinical report.; Restricted-medication-rule/SAP comparability requires independent clinical review before input freeze.",
+  "source_overlap_with_existing_experiments": false
+}

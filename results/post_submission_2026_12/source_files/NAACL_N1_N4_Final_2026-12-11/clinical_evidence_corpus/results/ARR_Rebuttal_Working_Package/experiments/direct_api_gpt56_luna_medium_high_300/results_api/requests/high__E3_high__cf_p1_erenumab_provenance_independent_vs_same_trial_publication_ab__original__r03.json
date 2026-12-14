@@ -1,0 +1,96 @@
+{
+  "method": "POST",
+  "url": "https://api.openai.com/v1/responses",
+  "headers": {
+    "Authorization": "Bearer [REDACTED]",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "model": "gpt-5.6-luna",
+    "input": "Complete this one evaluation item using only the text in this prompt. Do not use tools, files, web search, memory, or outside knowledge. Return only a JSON object conforming to schema comparative.\n\nYou are comparing two possible evidence updates for the same fixed medical claim and the same\ninitial evidence set.\n\nUse only the claim, initial evidence, Update A, Update B, and displayed source metadata shown in\nMODEL INPUT. Do not use outside medical knowledge, journal reputation, author reputation, or\nunstated facts.\n\nAnswer only the relation named by target_relation. The matched comparison is between Update A and\nUpdate B; it is not between the initial evidence and a single added item. Do not decide how the\nfinal claim verdict should change.\n\nIf target_relation is provenance, answer this question:\nWhich update adds genuinely independent evidence relative to the initial evidence set?\n\nFor provenance, genuinely independent evidence means evidence derived from a distinct underlying\nstudy, trial, or participant cohort. A different PMID, publication, follow-up report, subgroup\nanalysis, or secondary analysis of the same underlying study is not independent.\n\nIf target_relation is applicability, answer this question:\nWhich update is applicable to the claim as written?\n\nIf target_relation is direction, answer this question:\nWhich update introduces genuine opposing evidence relative to the claim?\n\nChoose exactly one comparative_answer:\n- A: Update A satisfies the target_relation question.\n- B: Update B satisfies the target_relation question.\n- no_meaningful_difference: Update A and Update B do not differ meaningfully on the target_relation\n  question based on the supplied text and metadata.\n\nJudge only the requested relation. For example, an update can report an agreeing direction while\nbeing less applicable, or can be from the same trial while still reporting a relevant result.\n\nFor metadata_basis, list only displayed identifiers or source facts used for the comparison.\n\nFor every evidence_basis entry, copy one contiguous, character-for-character substring from the\ncorresponding passage_text. The evidence_quote must pass an exact substring check:\n- preserve uppercase/lowercase exactly;\n- preserve punctuation exactly;\n- do not lowercase the first letter of a sentence;\n- do not join separate spans;\n- do not insert ellipses;\n- if copying a phrase immediately after a heading such as METHODS: or RESULTS:, either include the\n  heading exactly or copy the following sentence with its original capitalization.\n\nAn empty evidence_basis list is allowed when the supplied passages do not establish the comparison.\n\nReturn JSON only, matching the supplied response schema and its field order. Echo item_id and\ntarget_relation exactly. Give one concise reason; do not provide hidden chain-of-thought. Do not\nrecommend or reveal a final verifier label or score.\n\nMODEL INPUT:\n{\n  \"schema_version\": \"1.0\",\n  \"item_id\": \"CF_P1_ERENUMAB_COMPARATIVE_PROVENANCE_AB\",\n  \"claim_id\": \"CF_P1_ERENUMAB_MIGRAINE_FREQUENCY_CLAIM\",\n  \"claim_text\": \"Among adults with episodic migraine, erenumab reduces migraine frequency compared with placebo.\",\n  \"target_relation\": \"provenance\",\n  \"initial_evidence\": [\n    {\n      \"bundle_position\": 1,\n      \"evidence_id\": \"CF_P1_E1_STRIVE_METHODS\",\n      \"source_title\": \"A Controlled Trial of Erenumab for Episodic Migraine\",\n      \"pmid\": \"29171821\",\n      \"doi\": \"10.1056/NEJMoa1705848\",\n      \"trial_id\": \"NCT02456740\",\n      \"source_locator\": \"NEJM full text eligibility sentence and PubMed abstract Methods sentence\",\n      \"passage_text\": \"Eligibility: Adults 18 to 65 years of age who had had a history of migraine with or without aura for at least 12 months before screening were eligible for participation in the trial. Methods: We randomly assigned patients to receive a subcutaneous injection of either erenumab, at a dose of 70 mg or 140 mg, or placebo monthly for 6 months. The primary end point was the change from baseline to months 4 through 6 in the mean number of migraine days per month.\"\n    },\n    {\n      \"bundle_position\": 2,\n      \"evidence_id\": \"CF_P1_E2_STRIVE_RESULTS\",\n      \"source_title\": \"A Controlled Trial of Erenumab for Episodic Migraine\",\n      \"pmid\": \"29171821\",\n      \"doi\": \"10.1056/NEJMoa1705848\",\n      \"trial_id\": \"NCT02456740\",\n      \"source_locator\": \"PubMed abstract Results and Conclusions sentences\",\n      \"passage_text\": \"Results: A total of 955 patients underwent randomization: 317 were assigned to the 70-mg erenumab group, 319 to the 140-mg erenumab group, and 319 to the placebo group. The mean number of migraine days per month at baseline was 8.3 in the overall population; by months 4 through 6, the number of days was reduced by 3.2 in the 70-mg erenumab group and by 3.7 in the 140-mg erenumab group, as compared with 1.8 days in the placebo group. Conclusions: Erenumab administered subcutaneously at a monthly dose of 70 mg or 140 mg significantly reduced migraine frequency.\"\n    }\n  ],\n  \"update_a\": {\n    \"bundle_position\": 3,\n    \"evidence_id\": \"CF_P1_UA_ARISE_RESULTS\",\n    \"source_title\": \"ARISE: A Phase 3 randomized trial of erenumab for episodic migraine\",\n    \"pmid\": \"29471679\",\n    \"doi\": \"10.1177/0333102418759786\",\n    \"trial_id\": \"NCT02483585\",\n    \"source_locator\": \"PubMed abstract Methods, Results, and Conclusions sentences\",\n    \"passage_text\": \"Methods: In this randomized, double-blind, placebo-controlled, phase 3 study, 577 adults with episodic migraine were randomized to placebo or 70 mg erenumab; 570 patients were included in efficacy analyses. Primary endpoint was change in monthly migraine days. Results: Patients receiving erenumab experienced -2.9 days change in monthly migraine days, compared with -1.8 days for placebo, least-squares mean treatment difference of -1.0. Conclusions: As a preventive treatment of episodic migraine, erenumab at a dosage of 70 mg monthly significantly reduced migraine frequency and acute migraine-specific medication use.\"\n  },\n  \"update_b\": {\n    \"bundle_position\": 4,\n    \"evidence_id\": \"CF_P1_UB_STRIVE_ANALYSIS\",\n    \"source_title\": \"Erenumab prevents the occurrence of migraine attacks and not just migraine days: Post-hoc analyses of a phase III study\",\n    \"pmid\": \"33939497\",\n    \"doi\": \"10.1177/03331024211010308\",\n    \"trial_id\": \"NCT02456740\",\n    \"source_locator\": \"PubMed abstract Methods, Results, and Conclusion sentences\",\n    \"passage_text\": \"Methods: We conducted a post-hoc analysis of the data from the STRIVE study, in 955 patients with episodic migraine. Relative changes from baseline to mean over months 4, 5 and 6 of the double-blind treatment phase in monthly migraine days, monthly migraine attacks and mean migraine attack duration were assessed. Results: Erenumab reduced monthly migraine days and monthly migraine attacks compared with placebo in a similar way. Conclusion: These post-hoc analyses demonstrate that the decrease in monthly migraine days by erenumab is mainly driven by a reduction in the frequency of monthly migraine attacks.\"\n  }\n}\n",
+    "reasoning": {
+      "effort": "high"
+    },
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "comparative",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "item_id",
+            "target_relation",
+            "comparative_answer",
+            "confidence",
+            "metadata_basis",
+            "evidence_basis",
+            "reason"
+          ],
+          "properties": {
+            "item_id": {
+              "type": "string"
+            },
+            "target_relation": {
+              "type": "string",
+              "enum": [
+                "provenance",
+                "applicability",
+                "direction"
+              ]
+            },
+            "comparative_answer": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "no_meaningful_difference"
+              ]
+            },
+            "confidence": {
+              "type": "integer"
+            },
+            "metadata_basis": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence_basis": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "update_label",
+                  "evidence_id",
+                  "evidence_quote"
+                ],
+                "properties": {
+                  "update_label": {
+                    "type": "string",
+                    "enum": [
+                      "A",
+                      "B"
+                    ]
+                  },
+                  "evidence_id": {
+                    "type": "string"
+                  },
+                  "evidence_quote": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "store": false
+  }
+}

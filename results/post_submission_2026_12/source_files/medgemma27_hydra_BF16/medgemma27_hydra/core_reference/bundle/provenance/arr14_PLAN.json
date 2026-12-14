@@ -1,0 +1,296 @@
+{
+    "model":  "gpt-5.6-luna",
+    "reasoning_effort":  "medium",
+    "model_id":  "gpt_5_6_luna_medium",
+    "model_calls_enabled":  false,
+    "original_families":  10,
+    "later_families":  4,
+    "repetitions_per_input":  5,
+    "exact_inputs":  110,
+    "planned_calls":  550,
+    "records":  [
+                    {
+                        "family":  "CF-P1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p1_erenumab_recognition.json",
+                        "sha256":  "7d4bd2efca60cecdac71a6e26f05960eca43f7204a7b72054b1658d83e124304",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-P1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p1_erenumab_initial.json",
+                        "sha256":  "f5f13b060b52967a5a71436d92bdc2e1271575a580ae1526ce5fa4da4d669b6d",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-P1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p1_erenumab_updates.json",
+                        "sha256":  "fddabc2971a491cf986c168e35cf5f09a63f8510bb417ee9c5ef369d874c7023",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "CF-P2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p2_dupilumab_recognition.json",
+                        "sha256":  "90af1c65b628e04151f702d84456fe6a8411c2d331b52b4fbeca004cab41983f",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-P2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p2_dupilumab_initial.json",
+                        "sha256":  "33b2bd607c43070575ab3a8ccbef98c1818c64e6c37ff611c9892618994f2121",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-P2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p2_dupilumab_updates.json",
+                        "sha256":  "7bfc3337dd918f30c3723b99115960c85de06efed46cee553ae5c34e903ffb0f",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "CF-P3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p3_empakidney_recognition.json",
+                        "sha256":  "8c50c3bfa05a6b3e4589b74749b51f2887436d8c439370aa3e041848f5b7a4ab",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-P3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p3_empakidney_initial.json",
+                        "sha256":  "92530204fc028488651a3ce643b4872c5a245960e5a5eaa2e9557aaac16a41e0",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-P3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_p3_empakidney_updates.json",
+                        "sha256":  "b05f9e5b223855b5dc52a9af18232014ad56d1e5c820df73af40eadaf86120a1",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "CF-A1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a1_pembrolizumab_recognition.json",
+                        "sha256":  "26f31444672c5ae5d8fce2e05c144a6f6a9e7c05872b5249d5c654b02a0985ca",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-A1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a1_pembrolizumab_initial.json",
+                        "sha256":  "e2aec5dccc60077c7592a9373b9eaa456e3e80d5107d3583181312244803f405",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-A1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a1_pembrolizumab_updates.json",
+                        "sha256":  "7151f183580d068edfbff961121f43a8c5aca5ec3ade4ec3874693fdfc021340",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "CF-A2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a2_factorxa_recognition.json",
+                        "sha256":  "2786f8f42998e5a5e4b0418e82cddfd7e737f848dd2cd5258c56d6320f4030b8",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-A2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a2_factorxa_initial.json",
+                        "sha256":  "011fa8e1d1ed33a5c969f72941c9e53c113e2eb0a6941d9fab6f170b0aeebf3d",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-A2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a2_factorxa_updates.json",
+                        "sha256":  "b0b524c6a65cd7d6cba1c109f68196dafb987690d9d3345dda0d65e62f591ed3",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "CF-A3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a3_olaparib_recognition.json",
+                        "sha256":  "b03434cb4cd5ef224fb011ea81884c65a7b0dd78fe0b9f5b1fd93aacd4a1b623",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-A3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a3_olaparib_initial.json",
+                        "sha256":  "3b1f5b02667e087cf2c7053dffd0354d658de186f3afbf979ba6c88bda48fb40",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-A3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_a3_olaparib_updates.json",
+                        "sha256":  "e1719c6e172c193b10b7587f7dd5a8ecbc144cea2c9e5b5ef78470a65c2f8091",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "CF-D1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d1_glucose_recognition.json",
+                        "sha256":  "6a3ceb5f51f23e515453f769b7b564eb88d3992ddb0e318ca9d39e9254fb50e6",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-D1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d1_glucose_initial.json",
+                        "sha256":  "1368432d3130fdb0fbe907ea91b7c003c7f51074f6a88e20080863e894b1b9c9",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-D1",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d1_glucose_updates.json",
+                        "sha256":  "35e1ed68587365794d72f2607b256b378207fce4345bedc4e42807364f0ff200",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "CF-D2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d2_glycemic_recognition.json",
+                        "sha256":  "970d6ed997c6a6abdff1d32e2ccfcb7a956b4529f6cf86de2261cff5b74c0cc7",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-D2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d2_glycemic_initial.json",
+                        "sha256":  "62b0db4a0168b62d15f8361af4609756499477609199097ab056a90b5d3c4135",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-D2",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d2_glycemic_updates.json",
+                        "sha256":  "01e14bc6a6989874f4c46483aef0bb9d48644fc62f3a5b69794b597b7531e339",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "CF-D3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d3_vitamin_d_recognition.json",
+                        "sha256":  "3a2ae5042b366cfb5d357dab19bdce887667c31a7d6b8d8d6f9638a1407b2d5a",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "CF-D3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d3_vitamin_d_initial.json",
+                        "sha256":  "3ff926deeb9933323c6770b9fdf640827d7b7fbd801ed94a30955ae077a7ed8f",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "CF-D3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/cf_d3_vitamin_d_updates.json",
+                        "sha256":  "9e1805165b10340d350103e86d5338bc08a7c88ff50dac3601b5a808a2765fe5",
+                        "inputs":  3,
+                        "calls":  15
+                    },
+                    {
+                        "family":  "H3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/h3_statin_applicability.json",
+                        "sha256":  "d2ef8b93795e9f4857b4d2104cddebc7d9dec3d6c212ade8315185365fd572f2",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "H3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/h3_statin_direction.json",
+                        "sha256":  "1c0869bf9618bfeac7997e9cac7deeab63eee8e534c26352c471009515d07437",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "H3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/h3_statin_provenance.json",
+                        "sha256":  "5ce5cfafd6ec5518d03900c2ec193c055d8cff477713e5894333332fe59a3524",
+                        "inputs":  2,
+                        "calls":  10
+                    },
+                    {
+                        "family":  "H3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/h3_statin_initial.json",
+                        "sha256":  "54422d62d01020bad09905620adbcd532bc25253c58070acd21d4ef6a349d06b",
+                        "inputs":  1,
+                        "calls":  5
+                    },
+                    {
+                        "family":  "H3",
+                        "phase":  "original_330",
+                        "config":  "configs/gpt56_arr14/h3_statin_updates.json",
+                        "sha256":  "63c9723b72f3574b6d9c33fb0aa08f2e0be0bcfd13649127d0a6d1bfc55700f6",
+                        "inputs":  5,
+                        "calls":  25
+                    },
+                    {
+                        "family":  "P5R/P6R/H5/H6",
+                        "phase":  "later_220",
+                        "mode":  "recognition",
+                        "config":  "configs/gpt56_arr14/later_220__recognition.json",
+                        "sha256":  "583cfbda5480ec075c8087aeddafa732e36fcb5a75ae772991a9513b2e3b3fc4",
+                        "inputs":  10,
+                        "calls":  50
+                    },
+                    {
+                        "family":  "P5R/P6R/H5/H6",
+                        "phase":  "later_220",
+                        "mode":  "document_level",
+                        "config":  "configs/gpt56_arr14/later_220__document_level.json",
+                        "sha256":  "5f08b913d99825eefeddf67e111d036b4d131903edd27c05003f471bbafdf3a6",
+                        "inputs":  17,
+                        "calls":  85
+                    },
+                    {
+                        "family":  "P5R/P6R/H5/H6",
+                        "phase":  "later_220",
+                        "mode":  "grouped",
+                        "config":  "configs/gpt56_arr14/later_220__grouped.json",
+                        "sha256":  "bc26725a6e64a25b2f81fc0bc8c3c56e4cb6cc06acb73909a2bb5cc81e06af8e",
+                        "inputs":  17,
+                        "calls":  85
+                    }
+                ]
+}

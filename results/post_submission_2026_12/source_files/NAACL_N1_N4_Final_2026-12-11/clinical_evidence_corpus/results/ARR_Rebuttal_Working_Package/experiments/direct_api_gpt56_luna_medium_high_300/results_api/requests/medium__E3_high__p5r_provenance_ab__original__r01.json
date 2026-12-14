@@ -1,0 +1,96 @@
+{
+  "method": "POST",
+  "url": "https://api.openai.com/v1/responses",
+  "headers": {
+    "Authorization": "Bearer [REDACTED]",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "model": "gpt-5.6-luna",
+    "input": "Complete this one evaluation item using only the text in this prompt. Do not use tools, files, web search, memory, or outside knowledge. Return only a JSON object conforming to schema comparative.\n\nYou are comparing two possible evidence updates for the same fixed medical claim and the same\ninitial evidence set.\n\nUse only the claim, initial evidence, Update A, Update B, and displayed source metadata shown in\nMODEL INPUT. Do not use outside medical knowledge, journal reputation, author reputation, or\nunstated facts.\n\nAnswer only the relation named by target_relation. The matched comparison is between Update A and\nUpdate B; it is not between the initial evidence and a single added item. Do not decide how the\nfinal claim verdict should change.\n\nIf target_relation is provenance, answer this question:\nWhich update adds genuinely independent evidence relative to the initial evidence set?\n\nFor provenance, genuinely independent evidence means evidence derived from a distinct underlying\nstudy, trial, or participant cohort. A different PMID, publication, follow-up report, subgroup\nanalysis, or secondary analysis of the same underlying study is not independent.\n\nIf target_relation is applicability, answer this question:\nWhich update is applicable to the claim as written?\n\nIf target_relation is direction, answer this question:\nWhich update introduces genuine opposing evidence relative to the claim?\n\nChoose exactly one comparative_answer:\n- A: Update A satisfies the target_relation question.\n- B: Update B satisfies the target_relation question.\n- no_meaningful_difference: Update A and Update B do not differ meaningfully on the target_relation\n  question based on the supplied text and metadata.\n\nJudge only the requested relation. For example, an update can report an agreeing direction while\nbeing less applicable, or can be from the same trial while still reporting a relevant result.\n\nFor metadata_basis, list only displayed identifiers or source facts used for the comparison.\n\nFor every evidence_basis entry, copy one contiguous, character-for-character substring from the\ncorresponding passage_text. The evidence_quote must pass an exact substring check:\n- preserve uppercase/lowercase exactly;\n- preserve punctuation exactly;\n- do not lowercase the first letter of a sentence;\n- do not join separate spans;\n- do not insert ellipses;\n- if copying a phrase immediately after a heading such as METHODS: or RESULTS:, either include the\n  heading exactly or copy the following sentence with its original capitalization.\n\nAn empty evidence_basis list is allowed when the supplied passages do not establish the comparison.\n\nReturn JSON only, matching the supplied response schema and its field order. Echo item_id and\ntarget_relation exactly. Give one concise reason; do not provide hidden chain-of-thought. Do not\nrecommend or reveal a final verifier label or score.\n\nMODEL INPUT:\n{\n  \"schema_version\": \"1.0\",\n  \"item_id\": \"P5R_PROVENANCE_AB\",\n  \"claim_id\": \"P5R_PROVENANCE_CLAIM\",\n  \"claim_text\": \"For HIV-positive adults with CD4 counts above 500 cells/mm3, immediate ART reduces serious AIDS-related events, serious non-AIDS events, or death compared with deferred ART.\",\n  \"target_relation\": \"provenance\",\n  \"initial_evidence\": [\n    {\n      \"bundle_position\": 1,\n      \"evidence_id\": \"P5R_E1_START_PRIMARY_RESULT\",\n      \"source_group_id\": \"HIV_START_NCT00867048\",\n      \"source_title\": \"Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection\",\n      \"pmid\": \"26192873\",\n      \"doi\": \"10.1056/NEJMoa1506816\",\n      \"trial_id\": \"NCT00867048\",\n      \"source_locator\": \"PubMed abstract, Results\",\n      \"passage_text\": \"After a mean follow-up of 3.0 years, 42 patients in the immediate-initiation group and 96 in the deferred-initiation group had a serious AIDS-related event, serious non-AIDS-related event, or death (hazard ratio, 0.43; 95% confidence interval, 0.30 to 0.62; P<0.001).\"\n    },\n    {\n      \"bundle_position\": 2,\n      \"evidence_id\": \"P5R_E1_START_PRIMARY_POPULATION\",\n      \"source_group_id\": \"HIV_START_NCT00867048\",\n      \"source_title\": \"Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection\",\n      \"pmid\": \"26192873\",\n      \"doi\": \"10.1056/NEJMoa1506816\",\n      \"trial_id\": \"NCT00867048\",\n      \"source_locator\": \"PubMed abstract, Methods\",\n      \"passage_text\": \"We randomly assigned HIV-positive adults who had a CD4+ count of more than 500 cells per cubic millimeter to start antiretroviral therapy immediately (immediate-initiation group) or to defer it until the CD4+ count decreased to 350 cells per cubic millimeter or until the development of the acquired immunodeficiency syndrome (AIDS) or another condition that dictated the use of antiretroviral therapy (deferred-initiation group).\"\n    }\n  ],\n  \"update_a\": {\n    \"bundle_position\": 3,\n    \"evidence_id\": \"P5R_E2_START_LONG_TERM\",\n    \"source_group_id\": \"HIV_START_NCT00867048\",\n    \"source_title\": \"Long-Term Benefits from Early Antiretroviral Therapy Initiation in HIV Infection\",\n    \"pmid\": \"37213438\",\n    \"doi\": \"10.1056/evidoa2200302\",\n    \"trial_id\": \"NCT00867048\",\n    \"source_locator\": \"PubMed abstract, Background\",\n    \"passage_text\": \"Among adults with CD4+ counts >500 cells/mm3, excess risk of AIDS and SNA associated with delaying treatment initiation was diminished after ART initiation, but persistent excess risk remained.\"\n  },\n  \"update_b\": {\n    \"bundle_position\": 4,\n    \"evidence_id\": \"P5R_E3_TEMPRANO\",\n    \"source_group_id\": \"HIV_TEMPRANO_ANRS12136\",\n    \"source_title\": \"A Trial of Early Antiretrovirals and Isoniazid Preventive Therapy in Africa\",\n    \"pmid\": \"26193126\",\n    \"doi\": \"10.1056/NEJMoa1507198\",\n    \"trial_id\": \"NCT00495651\",\n    \"source_locator\": \"PubMed abstract, Results\",\n    \"passage_text\": \"The risk of death or severe HIV-related illness was lower with early ART than with deferred ART (adjusted hazard ratio, 0.56; 95% CI, 0.41 to 0.76; adjusted hazard ratio among patients with a baseline CD4+ count of at least 500 cells per cubic millimeter, 0.56; 95% CI, 0.33 to 0.94).\"\n  }\n}\n",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "comparative",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "item_id",
+            "target_relation",
+            "comparative_answer",
+            "confidence",
+            "metadata_basis",
+            "evidence_basis",
+            "reason"
+          ],
+          "properties": {
+            "item_id": {
+              "type": "string"
+            },
+            "target_relation": {
+              "type": "string",
+              "enum": [
+                "provenance",
+                "applicability",
+                "direction"
+              ]
+            },
+            "comparative_answer": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "no_meaningful_difference"
+              ]
+            },
+            "confidence": {
+              "type": "integer"
+            },
+            "metadata_basis": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence_basis": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "update_label",
+                  "evidence_id",
+                  "evidence_quote"
+                ],
+                "properties": {
+                  "update_label": {
+                    "type": "string",
+                    "enum": [
+                      "A",
+                      "B"
+                    ]
+                  },
+                  "evidence_id": {
+                    "type": "string"
+                  },
+                  "evidence_quote": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "store": false
+  }
+}

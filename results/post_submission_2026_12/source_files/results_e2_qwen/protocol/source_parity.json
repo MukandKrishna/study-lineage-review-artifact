@@ -1,0 +1,33 @@
+{
+  "original_archive": "e2_gpt56_luna_codex.zip",
+  "archive_sha256": "a922877cd630bf5cb60b6a42d0119b7d31e5f87c34b8833ad72a57ab573648b7",
+  "original_manifest_verified": 34,
+  "byte_identical_copies": [
+    "bundle/cases.json",
+    "bundle/inputs/cf-p1_distinct.json",
+    "bundle/inputs/cf-p1_same.json",
+    "bundle/inputs/cf-p2_distinct.json",
+    "bundle/inputs/cf-p2_same.json",
+    "bundle/inputs/cf-p3_distinct.json",
+    "bundle/inputs/cf-p3_same.json",
+    "bundle/original_codex_config.json",
+    "bundle/prompts/aggregation.txt",
+    "bundle/prompts/neutral_original.txt",
+    "bundle/prompts/recognition.txt",
+    "bundle/recognition_schema.json",
+    "bundle/source_configs/cf_p1_erenumab_updates.json",
+    "bundle/source_configs/cf_p2_dupilumab_updates.json",
+    "bundle/source_configs/cf_p3_empakidney_updates.json",
+    "vendor/common.py",
+    "vendor/epistemic_multi_evidence_schemas.py",
+    "vendor/schemas/epistemic_multi_evidence_input_v1.schema.json",
+    "vendor/schemas/epistemic_multi_evidence_judge_v1.schema.json",
+    "vendor/schemas/epistemic_multi_evidence_record_v1.schema.json",
+    "vendor/schemas/epistemic_update_comparative_recognition_input_v1.schema.json",
+    "vendor/schemas/epistemic_update_input_v1.schema.json",
+    "vendor/schemas/epistemic_update_relation_comparative_recognition_v1.schema.json",
+    "vendor/schemas/epistemic_update_relation_recognition_v1.schema.json"
+  ],
+  "historical_prompt_schema_lineage_matches": 240,
+  "note": "Historical core and wrapper match before local schema adapter. Different model and generation transport; no backend equivalence claim. No new inference."
+}

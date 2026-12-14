@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "item_id": "D_ARR21_TULIP_CONTRAST_UPDATE",
+  "claim_id": "D_ARR21_TULIP_SRI4_WEEK52",
+  "claim_text": "In adults with active moderate-to-severe systemic lupus erythematosus receiving standard care, anifrolumab 300 mg intravenously every four weeks improves Week-52 SRI-4 response versus placebo.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "R1_tulip2_publication_CONTEXT",
+      "source_title": "Trial of Anifrolumab in Active Systemic Lupus Erythematosus.",
+      "pmid": "31851795",
+      "doi": "10.1056/NEJMoa1912196",
+      "trial_id": "NCT02446899",
+      "source_locator": "pubmed_abstract_excerpt_archive; full selected source text",
+      "passage_text": "Anifrolumab, a human monoclonal antibody to type I interferon receptor subunit 1 investigated for the treatment of systemic lupus erythematosus (SLE), did not have a significant effect on the primary end point in a previous phase 3 trial. The current phase 3 trial used a secondary end point from that trial as the primary end point. We randomly assigned patients in a 1:1 ratio to receive intravenous anifrolumab (300 mg) or placebo every 4 weeks for 48 weeks. The primary end point of this trial was a response at week 52 defined with the use of the British Isles Lupus Assessment Group (BILAG)-based Composite Lupus Assessment (BICLA). A BICLA response requires reduction in any moderate-to-severe baseline disease activity and no worsening in any of nine organ systems in the BILAG index, no worsening on the Systemic Lupus Erythematosus Disease Activity Index, no increase of 0.3 points or more in the score on the Physician Global Assessment of disease activity (on a scale from 0 [no disease activity] to 3 [severe disease]), no discontinuation of the trial intervention, and no use of medications restricted by the protocol. Secondary end points included a BICLA response in patients with a high interferon gene signature at baseline; reductions in the glucocorticoid dose, in the severity of skin disease, and in counts of swollen and tender joints; and the annualized flare rate. A total of 362 patients received the randomized intervention: 180 received anifrolumab and 182 received placebo. The percentage of patients who had a BICLA response was 47.8% in the anifrolumab group and 31.5% in the placebo group (difference, 16.3 percentage points; 95% confidence interval, 6.3 to 26.3; P = 0.001). Among patients with a high interferon gene signature, the percentage with a response was 48.0% in the anifrolumab group and 30.7% in the placebo group; among patients with a low interferon gene signature, the percentage was 46.7% and 35.5%, respectively. Secondary end points with respect to the glucocorticoid dose and the severity of skin disease, but not counts of swollen and tender joints and the annualized flare rate, also showed a significant benefit with anifrolumab. Herpes zoster and bronchitis occurred in 7.2% and 12.2% of the patients, respectively, who received anifrolumab. There was one death from pneumonia in the anifrolumab group. Monthly administration of anifrolumab resulted in a higher percentage of patients with a response (as defined by a composite end point) at week 52 than did placebo, in contrast to the findings of a similar phase 3 trial involving patients with SLE that had a different primary end point. The frequency of herpes zoster was higher with anifrolumab than with placebo. (Funded by AstraZeneca; ClinicalTrials.gov number, NCT02446899.)."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "R1_tulip2_publication_RESULT",
+      "source_title": "TULIP-2 official result table",
+      "pmid": null,
+      "doi": null,
+      "trial_id": "NCT02446899",
+      "source_locator": "official_product_label_excerpt_archive; R1_tulip2.sri4_result",
+      "passage_text": "100 (55.5) 68 (37.3) Difference in Response Rates (95% CI) 24.0 (10.9, 37.2) 6.0 (-4.2, 16.2) 18.2 (8.1, 28.3)"
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "R3_tulip1_SRI4_52W",
+    "source_title": "Type I interferon inhibitor anifrolumab in active systemic lupus erythematosus (TULIP-1): a randomised, controlled, phase 3 trial.",
+    "pmid": "38229377",
+    "doi": "10.1016/S2665-9913(19)30076-1",
+    "trial_id": "NCT02446912",
+    "source_locator": "pubmed_abstract_excerpt_archive; R3.sri4_52w",
+    "passage_text": "The proportion of patients at week 52 with an SRI-4 response was similar between anifrolumab 300 mg (65 [36%] of 180) and placebo (74 [40%] of 184; difference -4·2 [95% CI -14·2 to 5·8], p=0·41)."
+  }
+}

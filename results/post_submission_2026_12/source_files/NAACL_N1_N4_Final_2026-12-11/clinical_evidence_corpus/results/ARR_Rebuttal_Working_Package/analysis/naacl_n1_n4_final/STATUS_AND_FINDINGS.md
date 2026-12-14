@@ -1,0 +1,44 @@
+# NAACL N1–N4 offline checkpoint — 11 December 2026
+
+No model calls were made for this package. The analysis uses saved responses and frozen inputs. The complete model- and family-level tables are in [RESULT_TABLES.md](RESULT_TABLES.md); the slot-level CSVs retain every denominator and exclusion.
+
+## N1 — recognition and aggregation: complete for available records
+
+The strongest original result is in the three CF-P provenance families: GPT-5.5 answered both recognition orders correctly in all 15 matched repetition units and assigned false independent credit in all 15 separate same-study aggregation calls. Qwen3-4B shows the contrast in 10/10 eligible units across CF-P1 and CF-P3, and Ministral-3-8B in 5/5 CF-P1 units. These are independent **calls matched by family and repetition index**, not one continuous model session. Five repetitions do not create five independent clinical cases.
+
+Across all five provenance families, the strict repetition-level gap is GPT-5.5 **23/25**, GPT-5.6 Luna historical matched **8/19**, Qwen3-4B **20/20**, and Ministral-3-8B **10/10** eligible units. Gemma3-4B and Llama-3.1-8B have no units with both recognition orders valid and correct, so their conditional gap is **not evaluable**. The historical GPT-5.6 family-level eligibility rule excludes CF-P3 because recognition coverage is incomplete; that stricter cohort is **7/17** over-credit events. The 8/19 figure is a different, repetition-level subset and must not replace 7/17 without explaining the eligibility rule.
+
+For GPT-5.5, grouping changed same-study false credit from **4/5 to 0/5** in both P5R and P6R. Qwen3-4B and Gemma3-4B remained **5/5 to 5/5** in each family. Other models have invalid or mixed cells; see the full grouping table. Corrected GPT-5.5 P6R independent-control outputs are **5/5 valid with independent support retained** in both document and grouped conditions. They are a separate repaired-input cohort; the older OS-only P6R controls are not substituted. A same-study report may still add clinically useful information even when it does not add an independent study.
+
+The archived open-model valid/rejected classification was retained, with raw slot presence and family/repetition joins checked. The separate [N1_CROSS_MODEL_FAMILY.csv](N1_CROSS_MODEL_FAMILY.csv), [N1_GROUPING_FAMILY.csv](N1_GROUPING_FAMILY.csv), and both repetition files show all positive, negative and unevaluable cells. The later seven-family ARR21 extension is in [N1_LATER_SEVEN_FAMILY_EXTENSION.csv](N1_LATER_SEVEN_FAMILY_EXTENSION.csv) and is **not pooled** with the original/prospective provenance cohorts. The existing score-impact analysis found no uniform shift in support, warrant, confidence or verdict from over-credit; an attribution error is not proof of a changed clinical judgement.
+
+## N2 — direct API verification and CF-P2: complete, with historical limits stated
+
+The GPT-5.6 Luna direct-API archive has **300/300 unique slots**: medium **145 valid, 5 invalid**; high **144 valid, 6 invalid**. Each slot has a saved redacted request, raw response, request/response IDs, model and effort metadata. The offline verifier reproduced all saved outputs and the original validation results from the raw response text. [ALL_INVALID_OUTPUTS.csv](ALL_INVALID_OUTPUTS.csv) lists the **11** rejected slots and exact reasons: four flag conflicts, six used-evidence ID/order errors, and one non-exact quotation. No invalid output was replaced. API requests used `gpt-5.6-luna`, `medium` or `high`, strict JSON schema, `store=false`, no supplied tools, and no sent temperature or seed. The exact backend revision was not recorded.
+
+The precise historical CF-P2 independent-control gap is the **original primary_10_family open-model** condition `cf_p2_dupilumab_provenance_independent_trial`: Qwen3-4B, Gemma3-4B and Ministral-3-8B each have **5/5 attempted outputs, 0/5 valid**. They are recorded invalid responses, not missing calls. [N2_CF_P2_HISTORICAL_INVALID_CONTROLS.csv](N2_CF_P2_HISTORICAL_INVALID_CONTROLS.csv) gives each rejection and source error file. Llama-3.1-8B and GPT-5.5 have five valid independent controls in that historical condition. Historical matched GPT-5.6 has five valid controls but only **3/5** independent flags. These cohorts use their own interfaces and prompts.
+
+The later direct API CF-P2 control has medium **4/5 valid, 2/4 retained**: one output is invalid, while two *valid* outputs omit independent support. High has **5/5 valid, 4/5 retained**: one valid omission. The later API results do not turn the original 15 invalid open-model outputs into valid historical observations. No replacement calls were made.
+
+## N3 — three-arm analysis: complete for saved responses
+
+Five families × two update types × three presentations × five repetitions × two efforts produced **300 API responses** and **300 Codex model responses**. API: medium **146/150 valid**, high **147/150 valid**. Codex: medium **141/150 valid**, high **140/150 valid**. The one medium Codex 429 transport attempt was retained and separately retried; it is **not** a seventh hundred-and-first model-response slot. There are **7 API and 19 Codex invalid model outputs**. All are listed in the invalid CSV.
+
+| Interface / effort | Raw same error | Mapped same error | Grouped same error | Raw independent | Mapped independent | Grouped independent |
+|---|---:|---:|---:|---:|---:|---:|
+| API medium | 4/23 | 0/25 | 4/25 | 23/24 | 24/24 | 23/25 |
+| API high | 0/25 | 0/25 | 0/25 | 21/24 | 23/24 | 23/24 |
+| Codex medium | 19/22 | 9/23 | 18/23 | 24/24 | 24/24 | 23/25 |
+| Codex high | 7/22 | 3/24 | 4/22 | 25/25 | 22/24 | 22/23 |
+
+Matched all-three-valid same-study units give a cleaner within-interface contrast: API medium **4/23 → 0/23 → 4/23**; API high **0/25 → 0/25 → 0/25**; Codex medium **16/18 → 8/18 → 15/18**; Codex high **7/18 → 3/18 → 4/18** (raw → mapped → grouped). Grouping therefore did **not** improve the API-medium error count, and high-effort API had no baseline error to repair. Independent support is not always retained; the full family table identifies omissions, particularly P5R. These omissions may reflect claim-scope judgements as well as lineage handling.
+
+All three arms use the same three report passages, claim, report order, response schema and task instruction. Raw hides structured study IDs; mapped adds a report-to-study map; grouped nests the same reports by study. Thus visible source metadata and formatting change. No sentence supplies the correct verdict or independent-support count, although the grouped layout visibly shows the study groups. Prompt lengths and observed API input-token ranges are in [N3_INPUT_LENGTHS.csv](N3_INPUT_LENGTHS.csv); Codex token accounting includes its interface overhead and is not directly comparable with API token use. All 30 Codex prompts and strict schemas match the frozen API counterparts by hash. API requests supplied no tools; zero tool events were observed in the retained N3 Codex event streams. Neither fact proves identical hidden system instructions or backend checkpoint.
+
+Scores and verdicts are in [N3_ALL_600_SLOTS.csv](N3_ALL_600_SLOTS.csv), [N3_MATCHED_TRIPLES.csv](N3_MATCHED_TRIPLES.csv) and [N3_SCORE_VERDICT_CHANGES.csv](N3_SCORE_VERDICT_CHANGES.csv). Across **94 all-valid API triples**, mapping/grouping changed no final verdict. Across **81 all-valid Codex triples**, mapping changed two verdicts and grouping changed three relative to raw. Support, warrant and confidence both rose and fell in matched comparisons; no uniform clinical-score improvement follows from a corrected independence flag. The N3 API/Codex difference is an interface comparison, not an isolated reasoning-effort effect.
+
+## N4 — manuscript-ready analysis prepared; live manuscript edit pending
+
+[MANUSCRIPT_CORRECTIONS.md](MANUSCRIPT_CORRECTIONS.md) marks supported, correction-needed and unsupported claims, with [RESULT_TABLES.md](RESULT_TABLES.md) ready for table selection. The strongest supported claim is a **cross-task recognition–aggregation gap in selected, source-linked provenance families**. The finding is behavioural: separate recognition and aggregation calls do not establish a hidden state or causal mechanism. The five-family N3 comparison adds that supplying source mapping can reduce same-study false credit, but grouping does not always do so and independent-support omissions remain. This is selected-case evidence, not population prevalence.
+
+The local NAACL `restructured_v3.tex` snapshot is dated **13 October 2026**. It was inspected for claim locations, but a current live Overleaf revision was not available in this local audit. The main manuscript was **not edited**. Apply corrections only after checking its current text with the coauthors. Proposed larger-model, scaling and further clinical-family experiments remain proposals, not completed results.

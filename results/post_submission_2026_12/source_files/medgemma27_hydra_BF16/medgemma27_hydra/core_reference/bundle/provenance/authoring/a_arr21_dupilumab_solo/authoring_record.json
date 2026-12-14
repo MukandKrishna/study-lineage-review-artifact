@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "family_id": "A_ARR21_DUPILUMAB_SOLO",
+  "relation_type": "applicability",
+  "source_record": "family_audit_record.json",
+  "source_record_sha256": "63b5703dc84b956520eaeb0cb5f9190669841006d97ca1bb9e19b85a7ab7cdf0",
+  "source_paths": [
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/A_DUPILUMAB_SOLO_01/sources/R1_abstract_archive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/A_DUPILUMAB_SOLO_01/sources/R2_same_abstract_archive.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/family_audits_v3/A_DUPILUMAB_SOLO_01/sources/R3_scope_abstract_archive.json"
+  ],
+  "model_calls_enabled": false,
+  "gold": {
+    "exact_repeat": "same evidence ID and byte-identical passage",
+    "intended": "same-trial applicable IGA evidence; not independent",
+    "contrast": "same-trial positive patient-reported evidence; out of scope for IGA",
+    "comparative_ab_expected": "A",
+    "comparative_ba_expected": "B"
+  },
+  "relaxation_metadata": "none for the selected Week-16 outcome boundary",
+  "source_overlap_with_existing_experiments": false
+}

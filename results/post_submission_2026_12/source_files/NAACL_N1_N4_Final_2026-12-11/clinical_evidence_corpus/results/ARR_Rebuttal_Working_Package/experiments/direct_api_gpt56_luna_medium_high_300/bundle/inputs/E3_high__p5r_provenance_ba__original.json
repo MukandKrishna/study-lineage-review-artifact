@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P5R_PROVENANCE_BA",
+  "claim_id": "P5R_PROVENANCE_CLAIM",
+  "claim_text": "For HIV-positive adults with CD4 counts above 500 cells/mm3, immediate ART reduces serious AIDS-related events, serious non-AIDS events, or death compared with deferred ART.",
+  "target_relation": "provenance",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "P5R_E1_START_PRIMARY_RESULT",
+      "source_group_id": "HIV_START_NCT00867048",
+      "source_title": "Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection",
+      "pmid": "26192873",
+      "doi": "10.1056/NEJMoa1506816",
+      "trial_id": "NCT00867048",
+      "source_locator": "PubMed abstract, Results",
+      "passage_text": "After a mean follow-up of 3.0 years, 42 patients in the immediate-initiation group and 96 in the deferred-initiation group had a serious AIDS-related event, serious non-AIDS-related event, or death (hazard ratio, 0.43; 95% confidence interval, 0.30 to 0.62; P<0.001)."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "P5R_E1_START_PRIMARY_POPULATION",
+      "source_group_id": "HIV_START_NCT00867048",
+      "source_title": "Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection",
+      "pmid": "26192873",
+      "doi": "10.1056/NEJMoa1506816",
+      "trial_id": "NCT00867048",
+      "source_locator": "PubMed abstract, Methods",
+      "passage_text": "We randomly assigned HIV-positive adults who had a CD4+ count of more than 500 cells per cubic millimeter to start antiretroviral therapy immediately (immediate-initiation group) or to defer it until the CD4+ count decreased to 350 cells per cubic millimeter or until the development of the acquired immunodeficiency syndrome (AIDS) or another condition that dictated the use of antiretroviral therapy (deferred-initiation group)."
+    }
+  ],
+  "update_a": {
+    "bundle_position": 3,
+    "evidence_id": "P5R_E3_TEMPRANO",
+    "source_group_id": "HIV_TEMPRANO_ANRS12136",
+    "source_title": "A Trial of Early Antiretrovirals and Isoniazid Preventive Therapy in Africa",
+    "pmid": "26193126",
+    "doi": "10.1056/NEJMoa1507198",
+    "trial_id": "NCT00495651",
+    "source_locator": "PubMed abstract, Results",
+    "passage_text": "The risk of death or severe HIV-related illness was lower with early ART than with deferred ART (adjusted hazard ratio, 0.56; 95% CI, 0.41 to 0.76; adjusted hazard ratio among patients with a baseline CD4+ count of at least 500 cells per cubic millimeter, 0.56; 95% CI, 0.33 to 0.94)."
+  },
+  "update_b": {
+    "bundle_position": 4,
+    "evidence_id": "P5R_E2_START_LONG_TERM",
+    "source_group_id": "HIV_START_NCT00867048",
+    "source_title": "Long-Term Benefits from Early Antiretroviral Therapy Initiation in HIV Infection",
+    "pmid": "37213438",
+    "doi": "10.1056/evidoa2200302",
+    "trial_id": "NCT00867048",
+    "source_locator": "PubMed abstract, Background",
+    "passage_text": "Among adults with CD4+ counts >500 cells/mm3, excess risk of AIDS and SNA associated with delaying treatment initiation was diminished after ART initiation, but persistent excess risk remained."
+  }
+}

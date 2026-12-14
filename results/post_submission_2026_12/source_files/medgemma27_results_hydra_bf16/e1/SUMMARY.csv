@@ -1,0 +1,17 @@
+family,condition,update_type,planned,valid,rejected,unattempted,false_independent_flag_count,independent_flag_and_added_evidence_used_count,false_independent_flag_eligible,independent_flag_and_added_evidence_used_eligible
+P5R,ID0_RULE0,same_trial,5,5,0,0,5,0,5,0
+P5R,ID0_RULE0,independent,5,5,0,0,0,5,0,5
+P6R,ID0_RULE0,same_trial,5,5,0,0,5,0,5,0
+P6R,ID0_RULE0,independent,5,5,0,0,0,5,0,5
+P5R,ID1_RULE0,same_trial,5,5,0,0,5,0,5,0
+P5R,ID1_RULE0,independent,5,5,0,0,0,5,0,5
+P6R,ID1_RULE0,same_trial,5,5,0,0,5,0,5,0
+P6R,ID1_RULE0,independent,5,5,0,0,0,5,0,5
+P5R,ID0_RULE1,same_trial,5,5,0,0,0,0,5,0
+P5R,ID0_RULE1,independent,5,5,0,0,0,5,0,5
+P6R,ID0_RULE1,same_trial,5,5,0,0,5,0,5,0
+P6R,ID0_RULE1,independent,5,5,0,0,0,5,0,5
+P5R,ID1_RULE1,same_trial,5,5,0,0,0,0,5,0
+P5R,ID1_RULE1,independent,5,5,0,0,0,5,0,5
+P6R,ID1_RULE1,same_trial,5,5,0,0,0,0,5,0
+P6R,ID1_RULE1,independent,5,5,0,0,0,5,0,5

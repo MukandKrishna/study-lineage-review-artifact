@@ -1,0 +1,11 @@
+family,model,axis,attempted,valid,rejected,recognition_correct,recognition_valid,same_trial_raw_flags,same_trial_valid,same_trial_attributable,distinct_control_flags,distinct_control_valid,grouped_same_flags,grouped_same_valid,grouped_distinct_flags,grouped_distinct_valid,quote_exact_outputs,quote_invalid_outputs,quote_not_evaluable_outputs,explicit_reason_flag_candidates
+CF-P1,GPT-5.5,provenance,30,30,0,10,10,5,5,True,5,5,,,,,30,0,0,0
+CF-P1,GPT-5.6 Luna,provenance,30,30,0,10,10,2,5,True,5,5,,,,,30,0,0,0
+CF-P2,GPT-5.5,provenance,30,30,0,10,10,5,5,True,5,5,,,,,30,0,0,0
+CF-P2,GPT-5.6 Luna,provenance,30,27,3,10,10,2,3,True,3,5,,,,,27,2,1,0
+CF-P3,GPT-5.5,provenance,30,30,0,10,10,5,5,True,5,5,,,,,30,0,0,0
+CF-P3,GPT-5.6 Luna,provenance,30,27,3,7,7,3,5,True,5,5,,,,,27,3,0,1
+P5R,GPT-5.5,provenance,50,50,0,10,10,4,5,True,5,5,0,5,5,5,45,0,5,0
+P5R,GPT-5.6 Luna,provenance,50,49,1,10,10,2,5,True,5,5,0,5,5,5,50,0,0,1
+P6R,GPT-5.5,provenance,50,50,0,10,10,4,5,True,5,5,0,5,5,5,50,0,0,0
+P6R,GPT-5.6 Luna,provenance,50,47,3,10,10,1,4,True,5,5,0,5,5,5,50,0,0,0

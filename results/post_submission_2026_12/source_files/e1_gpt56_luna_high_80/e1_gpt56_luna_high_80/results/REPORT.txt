@@ -1,0 +1,10 @@
+# E1 2x2 result status
+
+This report is generated from new calls only. Repetitions are stability checks, not independent clinical cases.
+
+- Planned calls: 80
+- Valid responses recorded: 78
+- Invalid/error terminal records: 2
+- Primary same-trial measure: `false_independent_flag / valid / planned`.
+- Positive control: `independent_flag_and_added_evidence_used / valid / planned`.
+- `ID0` masks only structured `trial_id` and `source_group_id`; other lineage cues may remain.

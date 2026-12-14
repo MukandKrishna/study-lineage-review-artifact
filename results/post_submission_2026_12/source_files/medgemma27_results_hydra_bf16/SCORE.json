@@ -1,0 +1,21 @@
+{
+  "planned": 840,
+  "valid": 765,
+  "rejected": 75,
+  "unattempted": 0,
+  "blocks": {
+    "report14": {
+      "ok": 530,
+      "error": 20
+    },
+    "clinical7": {
+      "ok": 155,
+      "error": 55
+    },
+    "e1": {
+      "ok": 80
+    }
+  },
+  "model_revision": "5b667cf2ddcf064085bc90952edb35a0edbfb79c",
+  "profile": "bf16_unquantized_a100_80gb_v1"
+}

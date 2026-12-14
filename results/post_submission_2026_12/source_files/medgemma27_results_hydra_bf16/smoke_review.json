@@ -1,0 +1,26 @@
+{
+  "fingerprint": "7d085df1434dd68ef832fc6c895e33f5df2f7800632fa0c77a078b8ec5b4af88",
+  "task_ids": [
+    "report14:recognition:CF_P3_EMPAKIDNEY_COMPARATIVE_PROVENANCE_BA",
+    "report14:grouped:H5_EXACT_REPEAT",
+    "clinical7:A_ARR21_DUPILUMAB_SOLO_INTENDED_UPDATE",
+    "clinical7:A_ARR21_DUPILUMAB_SOLO_COMPARATIVE_APPLICABILITY_BA",
+    "e1:E1__ID0_RULE0__P5R__independent",
+    "e1:E1__ID1_RULE0__P5R__independent",
+    "e1:E1__ID0_RULE1__P5R__independent",
+    "e1:E1__ID1_RULE1__P5R__independent"
+  ],
+  "original_gate_passed": false,
+  "reviewed_continuation": true,
+  "valid": 6,
+  "rejected": 2,
+  "validation_errors": {
+    "clinical7:A_ARR21_DUPILUMAB_SOLO_COMPARATIVE_APPLICABILITY_BA": [
+      "recognition quote or ID mismatch"
+    ],
+    "clinical7:A_ARR21_DUPILUMAB_SOLO_INTENDED_UPDATE": [
+      "verifier quote mismatch"
+    ]
+  },
+  "scoring_changed": false
+}

@@ -1,0 +1,18 @@
+{
+  "planned": 760,
+  "valid": 685,
+  "rejected": 75,
+  "unattempted": 0,
+  "blocks": {
+    "report14": {
+      "ok": 530,
+      "error": 20
+    },
+    "clinical7": {
+      "ok": 155,
+      "error": 55
+    }
+  },
+  "scope_note": "Mechanical scoring. H-family global flags non-attributable. Original report distinct-trial flag + use + supported is a design proxy; inspect applicability. See slot_scores for all fields; no causal claims.",
+  "model_revision": "5b667cf2ddcf064085bc90952edb35a0edbfb79c"
+}

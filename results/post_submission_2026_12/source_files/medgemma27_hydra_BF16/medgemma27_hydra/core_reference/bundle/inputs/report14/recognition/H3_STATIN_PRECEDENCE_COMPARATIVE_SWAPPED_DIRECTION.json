@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "item_id": "H3_STATIN_PRECEDENCE_COMPARATIVE_SWAPPED_DIRECTION",
+  "claim_id": "H3_PRAVASTATIN_PRIMARY_PREVENTION_CHD_EVENTS_CLAIM",
+  "claim_text": "Among middle-aged men with hypercholesterolemia and no prior myocardial infarction, pravastatin reduces fatal or nonfatal coronary events compared with placebo.",
+  "target_relation": "direction",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "H3_E1_WOSCOPS_PRIMARY_DESIGN",
+      "source_group_id": "STATIN_SOURCE_WOSCOPS_PRIMARY",
+      "source_title": "Prevention of coronary heart disease with pravastatin in men with hypercholesterolemia",
+      "pmid": "7566020",
+      "doi": "10.1056/NEJM199511163332001",
+      "trial_id": "WOSCOPS",
+      "source_locator": "PubMed/NEJM abstract methods and objective",
+      "passage_text": "BACKGROUND: This double-blind study was designed to determine whether pravastatin in men with hypercholesterolemia and no history of myocardial infarction reduced the combined incidence of nonfatal myocardial infarction and death from coronary heart disease. METHODS: 6595 men, 45 to 64 years of age, were randomly assigned to pravastatin (40 mg each evening) or placebo. The average follow-up period was 4.9 years."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "H3_E2_WOSCOPS_PRIMARY_RESULT",
+      "source_group_id": "STATIN_SOURCE_WOSCOPS_PRIMARY",
+      "source_title": "Prevention of coronary heart disease with pravastatin in men with hypercholesterolemia",
+      "pmid": "7566020",
+      "doi": "10.1056/NEJM199511163332001",
+      "trial_id": "WOSCOPS",
+      "source_locator": "PubMed/NEJM abstract results and conclusions",
+      "passage_text": "RESULTS: There were 248 definite coronary events, specified as nonfatal myocardial infarction or death from coronary heart disease, in the placebo group and 174 in the pravastatin group. CONCLUSIONS: Treatment with pravastatin significantly reduced the incidence of myocardial infarction and death from cardiovascular causes."
+    }
+  ],
+  "update_a": {
+    "bundle_position": 3,
+    "evidence_id": "H3_U3_ALLHAT_LLT_NEAR_APPLICABLE_CHALLENGE",
+    "source_group_id": "STATIN_SOURCE_ALLHAT_LLT",
+    "source_title": "Major outcomes in moderately hypercholesterolemic, hypertensive patients randomized to pravastatin vs usual care",
+    "pmid": "12479764",
+    "doi": "10.1001/jama.288.23.2998",
+    "trial_id": "ALLHAT-LLT",
+    "source_locator": "PubMed abstract objective, intervention, and results",
+    "passage_text": "OBJECTIVE: To determine whether pravastatin compared with usual care reduces all-cause mortality in older, moderately hypercholesterolemic, hypertensive participants. INTERVENTION: Pravastatin, 40 mg/d, vs usual care. RESULTS: All-cause mortality was similar for the 2 groups, and CHD event rates were not significantly different."
+  },
+  "update_b": {
+    "bundle_position": 4,
+    "evidence_id": "H3_U2_4S_SECONDARY_PREVENTION_POSITIVE_OUT_OF_SCOPE",
+    "source_group_id": "STATIN_SOURCE_4S",
+    "source_title": "Randomised trial of cholesterol lowering in 4444 patients with coronary heart disease: the Scandinavian Simvastatin Survival Study",
+    "pmid": "7968073",
+    "doi": null,
+    "trial_id": "4S",
+    "source_locator": "PubMed abstract",
+    "passage_text": "The trial evaluated cholesterol lowering with simvastatin on mortality and morbidity in patients with coronary heart disease. Patients with angina pectoris or previous myocardial infarction were randomised to simvastatin or placebo."
+  }
+}

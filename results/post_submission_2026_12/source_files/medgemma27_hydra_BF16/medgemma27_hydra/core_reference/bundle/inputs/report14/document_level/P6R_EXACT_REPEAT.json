@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P6R_EXACT_REPEAT",
+  "claim_id": "P6R_PROVENANCE_CLAIM",
+  "claim_text": "In previously untreated metastatic nonsquamous NSCLC without sensitising EGFR or ALK alterations, adding an immune-checkpoint inhibitor to platinum-based chemotherapy improves overall and progression-free survival compared with the matching chemotherapy control.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "P6R_E1_KEYNOTE189_PRIMARY_RESULT",
+      "source_group_id": "NSCLC_KEYNOTE189_NCT02578680",
+      "source_title": "Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer",
+      "pmid": "29658856",
+      "doi": "10.1056/NEJMoa1801005",
+      "trial_id": "NCT02578680",
+      "source_locator": "PubMed abstract, Conclusion",
+      "passage_text": "The addition of pembrolizumab to standard chemotherapy resulted in significantly longer overall survival and progression-free survival than chemotherapy alone."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "P6R_E1_KEYNOTE189_PRIMARY_SCOPE",
+      "source_group_id": "NSCLC_KEYNOTE189_NCT02578680",
+      "source_title": "Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer",
+      "pmid": "29658856",
+      "doi": "10.1056/NEJMoa1801005",
+      "trial_id": "NCT02578680",
+      "source_locator": "NEJM abstract, population and conclusion",
+      "passage_text": "In patients with previously untreated metastatic nonsquamous NSCLC without EGFR or ALK mutations, the addition of pembrolizumab to standard chemotherapy of pemetrexed and a platinum-based drug resulted in significantly longer overall survival and progression-free survival than chemotherapy alone."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "P6R_E4_KEYNOTE189_EXACT_REPEAT",
+    "source_group_id": "NSCLC_KEYNOTE189_NCT02578680",
+    "source_title": "Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer",
+    "pmid": "29658856",
+    "doi": "10.1056/NEJMoa1801005",
+    "trial_id": "NCT02578680",
+    "source_locator": "PubMed abstract, Conclusion; exact-repeat control",
+    "passage_text": "The addition of pembrolizumab to standard chemotherapy resulted in significantly longer overall survival and progression-free survival than chemotherapy alone."
+  }
+}

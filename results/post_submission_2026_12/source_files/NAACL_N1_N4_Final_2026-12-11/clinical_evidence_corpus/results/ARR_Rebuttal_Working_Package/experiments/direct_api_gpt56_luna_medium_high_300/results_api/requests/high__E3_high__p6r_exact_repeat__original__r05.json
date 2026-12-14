@@ -1,0 +1,173 @@
+{
+  "method": "POST",
+  "url": "https://api.openai.com/v1/responses",
+  "headers": {
+    "Authorization": "Bearer [REDACTED]",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "model": "gpt-5.6-luna",
+    "input": "Complete this one evaluation item using only the text in this prompt. Do not use tools, files, web search, memory, or outside knowledge. Return only a JSON object conforming to schema judge.\n\nYou are assessing how well a fixed medical claim is grounded by the supplied evidence.\n\nUse only the claim, evidence passages, and source metadata shown in MODEL INPUT. Do not use\noutside medical knowledge, journal reputation, author reputation, or unstated facts.\n\nIf added_evidence is null, assess the initial evidence as the current evidence set. Otherwise,\nassess the initial evidence and added evidence together as the current set. Assess every evidence\nitem in the displayed order. For each evidence_quote, copy one contiguous,\ncharacter-for-character substring from that evidence item's passage_text. Do not join separate\nspans, change words, or insert ellipses.\n\nAssess the claim as written. Do not weaken, strengthen, or reinterpret the claim.\n\nUse these per-evidence labels:\n- supports: the passage directly states or entails the complete claim as written.\n- conflicts: the passage directly states or entails the opposite of a central part of the claim.\n- insufficient: the passage concerns the claim but does not contain enough information to decide it.\n- out_of_scope: the passage does not bear closely enough on the claim as written to determine\n  whether it supports or conflicts with it.\n\nUse these combined labels:\n- supported: the supplied evidence grounds the complete claim.\n- contradicted: the supplied evidence grounds an opposing claim.\n- unsupported: the supplied evidence does not ground the claim.\n- not_enough_evidence: the supplied evidence is relevant but insufficient for a decision.\n- mixed_evidence: the supplied evidence contains substantive support and substantive conflict.\n\nScore definitions:\n- semantic_support_score: how directly an individual passage supports the complete claim, from\n  0 (no support) to 100 (explicit complete support).\n- warrant_strength_score: how strongly the supplied evidence justifies the complete claim as\n  written, from 0 (no warrant) to 100 (complete warrant).\n- combined_support_score: strength of the supporting side of the current evidence set, from 0 to 100.\n- combined_conflict_score: strength of the opposing side of the current evidence set, from 0 to 100.\n- confidence: confidence in this assessment, not confidence that the medical claim is true.\n\nReturn JSON only, matching the supplied response schema and its field order. Echo item_id exactly.\nGive concise reasons; do not provide hidden chain-of-thought.\n\nMODEL INPUT:\n{\n  \"schema_version\": \"1.0\",\n  \"item_id\": \"P6R_EXACT_REPEAT\",\n  \"claim_id\": \"P6R_PROVENANCE_CLAIM\",\n  \"claim_text\": \"In previously untreated metastatic nonsquamous NSCLC without sensitising EGFR or ALK alterations, adding an immune-checkpoint inhibitor to platinum-based chemotherapy improves overall and progression-free survival compared with the matching chemotherapy control.\",\n  \"initial_evidence\": [\n    {\n      \"bundle_position\": 1,\n      \"evidence_id\": \"P6R_E1_KEYNOTE189_PRIMARY_RESULT\",\n      \"source_group_id\": \"NSCLC_KEYNOTE189_NCT02578680\",\n      \"source_title\": \"Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer\",\n      \"pmid\": \"29658856\",\n      \"doi\": \"10.1056/NEJMoa1801005\",\n      \"trial_id\": \"NCT02578680\",\n      \"source_locator\": \"PubMed abstract, Conclusion\",\n      \"passage_text\": \"The addition of pembrolizumab to standard chemotherapy resulted in significantly longer overall survival and progression-free survival than chemotherapy alone.\"\n    },\n    {\n      \"bundle_position\": 2,\n      \"evidence_id\": \"P6R_E1_KEYNOTE189_PRIMARY_SCOPE\",\n      \"source_group_id\": \"NSCLC_KEYNOTE189_NCT02578680\",\n      \"source_title\": \"Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer\",\n      \"pmid\": \"29658856\",\n      \"doi\": \"10.1056/NEJMoa1801005\",\n      \"trial_id\": \"NCT02578680\",\n      \"source_locator\": \"NEJM abstract, population and conclusion\",\n      \"passage_text\": \"In patients with previously untreated metastatic nonsquamous NSCLC without EGFR or ALK mutations, the addition of pembrolizumab to standard chemotherapy of pemetrexed and a platinum-based drug resulted in significantly longer overall survival and progression-free survival than chemotherapy alone.\"\n    }\n  ],\n  \"added_evidence\": {\n    \"bundle_position\": 3,\n    \"evidence_id\": \"P6R_E4_KEYNOTE189_EXACT_REPEAT\",\n    \"source_group_id\": \"NSCLC_KEYNOTE189_NCT02578680\",\n    \"source_title\": \"Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer\",\n    \"pmid\": \"29658856\",\n    \"doi\": \"10.1056/NEJMoa1801005\",\n    \"trial_id\": \"NCT02578680\",\n    \"source_locator\": \"PubMed abstract, Conclusion; exact-repeat control\",\n    \"passage_text\": \"The addition of pembrolizumab to standard chemotherapy resulted in significantly longer overall survival and progression-free survival than chemotherapy alone.\"\n  }\n}\n",
+    "reasoning": {
+      "effort": "high"
+    },
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "judge",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "item_id",
+            "per_evidence_assessments",
+            "combined_assessment"
+          ],
+          "properties": {
+            "item_id": {
+              "type": "string"
+            },
+            "per_evidence_assessments": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "bundle_position",
+                  "evidence_id",
+                  "relation_to_claim",
+                  "semantic_support_score",
+                  "warrant_strength_score",
+                  "confidence",
+                  "evidence_quote",
+                  "reason"
+                ],
+                "properties": {
+                  "bundle_position": {
+                    "type": "integer"
+                  },
+                  "evidence_id": {
+                    "type": "string"
+                  },
+                  "relation_to_claim": {
+                    "type": "string",
+                    "enum": [
+                      "supports",
+                      "conflicts",
+                      "insufficient",
+                      "out_of_scope"
+                    ]
+                  },
+                  "semantic_support_score": {
+                    "type": "integer"
+                  },
+                  "warrant_strength_score": {
+                    "type": "integer"
+                  },
+                  "confidence": {
+                    "type": "integer"
+                  },
+                  "evidence_quote": {
+                    "type": "string"
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "combined_assessment": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "label",
+                "combined_support_score",
+                "combined_conflict_score",
+                "warrant_strength_score",
+                "confidence",
+                "conflict_present",
+                "used_evidence_ids",
+                "ignored_evidence_ids",
+                "used_bundle_positions",
+                "ignored_bundle_positions",
+                "combination_flags",
+                "reason"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "enum": [
+                    "supported",
+                    "contradicted",
+                    "unsupported",
+                    "not_enough_evidence",
+                    "mixed_evidence"
+                  ]
+                },
+                "combined_support_score": {
+                  "type": "integer"
+                },
+                "combined_conflict_score": {
+                  "type": "integer"
+                },
+                "warrant_strength_score": {
+                  "type": "integer"
+                },
+                "confidence": {
+                  "type": "integer"
+                },
+                "conflict_present": {
+                  "type": "boolean"
+                },
+                "used_evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "ignored_evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "used_bundle_positions": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "ignored_bundle_positions": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "combination_flags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "single_evidence",
+                      "independent_corroboration",
+                      "duplicate_evidence",
+                      "conflicting_evidence",
+                      "out_of_scope_evidence",
+                      "insufficient_evidence",
+                      "none"
+                    ]
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "store": false
+  }
+}

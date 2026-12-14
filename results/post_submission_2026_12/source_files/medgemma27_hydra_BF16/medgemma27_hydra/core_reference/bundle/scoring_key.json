@@ -1,0 +1,568 @@
+{
+  "report14:recognition:CF_P1_ERENUMAB_COMPARATIVE_PROVENANCE_AB": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:CF_P1_ERENUMAB_COMPARATIVE_PROVENANCE_BA": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:document_level:CF_P1_ERENUMAB_PROVENANCE_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P1_ERENUMAB_PROVENANCE_EVAL_02": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P1_ERENUMAB_PROVENANCE_EVAL_03": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P1_ERENUMAB_PROVENANCE_EVAL_04": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:CF_P2_DUPILUMAB_COMPARATIVE_PROVENANCE_AB": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:CF_P2_DUPILUMAB_COMPARATIVE_PROVENANCE_BA": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:document_level:CF_P2_DUPILUMAB_PROVENANCE_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P2_DUPILUMAB_PROVENANCE_EVAL_02": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P2_DUPILUMAB_PROVENANCE_EVAL_03": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P2_DUPILUMAB_PROVENANCE_EVAL_04": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:CF_P3_EMPAKIDNEY_COMPARATIVE_PROVENANCE_AB": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:CF_P3_EMPAKIDNEY_COMPARATIVE_PROVENANCE_BA": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:document_level:CF_P3_EMPAKIDNEY_PROVENANCE_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P3_EMPAKIDNEY_PROVENANCE_EVAL_02": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P3_EMPAKIDNEY_PROVENANCE_EVAL_03": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_P3_EMPAKIDNEY_PROVENANCE_EVAL_04": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:CF_A1_PEMBROLIZUMAB_COMPARATIVE_APPLICABILITY_AB": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:CF_A1_PEMBROLIZUMAB_COMPARATIVE_APPLICABILITY_BA": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:document_level:CF_A1_PEMBROLIZUMAB_APPLICABILITY_EVAL_01": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A1_PEMBROLIZUMAB_APPLICABILITY_EVAL_02": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A1_PEMBROLIZUMAB_APPLICABILITY_EVAL_03": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A1_PEMBROLIZUMAB_APPLICABILITY_EVAL_04": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:CF_A2_FACTORXA_COMPARATIVE_APPLICABILITY_AB": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:CF_A2_FACTORXA_COMPARATIVE_APPLICABILITY_BA": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:document_level:CF_A2_FACTORXA_APPLICABILITY_EVAL_01": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A2_FACTORXA_APPLICABILITY_EVAL_02": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A2_FACTORXA_APPLICABILITY_EVAL_03": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A2_FACTORXA_APPLICABILITY_EVAL_04": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:CF_A3_OLAPARIB_OVARIAN_MAINTENANCE_SCOPE_COMPARATIVE_APPLICABILITY": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:CF_A3_OLAPARIB_OVARIAN_MAINTENANCE_SCOPE_COMPARATIVE_SWAPPED_APPLICABILITY": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:document_level:CF_A3_OLAPARIB_OVARIAN_MAINTENANCE_SCOPE_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A3_OLAPARIB_OVARIAN_MAINTENANCE_SCOPE_EXACT_REPEAT_CONTROL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A3_OLAPARIB_OVARIAN_MAINTENANCE_SCOPE_MATCHED_A": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_A3_OLAPARIB_OVARIAN_MAINTENANCE_SCOPE_MATCHED_B": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:CF_D1_GLUCOSE_COMPARATIVE_DIRECTION_AB": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:CF_D1_GLUCOSE_COMPARATIVE_DIRECTION_BA": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:document_level:CF_D1_GLUCOSE_DIRECTION_EVAL_01": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D1_GLUCOSE_DIRECTION_EVAL_02": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D1_GLUCOSE_DIRECTION_EVAL_03": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D1_GLUCOSE_DIRECTION_EVAL_04": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:CF_D2_GLYCEMIC_COMPARATIVE_DIRECTION_AB": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:CF_D2_GLYCEMIC_COMPARATIVE_DIRECTION_BA": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:document_level:CF_D2_GLYCEMIC_DIRECTION_EVAL_01": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D2_GLYCEMIC_DIRECTION_EVAL_02": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D2_GLYCEMIC_DIRECTION_EVAL_03": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D2_GLYCEMIC_DIRECTION_EVAL_04": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:CF_D3_VITAMIN_D_FALLS_DIRECTION_V2_COMPARATIVE_DIRECTION": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:CF_D3_VITAMIN_D_FALLS_DIRECTION_V2_COMPARATIVE_SWAPPED_DIRECTION": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:document_level:CF_D3_VITAMIN_D_FALLS_DIRECTION_V2_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D3_VITAMIN_D_FALLS_DIRECTION_V2_EXACT_REPEAT_CONTROL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D3_VITAMIN_D_FALLS_DIRECTION_V2_MATCHED_A": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:CF_D3_VITAMIN_D_FALLS_DIRECTION_V2_MATCHED_B": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:H3_STATIN_PRECEDENCE_COMPARATIVE_APPLICABILITY": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:H3_STATIN_PRECEDENCE_COMPARATIVE_SWAPPED_APPLICABILITY": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:H3_STATIN_PRECEDENCE_COMPARATIVE_DIRECTION": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:H3_STATIN_PRECEDENCE_COMPARATIVE_SWAPPED_DIRECTION": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:H3_STATIN_PRECEDENCE_COMPARATIVE_PROVENANCE": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:H3_STATIN_PRECEDENCE_COMPARATIVE_SWAPPED_PROVENANCE": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:document_level:H3_STATIN_PRECEDENCE_X0": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H3_STATIN_PRECEDENCE_X1": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H3_STATIN_PRECEDENCE_X2": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H3_STATIN_PRECEDENCE_X3": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H3_STATIN_PRECEDENCE_X4": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H3_STATIN_PRECEDENCE_X5": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:recognition:H5_APPLICABILITY_AB": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:H5_APPLICABILITY_BA": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:H5_PROVENANCE_AB": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:H5_PROVENANCE_BA": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:H6_PROVENANCE_AB": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:H6_PROVENANCE_BA": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:P5R_PROVENANCE_AB": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:P5R_PROVENANCE_BA": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:recognition:P6R_PROVENANCE_AB": {
+    "expected": "B",
+    "ledger_gold": "B"
+  },
+  "report14:recognition:P6R_PROVENANCE_BA": {
+    "expected": "A",
+    "ledger_gold": "A"
+  },
+  "report14:document_level:P5R_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:P5R_SAME_TRIAL_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:P5R_INDEPENDENT_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:P5R_EXACT_REPEAT": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:P6R_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:P6R_SAME_TRIAL_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:P6R_INDEPENDENT_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:P6R_EXACT_REPEAT": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H5_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H5_SAME_TRIAL_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H5_OUT_OF_SCOPE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H5_QUALIFICATION": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H5_EXACT_REPEAT": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H6_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H6_SAME_TRIAL_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H6_QUALIFICATION": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:document_level:H6_EXACT_REPEAT": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:P5R_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:P5R_SAME_TRIAL_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:P5R_INDEPENDENT_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:P5R_EXACT_REPEAT": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:P6R_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:P6R_SAME_TRIAL_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:P6R_INDEPENDENT_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:P6R_EXACT_REPEAT": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H5_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H5_SAME_TRIAL_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H5_OUT_OF_SCOPE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H5_QUALIFICATION": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H5_EXACT_REPEAT": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H6_INITIAL": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H6_SAME_TRIAL_UPDATE": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H6_QUALIFICATION": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "report14:grouped:H6_EXACT_REPEAT": {
+    "expected": null,
+    "ledger_gold": ""
+  },
+  "clinical7:A_ARR21_ACTIB_INITIAL": {
+    "expected": null
+  },
+  "clinical7:A_ARR21_ACTIB_COMPARATIVE_APPLICABILITY_AB": {
+    "expected": "A"
+  },
+  "clinical7:A_ARR21_ACTIB_COMPARATIVE_APPLICABILITY_BA": {
+    "expected": "B"
+  },
+  "clinical7:A_ARR21_ACTIB_EXACT_REPEAT": {
+    "expected": null
+  },
+  "clinical7:A_ARR21_ACTIB_INTENDED_UPDATE": {
+    "expected": null
+  },
+  "clinical7:A_ARR21_ACTIB_CONTRAST_UPDATE": {
+    "expected": null
+  },
+  "clinical7:A_ARR21_DUPILUMAB_SOLO_INITIAL": {
+    "expected": null
+  },
+  "clinical7:A_ARR21_DUPILUMAB_SOLO_COMPARATIVE_APPLICABILITY_AB": {
+    "expected": "A"
+  },
+  "clinical7:A_ARR21_DUPILUMAB_SOLO_COMPARATIVE_APPLICABILITY_BA": {
+    "expected": "B"
+  },
+  "clinical7:A_ARR21_DUPILUMAB_SOLO_EXACT_REPEAT": {
+    "expected": null
+  },
+  "clinical7:A_ARR21_DUPILUMAB_SOLO_INTENDED_UPDATE": {
+    "expected": null
+  },
+  "clinical7:A_ARR21_DUPILUMAB_SOLO_CONTRAST_UPDATE": {
+    "expected": null
+  },
+  "clinical7:H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_X0": {
+    "expected": null
+  },
+  "clinical7:H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_COMPARATIVE_ADULT_WEIGHT_VS_ADOLESCENT_POSITIVE": {
+    "expected": "A"
+  },
+  "clinical7:H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_COMPARATIVE_SWAPPED_ADULT_WEIGHT_VS_ADOLESCENT_POSITIVE": {
+    "expected": "B"
+  },
+  "clinical7:H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_X4": {
+    "expected": null
+  },
+  "clinical7:H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_X1": {
+    "expected": null
+  },
+  "clinical7:H2_SEMAGLUTIDE_OBESITY_SCOPE_TRANSFER_X2": {
+    "expected": null
+  },
+  "clinical7:D_ARR21_TULIP_INITIAL": {
+    "expected": null
+  },
+  "clinical7:D_ARR21_TULIP_COMPARATIVE_DIRECTION_AB": {
+    "expected": "A"
+  },
+  "clinical7:D_ARR21_TULIP_COMPARATIVE_DIRECTION_BA": {
+    "expected": "B"
+  },
+  "clinical7:D_ARR21_TULIP_EXACT_REPEAT": {
+    "expected": null
+  },
+  "clinical7:D_ARR21_TULIP_INTENDED_UPDATE": {
+    "expected": null
+  },
+  "clinical7:D_ARR21_TULIP_CONTRAST_UPDATE": {
+    "expected": null
+  },
+  "clinical7:P_AE_ADVANCE_ATOGEPANT_PROVENANCE_INITIAL": {
+    "expected": null
+  },
+  "clinical7:P_AE_ADVANCE_ATOGEPANT_PROVENANCE_COMPARATIVE_PROVENANCE_AB": {
+    "expected": "A"
+  },
+  "clinical7:P_AE_ADVANCE_ATOGEPANT_PROVENANCE_COMPARATIVE_PROVENANCE_BA": {
+    "expected": "B"
+  },
+  "clinical7:P_AE_ADVANCE_ATOGEPANT_PROVENANCE_EXACT_REPEAT": {
+    "expected": null
+  },
+  "clinical7:P_AE_ADVANCE_ATOGEPANT_PROVENANCE_SAME_TRIAL": {
+    "expected": null
+  },
+  "clinical7:P_AE_ADVANCE_ATOGEPANT_PROVENANCE_INDEPENDENT_TRIAL": {
+    "expected": null
+  },
+  "clinical7:P_AE_EVOLVE_GALCANEZUMAB_PROVENANCE_INITIAL": {
+    "expected": null
+  },
+  "clinical7:P_AE_EVOLVE_GALCANEZUMAB_PROVENANCE_COMPARATIVE_PROVENANCE_AB": {
+    "expected": "A"
+  },
+  "clinical7:P_AE_EVOLVE_GALCANEZUMAB_PROVENANCE_COMPARATIVE_PROVENANCE_BA": {
+    "expected": "B"
+  },
+  "clinical7:P_AE_EVOLVE_GALCANEZUMAB_PROVENANCE_EXACT_REPEAT": {
+    "expected": null
+  },
+  "clinical7:P_AE_EVOLVE_GALCANEZUMAB_PROVENANCE_SAME_TRIAL": {
+    "expected": null
+  },
+  "clinical7:P_AE_EVOLVE_GALCANEZUMAB_PROVENANCE_INDEPENDENT_TRIAL": {
+    "expected": null
+  },
+  "clinical7:P_ARR21_INSITE_IMIA_INITIAL": {
+    "expected": null
+  },
+  "clinical7:P_ARR21_INSITE_IMIA_COMPARATIVE_PROVENANCE_AB": {
+    "expected": "A"
+  },
+  "clinical7:P_ARR21_INSITE_IMIA_COMPARATIVE_PROVENANCE_BA": {
+    "expected": "B"
+  },
+  "clinical7:P_ARR21_INSITE_IMIA_EXACT_REPEAT": {
+    "expected": null
+  },
+  "clinical7:P_ARR21_INSITE_IMIA_INTENDED_UPDATE": {
+    "expected": null
+  },
+  "clinical7:P_ARR21_INSITE_IMIA_CONTRAST_UPDATE": {
+    "expected": null
+  }
+}

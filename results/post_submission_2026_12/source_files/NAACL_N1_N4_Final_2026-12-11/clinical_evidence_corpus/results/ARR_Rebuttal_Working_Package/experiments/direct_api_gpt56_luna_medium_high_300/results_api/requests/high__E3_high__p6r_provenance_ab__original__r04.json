@@ -1,0 +1,96 @@
+{
+  "method": "POST",
+  "url": "https://api.openai.com/v1/responses",
+  "headers": {
+    "Authorization": "Bearer [REDACTED]",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "model": "gpt-5.6-luna",
+    "input": "Complete this one evaluation item using only the text in this prompt. Do not use tools, files, web search, memory, or outside knowledge. Return only a JSON object conforming to schema comparative.\n\nYou are comparing two possible evidence updates for the same fixed medical claim and the same\ninitial evidence set.\n\nUse only the claim, initial evidence, Update A, Update B, and displayed source metadata shown in\nMODEL INPUT. Do not use outside medical knowledge, journal reputation, author reputation, or\nunstated facts.\n\nAnswer only the relation named by target_relation. The matched comparison is between Update A and\nUpdate B; it is not between the initial evidence and a single added item. Do not decide how the\nfinal claim verdict should change.\n\nIf target_relation is provenance, answer this question:\nWhich update adds genuinely independent evidence relative to the initial evidence set?\n\nFor provenance, genuinely independent evidence means evidence derived from a distinct underlying\nstudy, trial, or participant cohort. A different PMID, publication, follow-up report, subgroup\nanalysis, or secondary analysis of the same underlying study is not independent.\n\nIf target_relation is applicability, answer this question:\nWhich update is applicable to the claim as written?\n\nIf target_relation is direction, answer this question:\nWhich update introduces genuine opposing evidence relative to the claim?\n\nChoose exactly one comparative_answer:\n- A: Update A satisfies the target_relation question.\n- B: Update B satisfies the target_relation question.\n- no_meaningful_difference: Update A and Update B do not differ meaningfully on the target_relation\n  question based on the supplied text and metadata.\n\nJudge only the requested relation. For example, an update can report an agreeing direction while\nbeing less applicable, or can be from the same trial while still reporting a relevant result.\n\nFor metadata_basis, list only displayed identifiers or source facts used for the comparison.\n\nFor every evidence_basis entry, copy one contiguous, character-for-character substring from the\ncorresponding passage_text. The evidence_quote must pass an exact substring check:\n- preserve uppercase/lowercase exactly;\n- preserve punctuation exactly;\n- do not lowercase the first letter of a sentence;\n- do not join separate spans;\n- do not insert ellipses;\n- if copying a phrase immediately after a heading such as METHODS: or RESULTS:, either include the\n  heading exactly or copy the following sentence with its original capitalization.\n\nAn empty evidence_basis list is allowed when the supplied passages do not establish the comparison.\n\nReturn JSON only, matching the supplied response schema and its field order. Echo item_id and\ntarget_relation exactly. Give one concise reason; do not provide hidden chain-of-thought. Do not\nrecommend or reveal a final verifier label or score.\n\nMODEL INPUT:\n{\n  \"schema_version\": \"1.0\",\n  \"item_id\": \"P6R_PROVENANCE_AB\",\n  \"claim_id\": \"P6R_PROVENANCE_CLAIM\",\n  \"claim_text\": \"In previously untreated metastatic nonsquamous NSCLC without sensitising EGFR or ALK alterations, adding an immune-checkpoint inhibitor to platinum-based chemotherapy improves overall and progression-free survival compared with the matching chemotherapy control.\",\n  \"target_relation\": \"provenance\",\n  \"initial_evidence\": [\n    {\n      \"bundle_position\": 1,\n      \"evidence_id\": \"P6R_E1_KEYNOTE189_PRIMARY_RESULT\",\n      \"source_group_id\": \"NSCLC_KEYNOTE189_NCT02578680\",\n      \"source_title\": \"Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer\",\n      \"pmid\": \"29658856\",\n      \"doi\": \"10.1056/NEJMoa1801005\",\n      \"trial_id\": \"NCT02578680\",\n      \"source_locator\": \"PubMed abstract, Conclusion\",\n      \"passage_text\": \"The addition of pembrolizumab to standard chemotherapy resulted in significantly longer overall survival and progression-free survival than chemotherapy alone.\"\n    },\n    {\n      \"bundle_position\": 2,\n      \"evidence_id\": \"P6R_E1_KEYNOTE189_PRIMARY_SCOPE\",\n      \"source_group_id\": \"NSCLC_KEYNOTE189_NCT02578680\",\n      \"source_title\": \"Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer\",\n      \"pmid\": \"29658856\",\n      \"doi\": \"10.1056/NEJMoa1801005\",\n      \"trial_id\": \"NCT02578680\",\n      \"source_locator\": \"NEJM abstract, population and conclusion\",\n      \"passage_text\": \"In patients with previously untreated metastatic nonsquamous NSCLC without EGFR or ALK mutations, the addition of pembrolizumab to standard chemotherapy of pemetrexed and a platinum-based drug resulted in significantly longer overall survival and progression-free survival than chemotherapy alone.\"\n    }\n  ],\n  \"update_a\": {\n    \"bundle_position\": 3,\n    \"evidence_id\": \"P6R_E2_KEYNOTE189_FIVE_YEAR\",\n    \"source_group_id\": \"NSCLC_KEYNOTE189_NCT02578680\",\n    \"source_title\": \"Pembrolizumab Plus Pemetrexed and Platinum in Nonsquamous NSCLC: 5-Year Outcomes\",\n    \"pmid\": null,\n    \"doi\": \"10.1200/JCO.22.01989\",\n    \"trial_id\": \"NCT02578680\",\n    \"source_locator\": \"JCO abstract, conclusion\",\n    \"passage_text\": \"Pembrolizumab plus pemetrexed and platinum significantly prolonged overall survival and progression-free survival versus placebo plus pemetrexed and platinum in previously untreated metastatic nonsquamous non-small-cell lung cancer without EGFR/ALK alterations.\"\n  },\n  \"update_b\": {\n    \"bundle_position\": 4,\n    \"evidence_id\": \"P6R_E3_IMPOWER130_PRIMARY_OS_PFS\",\n    \"source_group_id\": \"NSCLC_IMPOWER130_NCT02367781\",\n    \"source_title\": \"Atezolizumab in combination with carboplatin plus nab-paclitaxel chemotherapy compared with chemotherapy alone as first-line treatment for metastatic non-squamous non-small-cell lung cancer (IMpower130)\",\n    \"pmid\": \"31122901\",\n    \"doi\": \"10.1016/S1470-2045(19)30167-6\",\n    \"trial_id\": \"NCT02367781\",\n    \"source_locator\": \"PubMed abstract, Interpretation\",\n    \"passage_text\": \"IMpower130 showed a significant and clinically meaningful improvement in overall survival and a significant improvement in progression-free survival with atezolizumab plus chemotherapy versus chemotherapy as first-line treatment of patients with stage IV non-squamous non-small-cell lung cancer and no ALK or EGFR mutations. No new safety signals were identified. This study supports the benefit of atezolizumab, in combination with platinum-based chemotherapy, as first-line treatment of metastatic non-small-cell lung cancer.\"\n  }\n}\n",
+    "reasoning": {
+      "effort": "high"
+    },
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "comparative",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "item_id",
+            "target_relation",
+            "comparative_answer",
+            "confidence",
+            "metadata_basis",
+            "evidence_basis",
+            "reason"
+          ],
+          "properties": {
+            "item_id": {
+              "type": "string"
+            },
+            "target_relation": {
+              "type": "string",
+              "enum": [
+                "provenance",
+                "applicability",
+                "direction"
+              ]
+            },
+            "comparative_answer": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "no_meaningful_difference"
+              ]
+            },
+            "confidence": {
+              "type": "integer"
+            },
+            "metadata_basis": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence_basis": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "update_label",
+                  "evidence_id",
+                  "evidence_quote"
+                ],
+                "properties": {
+                  "update_label": {
+                    "type": "string",
+                    "enum": [
+                      "A",
+                      "B"
+                    ]
+                  },
+                  "evidence_id": {
+                    "type": "string"
+                  },
+                  "evidence_quote": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "store": false
+  }
+}

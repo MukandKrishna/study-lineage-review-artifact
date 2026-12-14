@@ -1,0 +1,24 @@
+{
+  "experiment_id": "arr_rebuttal_e1_study_id_x_grouping_instruction_ministral3_8b_v1",
+  "source_manifest": "bundle/e1_source_manifest.json",
+  "source_manifest_sha256": "604565320fd80a59809841af591af4f76ac7f9338d4545a6d139059408e0c8a4",
+  "response_schema": "bundle/schemas/epistemic_multi_evidence_judge_v1.schema.json",
+  "response_schema_sha256": "8a887e03ed43c3ce135faf711e2ec19f46ff7cd97e29486c11dde0923e809344",
+  "planned_calls": 80,
+  "repetitions_per_input": 5,
+  "model": {
+    "model_id": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "model_revision": "f6fae9795746f63c9be8344932f01275f3c63734",
+    "dtype": "float16",
+    "quantisation": "none",
+    "do_sample": false,
+    "max_new_tokens": 2048,
+    "device_map": "balanced",
+    "max_memory": {
+      "0": "12GiB",
+      "1": "12GiB"
+    }
+  },
+  "provider_adapter": "ministral_chat_template_json_schema_suffix_v1",
+  "design_note": "Frozen E1 Qwen inputs, prompts and schema unchanged. ID0 masks structured trial_id and source_group_id only. Historical Ministral model revision and unquantized FP16 dual-GPU loading preserved."
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "item_id": "A_ARR21_DUPILUMAB_SOLO_COMPARATIVE_APPLICABILITY_AB",
+  "claim_id": "A_ARR21_DUPILUMAB_IGA_WEEK16",
+  "claim_text": "In adults with moderate-to-severe atopic dermatitis inadequately controlled by topical treatment, dupilumab 300 mg weekly or every other week increases Investigator's Global Assessment 0/1 response with at least a 2-point improvement at week 16 versus placebo.",
+  "target_relation": "applicability",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "R1_IGA_RESULT_CONTEXT",
+      "source_title": "Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis.",
+      "pmid": "27690741",
+      "doi": "10.1056/NEJMoa1610020",
+      "trial_id": "NCT02277743; NCT02277769",
+      "source_locator": "pubmed_abstract_excerpt_archive; R1.iga_result",
+      "passage_text": "Dupilumab, a human monoclonal antibody against interleukin-4 receptor alpha, inhibits signaling of interleukin-4 and interleukin-13, type 2 cytokines that may be important drivers of atopic or allergic diseases such as atopic dermatitis.\nIn two randomized, placebo-controlled, phase 3 trials of identical design (SOLO 1 and SOLO 2), we enrolled adults with moderate-to-severe atopic dermatitis whose disease was inadequately controlled by topical treatment. Patients were randomly assigned in a 1:1:1 ratio to receive, for 16 weeks, subcutaneous dupilumab (300 mg) or placebo weekly or the same dose of dupilumab every other week alternating with placebo. The primary outcome was the proportion of patients who had both a score of 0 or 1 (clear or almost clear) on the Investigator's Global Assessment and a reduction of 2 points or more in that score from baseline at week 16.\nWe enrolled 671 patients in SOLO 1 and 708 in SOLO 2. In SOLO 1, the primary outcome occurred in 85 patients (38%) who received dupilumab every other week and in"
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "R1_IGA_RESULT_RESULT",
+      "source_title": "Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis.",
+      "pmid": "27690741",
+      "doi": "10.1056/NEJMoa1610020",
+      "trial_id": "NCT02277743; NCT02277769",
+      "source_locator": "pubmed_abstract_excerpt_archive; R1.iga_result",
+      "passage_text": "83 (37%) who received dupilumab weekly, as compared with 23 (10%) who received placebo"
+    }
+  ],
+  "update_a": {
+    "bundle_position": 3,
+    "evidence_id": "R2_same",
+    "source_title": "Efficacy and safety of dupilumab monotherapy in adults with moderate-to-severe atopic dermatitis: a pooled analysis of two phase 3 randomized trials (LIBERTY AD SOLO 1 and LIBERTY AD SOLO 2).",
+    "pmid": "31109652",
+    "doi": "10.1016/j.jdermsci.2019.02.002",
+    "trial_id": "NCT02277743; NCT02277769",
+    "source_locator": "pubmed_abstract_excerpt_archive; full selected source text",
+    "passage_text": "Two phase 3 trials with identical design, LIBERTY AD SOLO 1 (NCT02277743) and LIBERTY AD SOLO 2 (NCT02277769), confirmed dupilumab efficacy and safety versus placebo in adults with moderate-to-severe atopic dermatitis (AD).\nTo report a pooled analysis of these trials to further explore dupilumab's effects on AD clinical parameters, patient-reported outcomes (PROs), symptoms of anxiety/depression, health-related quality of life (HRQoL), and safety.\nA pooled analysis of two 16-week phase 3 studies in adults with moderate-to-severe AD (N = 1379) inadequately controlled with/inadvisable for topical medications, randomized to dupilumab 300 mg once weekly (qw), every 2 weeks (q2w), or placebo.\nDupilumab significantly improved all pre-specified efficacy endpoints versus placebo (P < 0.0001), including clinical severity outcomes and PROs, symptoms of anxiety/depression, and HRQoL, consistent with previously published results. In post-hoc analyses, among patients reporting at least some baseline pain/discomfort on the EuroQoL-5D, no pain/discomfort at Week 16 was reported by 43%/46%/14% of dupilumab qw/q2w/placebo-treated patients (P < 0.0001). The distribution of dupilumab-treated patients within pre-defined score categories on the Investigator's Global Assessment (0-1/2/3/4) and Eczema Area and Severity Index (≥90%/≥75-<90%/≥50-<75%/<50%) steadily and consistently improved over time versus marginal changes with placebo. Dupilumab significantly improved pruritus within 1-3 days of treatment initiation. No new safety signals were observed. Injection-site reactions and conjunctivitis were more common with dupilumab; AD exacerbation and non-herpetic skin infections more frequent with placebo.\nDupilumab versus placebo significantly improved objective AD signs, subjective PROs, symptoms of anxiety/depression, and HRQoL, with a favorable benefit-risk profile in adults with moderate-to-severe AD."
+  },
+  "update_b": {
+    "bundle_position": 4,
+    "evidence_id": "R3_scope",
+    "source_title": "Dupilumab improves patient-reported symptoms of atopic dermatitis, symptoms of anxiety and depression, and health-related quality of life in moderate-to-severe atopic dermatitis: analysis of pooled data from the randomized trials SOLO 1 and SOLO 2.",
+    "pmid": "31179791",
+    "doi": "10.1080/09546634.2019.1612836",
+    "trial_id": "NCT02277743; NCT02277769",
+    "source_locator": "pubmed_abstract_excerpt_archive; full selected source text",
+    "passage_text": "Background: Atopic dermatitis (AD) profoundly affects quality of life (QoL). Dupilumab significantly improves clinical outcomes, is well tolerated, and approved to treat inadequately controlled moderate-to-severe AD in adults; however, its effect on patient-reported outcomes (PROs) is not fully characterized.Objective: To evaluate the impact of dupilumab on patient-reported AD symptoms and QoL.Methods: Pooled data were analyzed from two identically designed phase 3 studies, LIBERTY AD SOLO 1 (NCT02277743) and SOLO 2 (NCT02277769), assessing the following PROs: Peak Pruritus Numerical Rating Scale (NRS), Pruritus Categorical Scale, SCORing AD (SCORAD), Dermatology Life Quality Index (DLQI), Patient-Oriented Eczema Measure (POEM), Hospital Anxiety and Depression Scale (HADS), five-dimension EuroQoL questionnaire (EQ-5D), and patient-assessed disease status and treatment effectiveness.Results: Dupilumab rapidly improved (vs. placebo) Peak Pruritus NRS scores by day 2 (p < .05), anxiety and depression (HADS), and QoL (DLQI) by week 2, and maintained through week 16 (p < .0001). At week 16, more dupilumab-treated than placebo-treated patients reported improvement in SCORAD itch and sleep, and no pain/discomfort (EQ-5D) (p < .0001).Limitations: Cultural differences of translated PROs.Conclusion: Dupilumab had a significant, positive impact on AD symptoms, including itch, sleep, pain, anxiety and depression, and QoL in adults with moderate-to-severe AD."
+  }
+}

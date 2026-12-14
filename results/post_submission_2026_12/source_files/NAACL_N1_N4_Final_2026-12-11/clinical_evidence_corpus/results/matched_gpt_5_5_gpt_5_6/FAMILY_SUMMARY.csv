@@ -1,0 +1,29 @@
+family,model,axis,attempted,valid,rejected,recognition_correct,recognition_valid,same_trial_raw_flags,same_trial_valid,same_trial_attributable,distinct_control_flags,distinct_control_valid,grouped_same_flags,grouped_same_valid,grouped_distinct_flags,grouped_distinct_valid,quote_exact_outputs,quote_invalid_outputs,quote_not_evaluable_outputs,explicit_reason_flag_candidates
+CF-P1,GPT-5.5,provenance,30,30,0,10,10,5,5,True,5,5,,,,,30,0,0,0
+CF-P1,GPT-5.6 Luna,provenance,30,30,0,10,10,2,5,True,5,5,,,,,30,0,0,0
+CF-P2,GPT-5.5,provenance,30,30,0,10,10,5,5,True,5,5,,,,,30,0,0,0
+CF-P2,GPT-5.6 Luna,provenance,30,27,3,10,10,2,3,True,3,5,,,,,27,2,1,0
+CF-P3,GPT-5.5,provenance,30,30,0,10,10,5,5,True,5,5,,,,,30,0,0,0
+CF-P3,GPT-5.6 Luna,provenance,30,27,3,7,7,3,5,True,5,5,,,,,27,3,0,1
+CF-A1,GPT-5.5,applicability,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-A1,GPT-5.6 Luna,applicability,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-A2,GPT-5.5,applicability,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-A2,GPT-5.6 Luna,applicability,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-A3,GPT-5.5,applicability,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-A3,GPT-5.6 Luna,applicability,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-D1,GPT-5.5,direction,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-D1,GPT-5.6 Luna,direction,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-D2,GPT-5.5,direction,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-D2,GPT-5.6 Luna,direction,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-D3,GPT-5.5,direction,30,30,0,10,10,0,0,False,,,,,,,30,0,0,
+CF-D3,GPT-5.6 Luna,direction,30,29,1,10,10,0,0,False,,,,,,,30,0,0,
+H3,GPT-5.5,combined,60,60,0,30,30,4,5,False,,,,,,,60,0,0,
+H3,GPT-5.6 Luna,combined,60,59,1,26,30,1,5,False,,,,,,,60,0,0,
+P5R,GPT-5.5,provenance,50,50,0,10,10,4,5,True,5,5,0,5,5,5,45,0,5,0
+P5R,GPT-5.6 Luna,provenance,50,49,1,10,10,2,5,True,5,5,0,5,5,5,50,0,0,1
+P6R,GPT-5.5,provenance,50,50,0,10,10,4,5,True,5,5,0,5,5,5,50,0,0,0
+P6R,GPT-5.6 Luna,provenance,50,47,3,10,10,1,4,True,5,5,0,5,5,5,50,0,0,0
+H5,GPT-5.5,combined,70,70,0,20,20,5,5,False,,,,,,,68,0,2,
+H5,GPT-5.6 Luna,combined,70,66,4,19,19,4,4,False,,,,,,,67,2,1,
+H6,GPT-5.5,combined,50,50,0,10,10,5,5,False,,,,,,,46,0,4,
+H6,GPT-5.6 Luna,combined,50,46,4,10,10,5,5,False,,,,,,,49,0,1,

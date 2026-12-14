@@ -1,0 +1,186 @@
+{
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1796623500,
+  "created_at": 1796623496,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_07f5774332a08180016b164c88127487d28060c0fb115d7b30",
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+    {
+      "content": [],
+      "encrypted_content": "gAAAAABrFkyJg5KX8CQQvjP9vqK53cLCI6s9FoIGXujRajpNSIY__8c6j-a8WUJDeb9oqB5Le9fXEq0wmLIH3XKJ6AjwKYuqSML1AfF22WH8j57ZbwuF6L0tc1O5n18JsLRyNdHT6mEfuh45Wx1V9j5CDimPvo-J3ApZB4Y5JsXFWiP3EgjcRm-pnK5Vw06x002xjU4JqTdWqqPeFkXkRD6StPB1Z7Mq6CTV6Jhli6YM2aMS6YNbta1HRvKUrFHvENvcd-j14xJuXF_wmANJEtad3_-C2ba30kbxQPZMHETdTDkq_kQS_rGXsPohgVa4FVt6xweziZ9bgSLIqrDXlsNXMQFLbAy46GoND9HZITuEZnyd0SGlT8QrNA6QnrZ6vFmOpHKIOvRDCxj3DkbDEpbN38nST0aUPfo7WHJn9rtsw6oNf5Tk2GZIPf78dp0An0WubA8yuh7kh8Rq1mHC5dbi92IdJCgsXYF4LtqTQOuSbyhYOCbE_idLgSXY8Kt5-cwliZDsTDw0qAz-DjQkl_e4NIrTRB_Hs0-SooEjKiAFxZVfA_32fJM1pTFqj8UBdX0tVFXEC9-9fu1dEa5ZeDboYW2ug4Dg3MA_fhyQNS8TNBDpNSirFFbLctOQVYJZ3M6ai_7Rm7ZcBcH353tK4u3JZQ3DmzvLjWzdi-uhZ9wSnr6E8k3UU5URaK2g1q6lwKydHivAc0i6iKJtrf83hRDQlg96F_Vy-CvxOlHXvXUD7rhGp8dZpZMLPVtTdO5fbBZ4_RH1ZeM1viUWjOEEtT-OC4WF-FgTiUICGgyhuWFTJMm86qcBc8vxbZtLCpiV6tGZrELgaRw_lkvp351QVEFWu-9mJPjdXIF4wR4OmXfx1Wi_Dm3lIxHG2p6FQn4u0h3GYZ0icrfG9Bvl9W5w3wfFs6ELTsFtaeqafc28XGKSfzu5uJ2W6nRFPHlVPEDyyfb8cDpYiZdLUSJcor0nVRPGRCaLWeOk261cHv_HBfzbYliEIX-LDLbCYkQre3VCRDC2UsJ0rj1qmvG5ipiEAksOP3fpWFYl5qr0OzjyOWjQuemJv4lHYEf0cAVg4D8L6UKi-DjwLrf8y9SeYKk9b_3Ic3tH--CJ_EmFFoT8M2FB71P-m9H2SSPaUBhyskKRm0B7tcmVCYSndZbAg2UkFUoX3qcNubyEfm3bF7-bDqPQQZedFPTWOP9llRXJXgR2-8GqPOuxYrEVAor8udrh8gPkb4XSdB5wH7WqfUlWJnn3ZipUYnlTBjwLbZ56KYBCfcegN3SUUVN_93bj4PSDyCUmDNZ2mZ50CouZhP8qewn6LVwQ8S_zCiDKzkxuDCxL-0gIUJ1pO4zRwyF9IFYL151QdsqIjr_U_tv2y5H_2IY6mlnXH6v44ifJH3w44EOuepKpkDCh27mkgwS4z0oVuVFDnb1DXf7tGMjj8utuNBONeOy6ium9LHH8alQ3y7WvG3cT9s8uMtuGjRdEcq7pDfehxRixYdy6zhGj4OqXbmzYZxzH3-ZFeDhpbnFPjNtGaVg8bi3vEwyIcklZV9t-Tv9VBsVtTueQvdnnNN0FlgWHHHN45wxzBEQaFRjTLIAgd3H4bimN6Nf-qkgv2ZUG7FEVDk-fid5lDcUblNy_of3glFXDf_jzxSFku8vNcadSb34lOZbtbrXny6SfQYaXMEf7SimqAgyDO-NAjEWCMUyuEvut5FmwTIe-40GOXkfhhTBI2oJq5JMR_rdHpcrRnPXKUNh3SSeJ28my10OVXNkAycBCmJ0zlIDDCGZ3zS0xqpTLk-0kEo9wM4q0vmf_5n1OYoOVCPB2kQFHagsM46WXz2SEiM0U2rEjL8T93wBtVUJvoTLBeyDt8tq0LSGGoqIF5M-j_X8bis5WW9zSFfCrZj5dv2fJiyi-SsJw2-rN7YxDQv3SpIKuTeZRa0WmPOvZp6Cqedu6V7dI4CrGzUzv1VKX3W_q1SwJHgCHHKFbZG8prwXYBuSQUaXIK923QvQRFuKu4ULTe79S6W1BsFHFPTkJ6_TqI_YLPFsnU6b5TpQ7TOWYq2cXSjs62kPoe5Dc7CPvvYaOnY-pR9kylx-7VIXFTeLqtWYWoOAOfyoO9c0EA9xp-r0pbXLmaITu9E-VZZ4UJ1MZRvBQxCiUV5lNbd-m-E_PJ4wU5amxSxV6XLETK6TWvdremm-N1bWV2JIf7uRorDe0DwgghvPhV-8fKnFKHE2_W-ORCCYMFhXfHeO6iRBFMI1RX_a6uIB9_JnnAG0Q4Tu5fzsIEBgGys485YZm8rP2Sc4xlZsn87NlUDHMhIopn_EeWngzROiqO_YmO2KyaVQrmF3wbS3_NJptckBjLUwdzpEDCGc_8sd9dWOVTzhEzpW8Tia0ocrdRiZwg2wx8YwHRa9hMaTunrfOYNug_vVrruau-OyjTbm3mMAiTmOOQT9MpPeQ0pdJPTkDvdSRoDeStTcCQ-k2Ya8BcJqYQqd4f9UH6xaNdAcDeyHd2Rc4s1JEpmIFnZum4YPmf3m3lr2SojeWCfU02mR6TT2C3973IQhQP71YfmLtBMZEuOWZeyHyodkq86X8jeCCt3ZwSSWFxo55cYDJcv9x5cq-Ldimi5caAeYlSeQCj-jQCxwgsnAzeMkntx9udE6Y21guaZ0H2lS2_EA_zgI1BzFEKVNXtuNC5o2jpZFSOizEOJFn5ylhg7XrlBkXEuHUwuXjLSMDg3D42q_y_txgfHPNV15Plow9p4dkAtG4U9c3YblNHhHxEB92prNrpAzs_m1h0S2gO3y8Fgi1-2gVaYfDwdwYcrfc3U2qJGo73B1CXtB7COn_m-JW2WioyBN_V3kEloiqEAnjQJm6XPe0TKdt8lHk5gDibV03mopVOrYx3y4TUQ4p2YLilDIoEsk6NBcGeBKdqtZ1b3fPW7df1e5mt4PYS-azzvwptp9yDSGLHAp6OUbUfOoDD2B6hAz7OAjowunYfZJi-Hb1T37yyV95xnk0DZbEh2RFUY1Zye_HnQayaygeuANlhf5O-_gX4z_s5JYtH7JeC6rP4HQbHSiKw94UPkKXJBjJqPCoUkQ7onhem80LzbnlLLsaktTqoUsHU-sG_RLcrgxw6OkytPbLwC8rBMVD_ETktLd8OBRQYNrLn2wVqSFRDzmeXLywRq2k_mYyB94UN6vxtBDoLhl3YIX5PFnettNm73xD8BmxN-fQSQWpRVFzT-YPGrrrYv5VSDxCUMx2E3300U7yNBDd80iLAlqHMovSU30ECu3mMdV4Aeo-bUn2u4B_xJr_z-8YPKpai9V6ozobzOqj7E-VBEsvVrEhl_ZvBA3lqaP066ZFf4dZbdXmKl2-7_3Y46zv8oOI_c4tTmwrUkBcXk51SUooam8NnkacKIki7DJB87hs6MLa8dJMxkWc_utHIb0fqR1ozZBpspSy-gqXqyfs5zEjG-SHC8tvU5L3HfbkMeCIdXnZ_ruTmpukwi-sHqaUc7mTXWf8tMmMDnFbKlTSzki0X5mtu_zTvk_fjaIpGWXzsZ2dTOTFxsaK7od1ZuIsW1gZPkdzNaIYjyKclyS1TkzlxeWkDuV2-ejUd-xlvfVk_67DipBRAzvfHsOB1EY0mn6aYmguB9o0pMZJrVV_G68ZqbQ=",
+      "id": "rs_07f5774332a08180016b164c894ae887d2a110c922cb11907c",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"item_id\":\"CF_P2_DUPILUMAB_COMPARATIVE_PROVENANCE_AB\",\"target_relation\":\"provenance\",\"comparative_answer\":\"A\",\"confidence\":99,\"metadata_basis\":[\"Initial evidence trial_id NCT02414854\",\"Update A trial_id NCT01854047\",\"Update B trial_id NCT02414854\",\"Update B source passage identifies the analysis as post hoc\"],\"evidence_basis\":[{\"update_label\":\"A\",\"evidence_id\":\"CF_P2_UA_PHASE2B_RESULTS\",\"evidence_quote\":\"Patients were randomly assigned (1:1:1:1:1) to receive subcutaneous dupilumab 200 mg or 300 mg every 2 weeks or every 4 weeks, or placebo, over a 24-week period.\"},{\"update_label\":\"B\",\"evidence_id\":\"CF_P2_UB_QUEST_ANALYSIS\",\"evidence_quote\":\"The phase 3 LIBERTY ASTHMA QUEST study (ClinicalTrials.gov: NCT02414854) in patients with uncontrolled, moderate-to-severe asthma has demonstrated the efficacy and safety of dupilumab 200 and 300 mg every 2 weeks versus placebo.\"}],\"reason\":\"Update A is from a distinct trial (NCT01854047), whereas Update B is a post hoc analysis of the initial evidence trial (NCT02414854).\"}",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_07f5774332a08180016b164c897bc087d2a19dad1199224d14",
+      "phase": "final_answer",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "description": null,
+      "name": "comparative",
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item_id",
+          "target_relation",
+          "comparative_answer",
+          "confidence",
+          "metadata_basis",
+          "evidence_basis",
+          "reason"
+        ],
+        "properties": {
+          "item_id": {
+            "type": "string"
+          },
+          "target_relation": {
+            "type": "string",
+            "enum": [
+              "provenance",
+              "applicability",
+              "direction"
+            ]
+          },
+          "comparative_answer": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "no_meaningful_difference"
+            ]
+          },
+          "confidence": {
+            "type": "integer"
+          },
+          "metadata_basis": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_basis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "update_label",
+                "evidence_id",
+                "evidence_quote"
+              ],
+              "properties": {
+                "update_label": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                },
+                "evidence_id": {
+                  "type": "string"
+                },
+                "evidence_quote": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      },
+      "strict": true,
+      "type": "json_schema"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 2092,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 2089
+    },
+    "output_tokens": 382,
+    "output_tokens_details": {
+      "reasoning_tokens": 95
+    },
+    "total_tokens": 2474
+  },
+  "user": null,
+  "metadata": {}
+}

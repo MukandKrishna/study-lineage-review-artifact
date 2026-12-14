@@ -1,0 +1,50 @@
+{
+  "model_id": "google/medgemma-27b-text-it",
+  "package_sha256": "9794954bd0740845d73e7cb7f831194b41c081ef2d13227bf53c0941a2fbbf3a",
+  "config": {
+    "model_id": "google/medgemma-27b-text-it",
+    "revision": "5b667cf2ddcf064085bc90952edb35a0edbfb79c",
+    "profile": "bf16_unquantized_a100_80gb_v1",
+    "quantization": null,
+    "non_quantized_dtype": "bfloat16",
+    "attn_implementation": "eager",
+    "device_map": {
+      "": 0
+    },
+    "max_new_tokens": 2048,
+    "do_sample": false,
+    "num_beams": 1,
+    "seed_base": 2026,
+    "batch_size": 1,
+    "repetitions": 5,
+    "tools": false,
+    "history": false,
+    "use_model_defaults": false,
+    "allocator": "expandable_segments:True"
+  },
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.3",
+    "accelerate": "1.12.0",
+    "huggingface-hub": "0.36.0",
+    "jsonschema": "4.25.1",
+    "safetensors": "0.6.2",
+    "sentencepiece": "0.2.1",
+    "protobuf": "6.33.6"
+  },
+  "python": "3.12.3",
+  "cuda": "12.8",
+  "allocator": "expandable_segments:True",
+  "gpus": [
+    {
+      "name": "NVIDIA A100 80GB PCIe",
+      "memory": 85093777408,
+      "capability": [
+        8,
+        0
+      ]
+    }
+  ],
+  "revision": "5b667cf2ddcf064085bc90952edb35a0edbfb79c",
+  "fingerprint": "7d085df1434dd68ef832fc6c895e33f5df2f7800632fa0c77a078b8ec5b4af88"
+}

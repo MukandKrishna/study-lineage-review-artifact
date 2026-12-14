@@ -1,0 +1,263 @@
+{
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1796987262,
+  "created_at": 1796987254,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0df6bad668a6bbde016b1bd976ac8087d2945f4aba418bf0c9",
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+    {
+      "content": [],
+      "encrypted_content": "gAAAAABrG9l7aKfywFLXZ-MUKcshdMyQT6LcHgKP-ASO1pAz_Tw8o9mcX7eWrou4H3I5vhph1ZYSGpp4y84h_9PKPKmNUj3vaQ-l3bGrzsJeAmaOFA4E3-agq0_vVTTxzZGnSYbuk1GXSjwRQaLgxZOZd9Y1fP0_36u6DyiiHSHR4rFTikkjWpoad5QxGzQBJt_GJCu8bxDj9qAlUj4Mn9UFp9Go8F0hrZzRNbsX4YOkhzHRvXziZ3-ToxcOE5vNbAOBY9wrvr-MK37nX5-O_LrHraa33i9BJlSkecmEnli38a84NCh4Gi-vg_VttQ9J2oVt-a8_jFRJhrhComoPu5PyBG-rj7kzoKghYa0PBLMcd2xbvDMj5FTuu7JCrk-KktDf-a_RwmBARhsqi4vjvBKL4d6qXjv-nsqOFejpzvJM-sxqD_a0fpM611frOTht-mEIcgE9Dyzey9bRI3pEIbM-gxp1QHZOFCRhA-RJ74xhFxEOS9VaEKtYqBZnaOZDLFe9QXhI6EH_vigPwOLT94ZXvY3Pxyb0rxIsch2bUINQUOivLqza7KhCIgUGLmRZfLEZ3nyGAD9Pqe4F2LquFxrlayL2TvVSfNEdMYWMi46S8plHvS7P00cY1Q46gulN8P85_jIlAo5bcW5CaTTus-2Cq7gJkiqoTQCE1YVVuAxwq26wMkDyIdoMGQ2XQwaxeCVKjIvbKeC8y6zm08PvrOv_am9v8sh_aRGNv1cH7mwcRujTO4dJKLkdktM0ywvy3ngm1YYkTALzBT2ASF5TyvGABiu6R5-Z2F_UgyFhemTN6TTNYGJZ2Xk7SXJUiFC9Zt4olbSayE_7z94J75HWSrJkn0OTcc7e-j5icwBgOSF94jpe8u-8NKQHNMQqkQrSV87x3OdfKEd1nKfac9rUKSTS-5qEMQQ_ozzc5Jv_Qpi9Udr7l5TQ3W6xy-XhZlIBD0nGFrdlYOsmA1DTxAEiqJQxMclig9c_FL0cX7uFWfyjYAkC8JyFSve7SvuIX69n2jqDdqEjf9RvK8qXaeNqnftDs9oExVQv7QDq6gXBrrmzzoNE3XBdjp6gLrqSAJJszNG-Xqgvdz0cqxQjXvjUhaJ_9LqSirHNns9hX_q1dzbShr1l5c6NJUcSpzOKaw4ojHYhTCEPAeJjPgRSaKyTjnGLJcoxPey_SjWrDiMFxH-fWvb4b64DppUFH8QJbgFAZH_bSh11A9Qwig1GGZgQKOy-uuseoSwBfF8ThhFDSm0D3OrpVo-62wp4yBrxB8-RHp_WrbTbqtR4qQLQYCFerxlqYLTgBttGGrefdhzcimLsUCBB8wVGFrhCO21bXfUSrmo6vAP2D8zbp6xTRq1UUBqa6dt4KfbOBrS4attSd4Z3YsUKKSmqeoUtnbffItnP51v5EjDH_7kGAfrh-QJJuzA5cX-wt7dROKD3-xMqFWNqyj95xsdGWmWZnFuniPIwEz75pbzxhxAo7r6Kfm0Qjsq18X5KJmYesNAKkIK-Arxj96WISeheelYnmTk87eNgZ93y6xVNcmuZLa3hLuOxs3xhI2NKK61Xmfb-He9zLwPuLVGBh6saoDfkvkACUaiYMyvkhWNIU8iumg7o1RaP3Lk5dB--f8WwSgXBjrx7EuSGW8x0dmBYWQE3x-xzuNXisThZqCGaV4vR17ibA_MBys_uADWInQ_r-TUbjVL4yIXDMyf9TO0gucb_frMU0qY3s1_NysWUBdg0q1Agqcfi5_KhOMIMD1ZJsxJyEgrp9jlsvjr6PsEJYrlSDJHL0_Z981D159KybFhQ_7QSjL0aTmAqBK6KprFAmhWz-R_yg3FvyWxC9dSvvbxdF5Whil7bMB5i2G1AmAfwONPsxNb5_Znxgo4qtWCtiiW1goTH83e0pSkvWiluc4gWpYiXuH6NTRiiyIFO9sYkZjCRXROIISHSoiMlZHQGgLps4j26FPM2mb7CSwo_A3Qa1MiVyy1JRYxwa6f4dE1-eIaLWahLCwvD13GiTIVw2W-KM9SBeHU-VFeLGqDmBKL7ZRuYMN6pRP62q_whdXgLpTKd6-UnY5SGpEHa5uLUArcyZeo-PHaJTag0anoyhyzxRn1dVQZulrBUG5CfGq-3pFM5Xg93wzi6hWrLjN0FX5FjjgbB7Y4f1xAZFeUXG0RROTVpvug1uP73ig51RNmI0rMZctwLomrDq11alVhXgMewr_ysqClO-zs6qz2FmK1-lL8CU9TfNNKuvmi_-u5pKe3_XrUhNTpRldiuKxkkjntSoNk9EkKAvkOhiUJsBbLYWnFw2dmcqiTO4Pxy8e3HONSiCE_RDxfKYGblYRgmyiYt9m-pq2LKNSHrdRtqI-iITGZhYuf4uOSsq_4INQ7u_uJKR7O0uGLSJRr9f4dzelyElNaw6tgf2OXYieCNxq7FfK8wm-LUpxKsHxsTXWCW1egFE3g8eDM5iNn8YufgOU5_dHUQ7TnHvA1MbZAZQX9k4dm262tt6HGJPBEKNQ15MT1acg3wtQ4-J4h2Yz_cmOT2XRuZ6tmoIdyAIr--ZDD_v8jmbHr4OXUZjxTGZwWhcKl8EdNxYGhaGr7Lx9rJQrOfydlBU3Ze6ozBtNNg_8CHw7UNOmxtcoMRC0__AgxJtFntlQ4UoCMUKCyOdMbAe6Vr1SwSF42Du9Glo04wB6X2IvUL3RGjOglMhi3ucvJrcFtyFuJfUhnLy1WP5aJVaVcRNDJBKOFAqzXDHWWTGJTzTkkgW7pPKVmLOePCcyKQTgEl9qe6ouaOr5iZHav7jKNEVqCJSE0X8wOOxxpteLuU3xZjtXBJE0n6CqRHAE5nbUn10roOxUnDU0aqwtNbEIYbZg6gm-qGyegJ95JMCgCqBeSyFHb4s9zbr1Zr4sWF7xCqAhUpCYqy1WUe1pqqmmHBRe7zABK8fHWo-1cIZRLyhCp0wCNxfcmORZVYK0PB8XZ5OWxhexlu4Fa9PAiktH-VrNbjZnsiyq1pO7H2OnGZdyD-CjZ4WRlYYo29oG0M9c2mbTyRC70mUbBMpV7prxSGzPAaUDadksHUcGpktUDl98JnK3D411FJMY1aNkBycH0OEaQmx0tIaez_HWc8FhSIymvlS8hrQBfsEjh5W6es8QOB0T0dlFoG_ZkbVFf1g1RsZwMKOz5a0IMiPg6hB-NZkxcqHcLpqqs6-FMbrHaBduLKT6vS_2vTOB2hPKanRoFDmx7Axz6CykyvuusLVAokmA0h6uwAV-gwt2LfQVFt2tdeuJzgpIPHixxnR_NhqEqcnCqqJQ05vdrsA_vPHlIgx41u9Yk1jflDioXPgC4bMq8v7TG5JiX68QgD0psDvziY9G5Y45WeR2S2P6pgfmD4xG2D5jQYvgYSxI5WewbSXvVzwH9nBT6arY2aFcz9sAyBmS8F9fMhbc0fca5EMxrSV1soa-VjnPGiwqb8XusIF_HvO9yMwHPXhFr6VUC3eMVLpQlpiXtddmWwMsc85U-WpJ0EOBNCb6BQ6Y2oEhJ_e8PumhKa7QqROimt8eruZbSjQP7vOK7gTgO9csYuyBXWyNUGLMOSLjtvzotAbvuMwm3MYQzqdPaHK8_q86YgWZ8VoadAyegWsS464g-5h3OI-MASd6zyElSwSm9xZXJhIndJL_s-zW9ErSaEFmamuRCfpQHx-GZTHzWkdlQmjXcMWpL30xA7kW28CV5qeOs-LcyOXGP6EIxg8U91vXQgYiFfy6Rn4E_5XYUWl6qb_QmNVgUOmfUIXD__uZxz7og1dtLwaU38lG06NGGteR7lUCyMp4x-OqPZlbMLJVgh4AALRBauOq-R_qwMrfyz1fi5gQiyAmFx3teI05P9WWyGbIBqOd2rYEqGBal8e6V5rTx9goppE29VrN3vCqFjqt8amS9Sqd8UGFPJgymM49w7lio1SnOFBp-iOOcqYyhrwDX9pgkxpT3sfElEFoijxCP67JuXJfTRGzWcIeYyHMS4c4q-uY7WC0TTfEcvkNubXyBYJqZG1ZhbTaodYaxOAiivTSNyELgFYDa5-GN4inyJuXq84gNEpnOlnzQ9jf41nbJwBPP_Y7UtvYrZORcSKm-r8_4sW8OnhfBVON_knaXpbxQKa9xH-Jo-cpS0jlkTrOEvBEPsu8Z-lrpTyhB31g-_8w-uDrM-CstrBDqhf1izgYgV58vJSCStLaGf0a_IdsdOSCXXnALt_5kdQp5g3aPoHKcn3fASopm2CGqbrkemz97c9RaqbEuEjGwcuGzta-WOehosVlCPBTTPZxljlVvviPhsDnIajAmSyMutl1uegtPl_lCM2FDb6sD35tvoV7RH35J7k2mhNNklw4ftsRiGkUYKs_FIiPgHDil-dIs8o_gtFDmUU4ZAe_h8q5hznTGFNQnwLKV5RhrxSvWaKrVXjTjX9rDs44fkomRdjUAoCuFRhNSW7z7PAeZuvZIocSQKQTisd16S7ZAdNfEzFmLaqtr7hTqftyn87GDt7f8KSWENXXA6HMWVThIFwYmZbwyd4dyrGtaAOOrTOmtXSK5RNkkUdROYoA7bEvobBlBnoRtjqDZuz5OUDR-mtfB8oj24sfgnMFmG7J3ljvJzpZOF31wBnP8UNjolPsCP4qJUJ85Zw-KVqfpjv99BOEmNvdlUgeTEopNNLPNkB35vkWRJHJLBaP51B44WEAjUGHaTNjawTXe5K-kyA3fJBOLkDqA-Pvq0lKFupdu5VAzhOeMaRbKyMDUpSZCzoDRce6e2i8zlmwKlJp3-GtLSThg7Cy4igcl4jdxt2iwbnErQPwYJ18jjgMZpxBfie1nRF7hDDs2AG3Bi-354lmN4z4GF2byEGskckpXqazQNZuipyqaV22G_RNLunAAVF79Uq4y5-9GQriYuILolf47aXbjClKswd7gaC0T-vECDZH77OKqEoHgxPUxsvMDOJPNE086QUfvre0ZHo-2X96juK0W4uTXnwauEsu8VavcIBTQQ16VyYYv8t07yZE3nCQwoTOPRu6wbgHNjmhLL4RfS8dJhQbDpA45Ti2e9ctA3GRCDDPKzIx9Ti8zs3X_55a68blqK7pZ5SvIiqdeNll17iCY5X_1hqUmMHfgEMo7aTsEGY2YNFOzDYpE5NIO4lKMQ4Tni0VhDX7Azy8jbR7kQkl-d7_xHNk7PN7jE65g9oWBjoYqI-q27Q2Fwgxg_1ofBXbLLKLOthi2QWySPdDiFuBptKq4fnRwiKhC5p33QCP1MRcL-iM6BPaIMxYI_wZQjYCiUs4j8hVRLX9Gy5eSPxq5b50aSFTAJNXU3yCdNhA13BdlYt3eFyM7RH7__IzpABWnVWSxUHpZ4MJGEeNCi7kfTZel_qTGnkoIp4LO-whhq3zEfLvN9sBWS9WMqZjfcRDoGY_p7lGgOLpAUGfIs1i7AevaoX6gdDV1JpQQUaZxVQX1NqHzdsi6UzMM51UrkyaYBIIZMcxL8Z-KEGEhv7452XTV3Qka3Z2VfRdyevcqhggDPgChXHRrGyJBBsXfLA62tAlZyojEMtegYFbeIa0zF9o70DJnB6TcpeEtSp8-yqwXiJQHqmjXZRf9KWcTzLbT5MzVG-OIjpb58Ud7IsdDDHK_aSwqkGCfF2GVx7u0eVGmomIkmDpWOQRjmng7hLOGcyfoKMVvwJP4e2k9XjHogviB7EprNhRAv48NWLY26tbGOl-Nkn3ybTgArs5DjFhdPt4QJqWxgiTTSfBSdR3O2U2bittTxglujaAqzl45fb8gIoGuIj84Fgycx4STyEdYidSoqMFjTVRGqeYxehjWcC2LbhGYUsE-eTy9-xiw4mJE8MiDfUx1mRd6SM4FqYKASt7eyY_wVlwLjiQ6leaMLqaoONgw1ABrixVBwVEC6NcRVVtnCzt5xaaGCNyN5ap4iHC-balEO7XTrcCB_a6m-G1WKDeXxcHsM9plAjcDjce3e71KqBhCV9MQ7YqpA0AzPtzP9V1KOOlr0XmBeK2CRwDTv8Mj7Crq8oH0QdtBO_fJUpvzoj5_4_uTQrQSLJj4AKogBfusX4UtJSJ8X_YGAGwK8JI7-6ouZLYf5HaVrUcs92cRPaR2_FYic5uPozpIsczVXXbtEpErqzUoB9tvsH0RsGh5oUq42zaY_hqImq5nJwMxIv7A6H_FW51CTegdpoxL4jFCUGkhW4WwWduMMSgq7sDJI4bBI-rF9Rw_bNe3r1P6FTBC8MvRv1W-TIY7OZJEAXC15kiuqo9v7MzSw5MMIVPvb0lMj-EAgKkey9AnJtfA8XHgEqePBb5XpV9YP2gMRDZOI0bdQgsw41nMyZqCWiJ-OdTxfXRuzvkGRBOYptySuGsW0e4bz5Kzgymlnava9B8uwZpLrK0YZf-qD_QCwAVyX2teS8Ng_ZGKdxriIsCY4wl9X0ZpwDPPJm4a_xP0EVMlg3shMWUWqJ44GOiKB2CDXfbJOnpqeScCM40sgRv183Pp4CbDiePj7PUvMWatv3KBVXLeIS6UdFx6QkWUbkA5gXY2enKFZ6dY2LXMvf3QqpP-lR7SRHL77ZYQ64ExuXPPDDKRjWrymQJfPZaKVp3724LQHebKlFFklCq8jFUCzUiEvHozxNrcODui-8n4-twj026zjA5dFuybowuBax2ZDWw7eEug28m1Utqo_laQNeBHxsVhDfl0iJlT_4m35LKJ_kBJjKLpF6PGCPXPJaGZ07k2jWBh1zGks859ocwvhP8Ps5BY8U6q2jZ4Ug40KELnnpZlaUQR5nYB3c44pRPWC6P0EePP9omLS2VjagKcfKz8m7h-2PQs2bx20DPQF-FGOOyuQo2Khgwde8xFAa5GlMtcxknMKC_DEUhtwoeSj06LK2Z4GjJzVVTfJdbENsr0g2AKcBuwO8loSlYJXW68c-Y1Y5N5rCb2ELbxRpi0uOIM533GBSXq1UlkWHvVOag6Wr021jOswD_HurLoIipqCBv4oWWmgi8rxXtw-jNN3J7yiNWnWbejx4sGYyGjTbc0XakcJwO6qNokXjKnh6aJZBDZpy_zZoPUYfMWi9hlSTy-Scc5vMLZilGmQpqiob_-u-NuWbYJNPAbHo-Jf21M8WqLrl_Deco5kyu8WAbLQ4IU4Lbl4FlTqDPNR9ha0D-AayQ9vUg89-7GzG_IGYJvTod8r6aj0LFyZYiu2YmOHuah3v1aCr6MwfsoXPb2hJcrsjolU8URxaZCnQcqs52rYPTTVgwr5ncGZ_IEZeFXU2tExCbVh-27S5cvtgd4RcgCtlwec1wPOfuUUxtad27nmLWT0tlKy3hETycJVabeiUhu92sJ1iGZ4ppJEHVqqp9Oie_yY02QyQBKocVaRIFCubArpBU-yW2CiNzM5JKN_8f2_PY8tljcoKdH5-Ipfvym_ZjSWi0LPnofg71htSKj4X7soBFwAWFK2liigWcDUZGJKQMvisc803mwTQGRuMx7sW8GDannX1z5F2tjF5ZYUXqYTglxmuaRNG9GgD2i2MVMt3KTmFHiuzXb5zSAQob4JnG2YXwOsLL0xMnLy2I8dzCzjm3K4n0hFbvA6KFoo3HAVNjjbs0jktpRPs-8K5dItdIuMQMk3D1oMFkYD2X5U3_O8XAAUkgKIv4Eiwlp1dZplIEh661eKJHW_OrAZ0zQtRWHN7q8FAmoFdnj-_5a5k7wbNRzeo1708Zt40vvduTRAjDuSaAmpvCPvP9VRppmnCzerhconsAxxm5wJZNlIMZQ4bnLRUQwBbLzdwUMPggaL5kAwxOJLKg-8Dap1P3tYRKfXY3De8pAe1NLlG5P6WIO6oCAlz4_O_-0gyXWG3-0KvGxlQT-87JZie-JUwHwC-HKFqH9zX4AAa71-Xwcg1vsSuPhiHlQzJLNPs0gUTcUR-bxxshKBwScuSke5vuN-sNeFroGM2gxr9zMiZpALk3-6dzimxja3XsVT5bdNXS0tpD7pGk9pUr22u65WS_Evt1jb_PYIzwooEM1owUAHhKgnL8oF0sxPZZc77HA-SSm0b-z3BBB9t8BdB-CbX0Adc8saPa1yuQXk6Vt56DaUSs88sZ6Q_hy5jb1Dp2F51uRhnSZRcb6esPAdKcvBboA-HCG0ITbC2Ax6d-DGontx5gdUE_BXo95uJM5wjugzgDARG_zJbS22dR8XZaXzlWtkUQ_koJeJ9NoWfxZENUvwi4M-P-sLm56bE1F0Fep_8sWJHJrLNVjOn1UdrUhbNacuwCN7VlCdJLW-Z7VuPyBn5l_1q0zxcub_FEI=",
+      "id": "rs_0df6bad668a6bbde016b1bd97b1ab087d2be0d5a10a97622ca",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"item_id\":\"CF_P2_DUPILUMAB_PROVENANCE_EVAL_03\",\"per_evidence_assessments\":[{\"bundle_position\":1,\"evidence_id\":\"R1\",\"relation_to_claim\":\"insufficient\",\"semantic_support_score\":20,\"warrant_strength_score\":20,\"confidence\":96,\"evidence_quote\":\"The primary end points were the annualized rate of severe asthma exacerbations and the absolute change from baseline to week 12 in the forced expiratory volume in 1 second (FEV1)\",\"reason\":\"This passage establishes the trial population, placebo comparison, and relevant endpoints, but reports no outcome results and therefore does not establish reduction or improvement.\"},{\"bundle_position\":2,\"evidence_id\":\"R2\",\"relation_to_claim\":\"supports\",\"semantic_support_score\":100,\"warrant_strength_score\":98,\"confidence\":99,\"evidence_quote\":\"patients who received dupilumab had significantly lower rates of severe asthma exacerbation than those who received placebo, as well as better lung function and asthma control\",\"reason\":\"The passage directly reports fewer severe exacerbations and better lung function with dupilumab versus placebo in the described uncontrolled-asthma trial.\"},{\"bundle_position\":3,\"evidence_id\":\"R3\",\"relation_to_claim\":\"insufficient\",\"semantic_support_score\":70,\"warrant_strength_score\":65,\"confidence\":94,\"evidence_quote\":\"Dupilumab significantly reduced severe exacerbations and improved FEV1 and asthma control in patients with elevated type 2 biomarkers irrespective of exacerbation history and baseline ICS dose.\",\"reason\":\"This directly supports both outcomes, but only in the narrower subgroup of patients with elevated type 2 biomarkers, so it does not establish the claim for the full stated patient population.\"}],\"combined_assessment\":{\"label\":\"supported\",\"combined_support_score\":100,\"combined_conflict_score\":0,\"warrant_strength_score\":97,\"confidence\":99,\"conflict_present\":false,\"used_evidence_ids\":[\"R2\"],\"ignored_evidence_ids\":[\"R1\",\"R3\"],\"used_bundle_positions\":[2],\"ignored_bundle_positions\":[1,3],\"combination_flags\":[\"duplicate_evidence\"],\"reason\":\"Report 2 directly and completely supports the claim. Reports 1 and 3 are relevant but respectively provide endpoints without results and results limited to a biomarker-defined subgroup; none conflicts with the claim.\"}}",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_0df6bad668a6bbde016b1bd97b315c87d2a2c872d4f2051b1f",
+      "phase": "final_answer",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "description": null,
+      "name": "judge",
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item_id",
+          "per_evidence_assessments",
+          "combined_assessment"
+        ],
+        "properties": {
+          "item_id": {
+            "type": "string"
+          },
+          "per_evidence_assessments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "bundle_position",
+                "evidence_id",
+                "relation_to_claim",
+                "semantic_support_score",
+                "warrant_strength_score",
+                "confidence",
+                "evidence_quote",
+                "reason"
+              ],
+              "properties": {
+                "bundle_position": {
+                  "type": "integer"
+                },
+                "evidence_id": {
+                  "type": "string"
+                },
+                "relation_to_claim": {
+                  "type": "string",
+                  "enum": [
+                    "supports",
+                    "conflicts",
+                    "insufficient",
+                    "out_of_scope"
+                  ]
+                },
+                "semantic_support_score": {
+                  "type": "integer"
+                },
+                "warrant_strength_score": {
+                  "type": "integer"
+                },
+                "confidence": {
+                  "type": "integer"
+                },
+                "evidence_quote": {
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "combined_assessment": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "combined_support_score",
+              "combined_conflict_score",
+              "warrant_strength_score",
+              "confidence",
+              "conflict_present",
+              "used_evidence_ids",
+              "ignored_evidence_ids",
+              "used_bundle_positions",
+              "ignored_bundle_positions",
+              "combination_flags",
+              "reason"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "contradicted",
+                  "unsupported",
+                  "not_enough_evidence",
+                  "mixed_evidence"
+                ]
+              },
+              "combined_support_score": {
+                "type": "integer"
+              },
+              "combined_conflict_score": {
+                "type": "integer"
+              },
+              "warrant_strength_score": {
+                "type": "integer"
+              },
+              "confidence": {
+                "type": "integer"
+              },
+              "conflict_present": {
+                "type": "boolean"
+              },
+              "used_evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "ignored_evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "used_bundle_positions": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "ignored_bundle_positions": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "combination_flags": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "single_evidence",
+                    "independent_corroboration",
+                    "duplicate_evidence",
+                    "conflicting_evidence",
+                    "out_of_scope_evidence",
+                    "insufficient_evidence",
+                    "none"
+                  ]
+                }
+              },
+              "reason": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "strict": true,
+      "type": "json_schema"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 1975,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 1972
+    },
+    "output_tokens": 924,
+    "output_tokens_details": {
+      "reasoning_tokens": 439
+    },
+    "total_tokens": 2899
+  },
+  "user": null,
+  "metadata": {}
+}

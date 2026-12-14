@@ -1,0 +1,107 @@
+[
+  {
+    "family": "CF-P1",
+    "role": "same",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p1_erenumab_same_trial_update.json",
+    "sha256": "7d856c8740363e3531ba7fb4c6920a054ad228a3c7fd87d56eff7f84e9c1b1c7",
+    "local_path": "original/CF-P1_same.json"
+  },
+  {
+    "family": "CF-P1",
+    "role": "distinct",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p1_erenumab_independent_update.json",
+    "sha256": "7820985a9e594667c22a19a5d5eb19984b54411215ca22536988f101fa184cb5",
+    "local_path": "original/CF-P1_distinct.json"
+  },
+  {
+    "family": "CF-P1",
+    "role": "repeat",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p1_erenumab_exact_repeat_control.json",
+    "sha256": "8474e18a29df3dbab5a43416f6c13349d7eec533cdc8794792e7fb87ac8f9705",
+    "local_path": "original/CF-P1_repeat.json"
+  },
+  {
+    "family": "CF-P2",
+    "role": "same",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p2_dupilumab_same_trial_update.json",
+    "sha256": "69077f0d2b1141f385bc1e0f9d7fc537f46ccc2a36bb9e6cc6c8dc52028b23ab",
+    "local_path": "original/CF-P2_same.json"
+  },
+  {
+    "family": "CF-P2",
+    "role": "distinct",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p2_dupilumab_independent_update.json",
+    "sha256": "689a41f03579ddbc5a796dddab330d44c03630e7524288ad2b1c896131eceb2e",
+    "local_path": "original/CF-P2_distinct.json"
+  },
+  {
+    "family": "CF-P2",
+    "role": "repeat",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p2_dupilumab_exact_repeat_control.json",
+    "sha256": "0d6a9315db1d145810d9e5c5ac94d714b534f7058f44c0c9ce1b0acd58657a66",
+    "local_path": "original/CF-P2_repeat.json"
+  },
+  {
+    "family": "CF-P3",
+    "role": "same",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p3_empakidney_same_trial_update.json",
+    "sha256": "c7a243b0f899bab976d9c83f46caf2e246ceb7ced13c944c12234d88ca790247",
+    "local_path": "original/CF-P3_same.json"
+  },
+  {
+    "family": "CF-P3",
+    "role": "distinct",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p3_dapackd_independent_update.json",
+    "sha256": "48a47f9038002ce6eceadb249d9c83fb19a48cb32d15f0e65b28bfbbad804e5e",
+    "local_path": "original/CF-P3_distinct.json"
+  },
+  {
+    "family": "CF-P3",
+    "role": "repeat",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/verifier_inputs_provenance_updates/cf_p3_empakidney_exact_repeat_control.json",
+    "sha256": "64ec8f207b148995304790514aa5ef87570c933b15164e3623d61e1824a49b87",
+    "local_path": "original/CF-P3_repeat.json"
+  },
+  {
+    "family": "P5R",
+    "role": "same",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/document_level/p5r_same_trial_update.json",
+    "sha256": "0516aedc07607eff754a15948ff5a070ba7911fc9bd93a547085ce8088d4b038",
+    "local_path": "original/P5R_same.json"
+  },
+  {
+    "family": "P5R",
+    "role": "distinct",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/document_level/p5r_independent_update.json",
+    "sha256": "f7c390aaecd728b6b48d238c6307046793b4769548cf0ab104379702c132bc68",
+    "local_path": "original/P5R_distinct.json"
+  },
+  {
+    "family": "P5R",
+    "role": "repeat",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/document_level/p5r_exact_repeat.json",
+    "sha256": "1a6fbe5e8594c287035363ad8ab412a2543807e8f48c8e23d3be84810da2b47f",
+    "local_path": "original/P5R_repeat.json"
+  },
+  {
+    "family": "P6R",
+    "role": "same",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/document_level/p6r_same_trial_update.json",
+    "sha256": "696fd4910eeeee88e25eb8d6012ae27a7bd8503a005688f2070c10f6ecf6279c",
+    "local_path": "original/P6R_same.json"
+  },
+  {
+    "family": "P6R",
+    "role": "distinct",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/document_level/p6r_independent_update.json",
+    "sha256": "8f5ae8131420e310469d90231369cc7c95e12d47d6810a0a6d67e92d7f744c4f",
+    "local_path": "original/P6R_distinct.json"
+  },
+  {
+    "family": "P6R",
+    "role": "repeat",
+    "archive_path": "clinical_evidence_corpus/families/frozen_inputs/document_level/p6r_exact_repeat.json",
+    "sha256": "097d9176f165851af0dfe966e48e9c36289346b700f4e5db91d7e2aa21d5fff5",
+    "local_path": "original/P6R_repeat.json"
+  }
+]

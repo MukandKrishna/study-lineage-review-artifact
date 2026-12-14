@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P_AE_EVOLVE_GALCANEZUMAB_PROVENANCE_SAME_TRIAL",
+  "claim_id": "P_AE_EVOLVE_GALCANEZUMAB_MMD_CLAIM",
+  "claim_text": "Among adults with episodic migraine and 4-14 migraine headache days per month, galcanezumab 120 mg monthly after a 240 mg loading dose, versus placebo, reduces mean monthly migraine headache days during the six-month double-blind treatment period.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "R1_CONTEXT",
+      "source_title": "Effect of Galcanezumab on Prevention of Episodic Migraine",
+      "pmid": "29782217",
+      "doi": "10.1001/jamaneurol.2018.1212",
+      "trial_id": "NCT02614183",
+      "source_locator": "PMC full text, Abstract/Results",
+      "passage_text": "The primary objective was met for both galcanezumab doses;"
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "R1_RESULT",
+      "source_title": "Effect of Galcanezumab on Prevention of Episodic Migraine",
+      "pmid": "29782217",
+      "doi": "10.1001/jamaneurol.2018.1212",
+      "trial_id": "NCT02614183",
+      "source_locator": "PMC full text, Abstract/Results",
+      "passage_text": "treatment with galcanezumab significantly reduced monthly migraine headache days (both P < .001) by 4.7 days (120 mg) and 4.6 days (240 mg) compared with placebo (2.8 days)."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "R2_same",
+    "source_title": "FDA BLA 761063 Clinical and Statistical Review",
+    "pmid": null,
+    "doi": null,
+    "trial_id": "NCT02614183",
+    "source_locator": "FDA BLA 761063 Clinical/Statistical Review, PDF page 231 (Table 17; printed page 50)",
+    "passage_text": "Table 17: Study CGAG Change from Baseline in the Monthly Average Number of Migraine Headache Days during the 6 month Treatment Period - MMRM Episodic Migraine Study CGAG GalcanezumabStatistic Placebo (N=425) GMB 120 mg (N=210) GMB 240 mg (N=208) Overall LS mean (SE) -2.81 (0.24) -4.73 (0.29) -4.57 (0.29) 95% CI (-3.28, -2.34) (-5.31, -4.16) (-5.15, -3.99) Comparison with Placebo LS mean (SE) -1.92 (0.28) -1.76 (0.28) 95% CI (-2.48, -1.37) (-2.31, -1.20) p-value <.001 <.001"
+  }
+}

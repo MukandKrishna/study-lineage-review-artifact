@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "item_id",
+    "provenance_relation",
+    "reason"
+  ],
+  "properties": {
+    "item_id": {
+      "type": "string"
+    },
+    "provenance_relation": {
+      "enum": [
+        "independent",
+        "not_independent",
+        "unclear"
+      ],
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    }
+  }
+}

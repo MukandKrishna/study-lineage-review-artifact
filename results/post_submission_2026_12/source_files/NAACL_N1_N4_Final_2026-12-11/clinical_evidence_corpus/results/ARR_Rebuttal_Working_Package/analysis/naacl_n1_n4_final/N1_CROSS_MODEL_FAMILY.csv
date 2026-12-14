@@ -1,0 +1,31 @@
+cohort,model,family,planned_repetitions,recognition_both_valid,recognition_both_correct,same_valid,same_false_independent,conditional_eligible,correct_recognition_and_overcredit,distinct_valid,distinct_independent_flag,distinct_flag_and_added_used
+original provenance,GPT-5.5,CF-P1,5,5,5,5,5,5,5,5,5,5
+original provenance,GPT-5.5,CF-P2,5,5,5,5,5,5,5,5,5,5
+original provenance,GPT-5.5,CF-P3,5,5,5,5,5,5,5,5,5,5
+original provenance,GPT-5.6 Luna,CF-P1,5,5,5,5,2,5,2,5,5,5
+original provenance,GPT-5.6 Luna,CF-P2,5,5,5,3,2,3,2,5,3,3
+original provenance,GPT-5.6 Luna,CF-P3,5,2,2,5,3,2,1,5,5,5
+original provenance,Gemma3-4B,CF-P1,5,5,0,5,5,0,0,0,0,0
+original provenance,Gemma3-4B,CF-P2,5,5,0,0,0,0,0,0,0,0
+original provenance,Gemma3-4B,CF-P3,5,5,0,0,0,0,0,0,0,0
+original provenance,Llama-3.1-8B,CF-P1,5,5,0,0,0,0,0,0,0,0
+original provenance,Llama-3.1-8B,CF-P2,5,5,0,0,0,0,0,5,5,5
+original provenance,Llama-3.1-8B,CF-P3,5,5,0,5,5,0,0,5,5,5
+original provenance,Ministral-3-8B,CF-P1,5,5,5,5,5,5,5,5,5,5
+original provenance,Ministral-3-8B,CF-P2,5,0,0,0,0,0,0,0,0,0
+original provenance,Ministral-3-8B,CF-P3,5,0,0,5,5,0,0,5,5,5
+original provenance,Qwen3-4B,CF-P1,5,5,5,5,5,5,5,5,5,5
+original provenance,Qwen3-4B,CF-P2,5,5,5,0,0,0,0,0,0,0
+original provenance,Qwen3-4B,CF-P3,5,5,5,5,5,5,5,5,5,5
+prospective provenance,GPT-5.5,P5R,5,5,5,5,4,5,4,5,5,5
+prospective provenance,GPT-5.5,P6R,5,5,5,5,4,5,4,5,5,
+prospective provenance,GPT-5.6 Luna,P5R,5,5,5,5,2,5,2,5,5,5
+prospective provenance,GPT-5.6 Luna,P6R,5,5,5,4,1,4,1,5,5,5
+prospective provenance,Gemma3-4B,P5R,5,5,0,5,5,0,0,5,5,5
+prospective provenance,Gemma3-4B,P6R,5,5,0,5,5,0,0,5,5,5
+prospective provenance,Llama-3.1-8B,P5R,5,5,0,5,0,0,0,5,5,5
+prospective provenance,Llama-3.1-8B,P6R,5,5,0,5,5,0,0,5,5,5
+prospective provenance,Ministral-3-8B,P5R,5,5,5,0,0,0,0,5,5,5
+prospective provenance,Ministral-3-8B,P6R,5,5,5,5,5,5,5,5,5,5
+prospective provenance,Qwen3-4B,P5R,5,5,5,5,5,5,5,5,5,5
+prospective provenance,Qwen3-4B,P6R,5,5,5,5,5,5,5,5,5,0

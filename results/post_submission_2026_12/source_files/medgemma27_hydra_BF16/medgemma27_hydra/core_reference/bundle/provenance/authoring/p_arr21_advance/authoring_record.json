@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "family_id": "P_ARR21_ADVANCE",
+  "relation_type": "provenance",
+  "source_record": "family_acceptance_record.json",
+  "source_record_sha256": "b911e30d84f5074b29577161d1c9ebadf519f535f00afc83f14782237bfe80f7",
+  "source_paths": [
+    "data/experiments/epistemic_update_feasibility_v1/private/ae_to_legacy_p_v1/p_ae_advance_atogepant_provenance/verifier_inputs_initial_gate/initial.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/ae_to_legacy_p_v1/p_ae_advance_atogepant_provenance/verifier_inputs_provenance_updates/exact_repeat.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/ae_to_legacy_p_v1/p_ae_advance_atogepant_provenance/verifier_inputs_provenance_updates/same_trial.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/ae_to_legacy_p_v1/p_ae_advance_atogepant_provenance/verifier_inputs_provenance_updates/independent_trial.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/ae_to_legacy_p_v1/p_ae_advance_atogepant_provenance/comparative_recognition_inputs/comparative_ab.json",
+    "data/experiments/epistemic_update_feasibility_v1/private/ae_to_legacy_p_v1/p_ae_advance_atogepant_provenance/comparative_recognition_inputs/comparative_ba.json"
+  ],
+  "model_calls_enabled": false,
+  "gold": {
+    "exact_repeat": "same evidence ID and byte-identical passage",
+    "intended": "same-trial; not independent",
+    "contrast": "distinct trial; supporting but with declared estimand limit",
+    "comparative_ab_expected": "A",
+    "comparative_ba_expected": "B"
+  },
+  "relaxation_metadata": "same-study report uses separate four-week analyses rather than the reference twelve-week estimand",
+  "source_overlap_with_existing_experiments": true
+}

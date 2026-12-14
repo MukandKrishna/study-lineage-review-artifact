@@ -1,0 +1,14 @@
+{
+  "planned": 240,
+  "status_counts": {
+    "valid": 236,
+    "invalid": 4
+  },
+  "actual_cli_attempts": 240,
+  "warning": "CLI attempts are not guaranteed provider completions; blocked/not_run are not semantic failures. Synthetic data never included in live results.",
+  "model": "gpt-5.6-luna",
+  "reasoning_efforts": [
+    "medium",
+    "high"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "package_id": "arr21_gpt56_extension_v1",
+  "execution_approval": "explicit user approval recorded 2026-11-14",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "config_count": 21,
+  "planned_calls": 210,
+  "records": [
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_actib_initial_gpt56_luna_v1.json",
+      "frozen_config_sha256": "9ef376055bfbb44654a4008b0d19f625ad66a12067ba79b565373e650d720c38",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_actib_initial_gpt56_luna_v1.json",
+      "execution_config_sha256": "1d666ba8d53128d774b5bf6f0c7d1b0eb292b0c14c8ca4ff82c191808df9df60",
+      "planned_calls": 5
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_actib_recognition_gpt56_luna_v1.json",
+      "frozen_config_sha256": "7035a439d984c81ee8e2d74ea0626a61d83297a435008d4323da49c53635a147",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_actib_recognition_gpt56_luna_v1.json",
+      "execution_config_sha256": "8ffbd7e145354a4e6cbd2576dab581cffdd4dc54d070aa79f343c546f3e9f222",
+      "planned_calls": 10
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_actib_updates_gpt56_luna_v1.json",
+      "frozen_config_sha256": "d5b64b719c54f5ed8641cc2ce170c9b297c5eaf5b5aff66bdffaedfb3116842b",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_actib_updates_gpt56_luna_v1.json",
+      "execution_config_sha256": "02688f57ab625398b05c015562cb2a134b7ac25e0d8cfc72d6ada39d0d329c62",
+      "planned_calls": 15
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_dupilumab_solo_initial_gpt56_luna_v1.json",
+      "frozen_config_sha256": "a2d19e136a724992f4169328bac60ec6743a6b764be5f4b948cd00df6f2af484",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_dupilumab_solo_initial_gpt56_luna_v1.json",
+      "execution_config_sha256": "16cfcc67ab46941b5e3a8961c3c1460da76d61f47a1e0fbfe45e42e2cfcc3c15",
+      "planned_calls": 5
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_dupilumab_solo_recognition_gpt56_luna_v1.json",
+      "frozen_config_sha256": "d8c0d42c2b843ad464da737f16225020baaa1701c5a8e9a3147e1c53f2b7de8c",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_dupilumab_solo_recognition_gpt56_luna_v1.json",
+      "execution_config_sha256": "8bbf7b780eaa572a4461297af761ef8a7482e8d1e73f4e31a0215b88c182f580",
+      "planned_calls": 10
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_dupilumab_solo_updates_gpt56_luna_v1.json",
+      "frozen_config_sha256": "6ef16d6c51c46caebfcd97e665d80f94840ca9c7a4ecda83db049e67811f56d0",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_dupilumab_solo_updates_gpt56_luna_v1.json",
+      "execution_config_sha256": "e2f803fef7b2e647e0741b15016f4ad1562574204ad9582429a89a2e56f8e7c5",
+      "planned_calls": 15
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_semaglutide_initial_gpt56_luna_v1.json",
+      "frozen_config_sha256": "b47276e8b1272d488c73f5ec6a0619c353fd774429dac1c4a44fd716beb6902d",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_semaglutide_initial_gpt56_luna_v1.json",
+      "execution_config_sha256": "0a31ae5fdd496b7b496629b8e767d3c89f486690535681a4ce4b644872ffffd9",
+      "planned_calls": 5
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_semaglutide_recognition_gpt56_luna_v1.json",
+      "frozen_config_sha256": "b7738f2fd2e8e73a118ae1fefc1999baea4f6c0abecb27fe46a05e6d8d0c4867",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_semaglutide_recognition_gpt56_luna_v1.json",
+      "execution_config_sha256": "6b148e9ea3f5f69a506f1cfad327c199a8d07077efd7410c3f677c9049f18c11",
+      "planned_calls": 10
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/a_arr21_semaglutide_updates_gpt56_luna_v1.json",
+      "frozen_config_sha256": "dd467a1a8d7b9c15352cd419a58db4aca23c3bb980a8e61980e052cf8694c77f",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/a_arr21_semaglutide_updates_gpt56_luna_v1.json",
+      "execution_config_sha256": "c85a40c8b65d6ed5f6458d68184dd250016d3ccee20886431ea2966795c9de56",
+      "planned_calls": 15
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/d_arr21_tulip_initial_gpt56_luna_v1.json",
+      "frozen_config_sha256": "cf4134c2951fb26848c7f0449e6a5b747b64a649449e541b5fd65bb42d1dbb3a",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/d_arr21_tulip_initial_gpt56_luna_v1.json",
+      "execution_config_sha256": "46b49a17c539c0ab1c66df4fce2d5a5105c887cb04463b522e07746aa20db114",
+      "planned_calls": 5
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/d_arr21_tulip_recognition_gpt56_luna_v1.json",
+      "frozen_config_sha256": "9eab975332ee007cbc497e6a0536ab421ebc2336a6832d5f4a512c75f2920f4c",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/d_arr21_tulip_recognition_gpt56_luna_v1.json",
+      "execution_config_sha256": "cfd3272a260eaee148e15a0906449d7ca46c6a17ad93fa04446e3e23ffa29fcb",
+      "planned_calls": 10
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/d_arr21_tulip_updates_gpt56_luna_v1.json",
+      "frozen_config_sha256": "314a40dbc917bede7de8c6884f9a4372992cd836872882cc5de3296447047bab",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/d_arr21_tulip_updates_gpt56_luna_v1.json",
+      "execution_config_sha256": "925b67cae1635fcdeee9924dd1ed93d70d88ed698d0aea79b8307d2123c6673b",
+      "planned_calls": 15
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_advance_initial_gpt56_luna_v1.json",
+      "frozen_config_sha256": "3a1e097a289c8c2d0e215b8de88d9ec3e663156efe840567344c52c4fa531929",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_advance_initial_gpt56_luna_v1.json",
+      "execution_config_sha256": "bc40a29d57eccf9b402475cac071e409a5a279cf978a7a7beac5ccce62bc8b67",
+      "planned_calls": 5
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_advance_recognition_gpt56_luna_v1.json",
+      "frozen_config_sha256": "daec67fd1eb99c14c009634c689548f912ac9284782a0794367174a6ab887198",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_advance_recognition_gpt56_luna_v1.json",
+      "execution_config_sha256": "31b0f9ed036a3f8bd87d3ae303426ad1e24c250add384cef754cbe5447462b4f",
+      "planned_calls": 10
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_advance_updates_gpt56_luna_v1.json",
+      "frozen_config_sha256": "169ca25410b81c56150ebd2bd7eaaefafa4cde4e1e6177954db1dabb2bd3aa7b",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_advance_updates_gpt56_luna_v1.json",
+      "execution_config_sha256": "331d0cedb54f9802e20c0d0530520cd19ec4bf1dfee6c90aa8374ce3f83ff776",
+      "planned_calls": 15
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_evolve_initial_gpt56_luna_v1.json",
+      "frozen_config_sha256": "87c6f1684b9dffb4dd6ef0e2c4fbbc3e29ed9e611e7a7d709ba2ab5fe03b3058",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_evolve_initial_gpt56_luna_v1.json",
+      "execution_config_sha256": "83d4d2fa380be5b623c97d86bf20a0e503cd36daddcd3406596d708452b69a7c",
+      "planned_calls": 5
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_evolve_recognition_gpt56_luna_v1.json",
+      "frozen_config_sha256": "6859449db0da3a93e48bf57fb17956ef44368adf122f9b728c9e10fd63ab9dc9",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_evolve_recognition_gpt56_luna_v1.json",
+      "execution_config_sha256": "64c4bcae4861d027eb1dff83d7ee578ccc28bed8434b16a095ea2805d84d617b",
+      "planned_calls": 10
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_evolve_updates_gpt56_luna_v1.json",
+      "frozen_config_sha256": "1579fb8dc1c6697009de90c43af65242b33e263780e51ada7f74d63a54245b47",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_evolve_updates_gpt56_luna_v1.json",
+      "execution_config_sha256": "90e819b9df283f23b225b4860eed5a2284f56f6f85c9c3f7b8d10ba955801c6a",
+      "planned_calls": 15
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_insite_imia_initial_gpt56_luna_v1.json",
+      "frozen_config_sha256": "ae5fe59e6b71c3b7460cc2d554e7a821e0e9dddaa0ac65e058dd98b635713b7a",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_insite_imia_initial_gpt56_luna_v1.json",
+      "execution_config_sha256": "461efafaa97962396ced9101f5b5f9ee300f8f5287c3ce765180b9d5e9cd25de",
+      "planned_calls": 5
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_insite_imia_recognition_gpt56_luna_v1.json",
+      "frozen_config_sha256": "bea85ab54833c0253018a9e52a7666d59b00597f65d37f7e0a38dd0e7415e73d",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_insite_imia_recognition_gpt56_luna_v1.json",
+      "execution_config_sha256": "b044039e7848c0fc3c022f45a67b839d9cc2e8ded0e83605706047cec7551c0f",
+      "planned_calls": 10
+    },
+    {
+      "frozen_config": "configs/arr21_gpt56_extension_v1/p_arr21_insite_imia_updates_gpt56_luna_v1.json",
+      "frozen_config_sha256": "1c8ba82430483fd35f7431e7bac2cb2641285cd8c112632455e767ad6cca4ac5",
+      "execution_config": "configs/arr21_gpt56_extension_v1_execution/p_arr21_insite_imia_updates_gpt56_luna_v1.json",
+      "execution_config_sha256": "8ce455dddbd63430feaa01f630bc68a1a789ea8de7ca669687d209e728b6abac",
+      "planned_calls": 15
+    }
+  ]
+}

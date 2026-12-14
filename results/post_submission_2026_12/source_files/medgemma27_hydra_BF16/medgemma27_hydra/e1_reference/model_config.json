@@ -1,0 +1,13 @@
+{
+  "model_id": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "model_revision": "f6fae9795746f63c9be8344932f01275f3c63734",
+  "dtype": "float16",
+  "quantisation": "none",
+  "do_sample": false,
+  "max_new_tokens": 2048,
+  "device_map": "balanced",
+  "max_memory": {
+    "0": "12GiB",
+    "1": "12GiB"
+  }
+}

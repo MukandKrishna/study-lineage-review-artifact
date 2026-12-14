@@ -1,0 +1,5 @@
+# Failure analysis of original FP16 run
+
+Original revision `290cda5eeccbee130f987c4ad74a59ae6f196408`; 24 attempted slots, zero valid, all 24 completed generation at the 2048-token cap with empty decoded output and JSON parser error `Expecting value: line 1 column 1 (char 0)`. GPU loading and context checks passed. Raw token IDs were not recorded, so repeated special tokens/NaNs cannot be proven retrospectively. The FP16 overflow hypothesis is consistent with Transformers issue https://github.com/huggingface/transformers/issues/36822 and MedGemma's BF16 model-card example.
+
+The old smoke gate checked generation_completed rather than validated text. It allowed both 0/2 workers to pass. v2 changes precision, adds raw token IDs and finite-score/loop guards, enforces a usable smoke response per block and nonempty outputs on all four smoke slots, and uses a distinct result directory per profile. Original failed run is archived here, never copied into new slots. No model calls executed during this repair.

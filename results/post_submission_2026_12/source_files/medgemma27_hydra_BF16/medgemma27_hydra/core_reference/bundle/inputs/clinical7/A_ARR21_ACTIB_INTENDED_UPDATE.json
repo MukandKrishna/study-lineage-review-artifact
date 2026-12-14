@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "item_id": "A_ARR21_ACTIB_INTENDED_UPDATE",
+  "claim_id": "A_ARR21_ACTIB_WSAS_12M",
+  "claim_text": "In adults with refractory irritable bowel syndrome, telephone-delivered cognitive behavioural therapy reduces Work and Social Adjustment Scale functional impairment at 12 months versus treatment as usual.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "R1_primary_WSAS_12M_CONTEXT",
+      "source_title": "Assessing telephone-delivered cognitive-behavioural therapy (CBT) and web-delivered CBT versus treatment as usual in irritable bowel syndrome (ACTIB): a multicentre randomised trial.",
+      "pmid": "30971419",
+      "doi": "10.1136/gutjnl-2018-317805",
+      "trial_id": "ISRCTN44427879",
+      "source_locator": "pubmed_abstract_excerpt_archive; R1.wsas_12m",
+      "passage_text": "To evaluate the clinical effectiveness of two modes of cognitive-behavioural therapy (CBT) for IBS compared with treatment as usual (TAU) in refractory IBS. A three-arm randomised controlled trial assessing telephone-delivered CBT (TCBT), web-based CBT (WCBT) with minimal therapist support, and TAU. Blinding participants and therapists was not possible. Chief investigator, assessors and statisticians were blinded. Participants were adults with refractory IBS (clinically significant symptoms for ≥12 months despite first-line therapies), recruited by letter and opportunistically from 74 general practices and three gastroenterology centres in London and South of England between May 2014 to March 2016. Co-primary outcomes were IBS Symptom Severity Score (IBS-SSS) and Work and Social Adjustment Scale (WSAS) at 12 months. 558/1452 (38.4%) patients screened for eligibility were randomised: 76% female: 91% white: mean age 43 years. (391/558) 70.1% completed 12 months of follow-up. Primary outcomes: Compared with TAU (IBS-SSS 205.6 at 12 months), IBS-SSS was 61.6 (95% CI 33.8 to 89.5) points lower (p<0.001) in TCBT and 35.2 (95% CI 12.6 to 57.8) points lower (p=0.002) in WCBT at 12 months."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "R1_primary_WSAS_12M_RESULT",
+      "source_title": "Assessing telephone-delivered cognitive-behavioural therapy (CBT) and web-delivered CBT versus treatment as usual in irritable bowel syndrome (ACTIB): a multicentre randomised trial.",
+      "pmid": "30971419",
+      "doi": "10.1136/gutjnl-2018-317805",
+      "trial_id": "ISRCTN44427879",
+      "source_locator": "pubmed_abstract_excerpt_archive; R1.wsas_12m",
+      "passage_text": "Compared with TAU (WSAS score 10.8 at 12 months) WSAS was 3.5 (95% CI 1.9 to 5.1) points lower (p<0.001) in TCBT and 3.0 (95% CI 1.3 to 4.6) points lower (p=0.001) in WCBT."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "R2_full_report_WSAS_12M",
+    "source_title": "Therapist telephone-delivered CBT and web-based CBT compared with treatment as usual in refractory irritable bowel syndrome: the ACTIB three-arm RCT.",
+    "pmid": "31042143",
+    "doi": "10.3310/hta23170",
+    "trial_id": "ISRCTN44427879",
+    "source_locator": "pubmed_abstract_excerpt_archive; R2.wsas_12m",
+    "passage_text": "The mean WSAS score at 12 months was 10.8 in the TAU arm, 3.5 points lower in the TCBT arm (95% CI 5.1 to 1.9; p < 0.001) and 3.0 points lower in the WCBT arm (95% CI 4.6 to 1.3; p = 0.001)."
+  }
+}
