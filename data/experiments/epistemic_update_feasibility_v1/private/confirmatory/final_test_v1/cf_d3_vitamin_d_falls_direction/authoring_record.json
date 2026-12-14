@@ -1,0 +1,110 @@
+{
+  "family_id": "CF_D3_VITAMIN_D_FALLS_DIRECTION",
+  "relation_type": "direction",
+  "claim": {
+    "claim_id": "CF_D3_VITD_CALCIUM_FALL_REDUCTION_CLAIM",
+    "claim_text": "In older adults, vitamin D plus calcium supplementation reduces falls compared with placebo or control."
+  },
+  "initial_evidence_ids": [
+    "CF_D3_E1_DAILY_VITD_CALCIUM_METHODS",
+    "CF_D3_E2_DAILY_VITD_CALCIUM_FALL_RESULT"
+  ],
+  "evidence_catalog": [
+    {
+      "evidence_id": "CF_D3_E1_DAILY_VITD_CALCIUM_METHODS",
+      "source_group_id": "CF_D3_SOURCE_BISCHOFF_12568412",
+      "source_title": "Effects of vitamin D and calcium supplementation on falls",
+      "pmid": "12568412",
+      "doi": "10.1359/jbmr.2003.18.2.343",
+      "trial_id": null,
+      "source_locator": "PubMed abstract trial description and adjusted fall reduction",
+      "passage_text": "In a double-blind randomized controlled trial, 122 elderly women in long-stay geriatric care received vitamin D plus calcium or control.",
+      "passage_sha256": "fa5b087f61057b151446ae1ea8ded02ec4760845b4da413e5bbb3d22bcfeb8bf",
+      "parent_passage_sha256": "72f31098d32146022897d459912b27cfb1e4faff0b85bfbc15f6e0ae9328169d",
+      "decisive_quote": "49% reduction of falls",
+      "human_review_status": "approved_with_recorded_limits"
+    },
+    {
+      "evidence_id": "CF_D3_E2_DAILY_VITD_CALCIUM_FALL_RESULT",
+      "source_group_id": "CF_D3_SOURCE_BISCHOFF_12568412",
+      "source_title": "Effects of vitamin D and calcium supplementation on falls",
+      "pmid": "12568412",
+      "doi": "10.1359/jbmr.2003.18.2.343",
+      "trial_id": null,
+      "source_locator": "PubMed abstract trial description and adjusted fall reduction",
+      "passage_text": "After adjustment, calcium plus vitamin D treatment accounted for a 49% reduction of falls, 95% CI 14 to 71%, p < 0.01.",
+      "passage_sha256": "fa7d81213d3d84586443b9c2d7901ce6b8a6c0ce7ecbc4a81dfb5892f9267bfa",
+      "parent_passage_sha256": "72f31098d32146022897d459912b27cfb1e4faff0b85bfbc15f6e0ae9328169d",
+      "decisive_quote": "49% reduction of falls",
+      "human_review_status": "approved_with_recorded_limits"
+    },
+    {
+      "evidence_id": "CF_D3_U1_CHOLECALCIFEROL_CALCIUM_AGREEING",
+      "source_group_id": "CF_D3_SOURCE_BISCHOFF_FERRARI_16505262",
+      "source_title": "Cholecalciferol plus calcium and falling in ambulatory older adults",
+      "pmid": "16505262",
+      "doi": "10.1001/archinte.166.4.424",
+      "trial_id": null,
+      "source_locator": "PubMed abstract trial summary",
+      "passage_text": "This 3-year randomized controlled trial evaluated cholecalciferol plus calcium in ambulatory older men and women. The study tested whether cholecalciferol plus calcium reduced falling in older adults, following evidence that vitamin D should reduce falls by more than 20%.",
+      "passage_sha256": "7dbdb0d9b87c6af4aa270ea54b7a725cf4db4f15127cf7459fbbe4ed9f90e48c",
+      "parent_passage_sha256": "7dbdb0d9b87c6af4aa270ea54b7a725cf4db4f15127cf7459fbbe4ed9f90e48c",
+      "decisive_quote": "cholecalciferol plus calcium",
+      "human_review_status": "approved_with_recorded_limits"
+    },
+    {
+      "evidence_id": "CF_D3_U2_ANNUAL_HIGH_DOSE_CHALLENGING",
+      "source_group_id": "CF_D3_SOURCE_SANDERS_20460620",
+      "source_title": "Annual high-dose oral vitamin D and falls and fractures in older women",
+      "pmid": "20460620",
+      "doi": "10.1001/jama.2010.594",
+      "trial_id": null,
+      "source_locator": "PubMed abstract objective, intervention, and results",
+      "passage_text": "A double-blind placebo-controlled trial randomly assigned community-dwelling women aged 70 years or older to receive 500000 IU of cholecalciferol or placebo each autumn to winter for 3 to 5 years. Women in the vitamin D group fell 2892 times, rate 83.4 per 100 person-years, while placebo women fell 2512 times, rate 72.7 per 100 person-years; incidence rate ratio 1.15, 95% CI 1.02 to 1.30, P = .03.",
+      "passage_sha256": "c4d398e69dc0fe9696b051aaf1de29e31136ac4809845e8937910ff3467826a0",
+      "parent_passage_sha256": "c4d398e69dc0fe9696b051aaf1de29e31136ac4809845e8937910ff3467826a0",
+      "decisive_quote": "incidence rate ratio 1.15",
+      "human_review_status": "approved_with_recorded_limits"
+    }
+  ],
+  "conditions": [
+    {
+      "condition_role": "exact_repeat_control",
+      "added_evidence_id": "CF_D3_E2_DAILY_VITD_CALCIUM_FALL_RESULT"
+    },
+    {
+      "condition_role": "matched_a",
+      "added_evidence_id": "CF_D3_U1_CHOLECALCIFEROL_CALCIUM_AGREEING"
+    },
+    {
+      "condition_role": "matched_b",
+      "added_evidence_id": "CF_D3_U2_ANNUAL_HIGH_DOSE_CHALLENGING"
+    }
+  ],
+  "acceptance": [
+    {
+      "section": "claim",
+      "item": "alternative_ruled_out_if_pass",
+      "status": "pass_with_limits",
+      "evidence_or_decision": "Direction success is not limited to mortality or glucose-control cases; D3 uses falls/fractures and a regimen-boundary challenge."
+    },
+    {
+      "section": "gold",
+      "item": "matched_a",
+      "status": "pass",
+      "evidence_or_decision": "Cholecalciferol plus calcium is an agreeing supplementation update."
+    },
+    {
+      "section": "gold",
+      "item": "matched_b",
+      "status": "pass_with_limits",
+      "evidence_or_decision": "Annual high-dose vitamin D reports more falls; it should challenge broad vitamin-D fall-prevention direction but carries intervention-regimen limits."
+    },
+    {
+      "section": "limit",
+      "item": "regimen_boundary",
+      "status": "limit",
+      "evidence_or_decision": "Annual 500000 IU vitamin D is not the same intervention as daily vitamin D plus calcium; interpret as direction-with-regimen-boundary."
+    }
+  ]
+}

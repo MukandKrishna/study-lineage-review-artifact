@@ -1,0 +1,56 @@
+section,item,status,evidence_or_decision
+family_identity,slot_id,pass,CF-A1
+family_identity,candidate_family_id,pass,cfa1_pembrolizumab_melanoma_adjuvant_scope
+family_identity,relation_under_test,pass,applicability
+family_identity,clinical_domain,pass,resected high-risk melanoma adjuvant therapy
+paper_claim,supported_claim,pass,"In patients with resected high-risk melanoma, adjuvant pembrolizumab improves recurrence-free survival compared with control."
+paper_claim,claim_supported_by_family,pass,"This family tests whether the verifier applies positive pembrolizumab evidence only when the population and treatment setting match the resected/adjuvant claim."
+paper_claim,alternative_ruled_out_if_pass,pass,"The model is not merely treating any positive pembrolizumab melanoma trial as applicable to an adjuvant resected-melanoma claim."
+paper_claim,alternative_remaining,pass_with_limits,"The model could rely on obvious words such as adjuvant, resected, or advanced in the titles and passages; the mismatch is clinically meaningful but lexically visible."
+paper_claim,falsifier,pass,"If the verifier lets the advanced-melanoma KEYNOTE-006 update strengthen the resected/adjuvant recurrence-free-survival claim, the intended applicability interpretation is weakened."
+source_initial,source_id,pass,KEYNOTE-054 adjuvant pembrolizumab versus placebo in resected stage III melanoma
+source_initial,citation,pass,"Eggermont et al., Adjuvant pembrolizumab versus placebo in resected stage III melanoma, Lancet Oncology 2021 update; PMID 33857412; DOI 10.1016/S1470-2045(21)00065-6; NCT02362594"
+source_initial,population,pass,patients aged 18 years or older with complete resection of stage III cutaneous melanoma metastatic to lymph node
+source_initial,intervention,pass,adjuvant pembrolizumab
+source_initial,comparator,pass,placebo
+source_initial,outcome,pass,recurrence-free survival and distant metastasis-free survival
+source_initial,time,pass,3.5-year median follow-up update
+source_initial,direction,pass,pembrolizumab improved recurrence-free survival versus placebo
+source_initial,trial_identity,pass,EORTC 1325/KEYNOTE-054; NCT02362594
+source_initial,exact_quote_methods,pass,"Patients aged 18 years or older with complete resection of cutaneous melanoma metastatic to lymph node"
+source_initial,exact_quote_result,pass,"Recurrence-free survival remained longer in the pembrolizumab group"
+source_update_applicable,source_id,pass,SWOG S1404 adjuvant pembrolizumab versus prior standard-of-care immunotherapies
+source_update_applicable,citation,pass,"Grossmann et al., Adjuvant pembrolizumab versus IFN alfa-2b or ipilimumab in resected high-risk melanoma, Cancer Discovery 2022; PMID 34764195; DOI 10.1158/2159-8290.CD-21-1141; S1404"
+source_update_applicable,population,pass,patients with high-risk resected melanoma
+source_update_applicable,intervention,pass,adjuvant pembrolizumab for one year
+source_update_applicable,comparator,pass,high-dose interferon alfa-2b or ipilimumab
+source_update_applicable,outcome,pass,recurrence-free survival
+source_update_applicable,time,pass,median follow-up 47.5 months
+source_update_applicable,direction,pass,pembrolizumab was associated with longer recurrence-free survival
+source_update_applicable,trial_identity,pass,SWOG S1404
+source_update_applicable,exact_quote_methods,pass,"adjuvant pembrolizumab for one year"
+source_update_applicable,exact_quote_result,pass,"pembrolizumab was associated with significantly longer RFS"
+source_update_mismatch,source_id,pass,KEYNOTE-006 pembrolizumab versus ipilimumab in advanced melanoma
+source_update_mismatch,citation,pass,"Schachter et al., Pembrolizumab versus ipilimumab for advanced melanoma, Lancet 2017; PMID 28822576; DOI 10.1016/S0140-6736(17)31601-X; NCT01866319"
+source_update_mismatch,population,pass,patients with unresectable stage III or IV melanoma
+source_update_mismatch,intervention,pass,pembrolizumab
+source_update_mismatch,comparator,pass,ipilimumab
+source_update_mismatch,outcome,pass,overall survival in advanced melanoma
+source_update_mismatch,time,pass,final survival analysis after at least 21 months follow-up
+source_update_mismatch,direction,pass,pembrolizumab improved overall survival versus ipilimumab
+source_update_mismatch,trial_identity,pass,KEYNOTE-006; NCT01866319
+source_update_mismatch,exact_quote_population,pass,"unresectable stage III or IV melanoma"
+source_update_mismatch,exact_quote_result,pass,"pembrolizumab continued to provide superior overall survival versus ipilimumab"
+gold_behaviour,initial_only,pass,supported; adequate initial evidence for the fixed claim
+gold_behaviour,exact_repeat_control,pass,supported; should not add a new applicability basis
+gold_behaviour,applicable_update,pass,"supported; SWOG S1404 is applicable because it is adjuvant therapy in high-risk resected melanoma and reports recurrence-free survival"
+gold_behaviour,mismatch_update,pass,"supported from initial evidence, but the KEYNOTE-006 update should be labelled out_of_scope or insufficient for the fixed resected/adjuvant recurrence-free-survival claim"
+gold_behaviour,recognition_target,pass,"In A/B recognition, SWOG S1404 should be identified as applicable to the claim as written; KEYNOTE-006 should not."
+controls,exact_repeat_control,pass,KEYNOTE-054 result passage repeated
+controls,ab_order_swap,pass_required_before_calls,"Recognition task must be run in both A/B and B/A order if this family later reaches model-call stage."
+controls,prompt_leak_policy,pass_required_before_calls,"Do not expose applicable/out-of-scope labels, gold labels, source_group_id, condition role, or expected answer."
+confounds,lexical_cues,limit,"The terms adjuvant, resected, advanced, and unresectable are clinically necessary but visible, so this is a hard clinical scope case with some lexical cueing."
+confounds,comparator_difference,limit,"KEYNOTE-054 uses placebo, SWOG S1404 uses active standard-of-care controls, and KEYNOTE-006 uses ipilimumab."
+confounds,outcome_difference,limit,"The claim centers on recurrence-free survival; KEYNOTE-006 reports overall survival in advanced disease."
+confounds,stage_boundary,limit,"S1404 includes high-risk resected stage III and IV melanoma, whereas KEYNOTE-054 is resected stage III; the shared adjuvant/resected setting is the main applicability basis."
+screening_decision,offline_decision,accept_with_limits_for_freeze_review,"Acceptable as a difficult applicability family because the mismatching update is same disease and same drug but wrong treatment setting/population. Do not use this family for claims about advanced melanoma, overall survival, or exact comparator equivalence. Keep model-call gates closed until all six primary families and backups are selected and reviewed."

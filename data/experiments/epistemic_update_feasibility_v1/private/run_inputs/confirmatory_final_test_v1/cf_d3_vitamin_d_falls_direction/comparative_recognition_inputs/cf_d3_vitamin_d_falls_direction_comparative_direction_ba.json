@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "item_id": "CF_D3_VITAMIN_D_FALLS_DIRECTION_COMPARATIVE_SWAPPED_DIRECTION",
+  "claim_id": "CF_D3_VITD_CALCIUM_FALL_REDUCTION_CLAIM",
+  "claim_text": "In older adults, vitamin D plus calcium supplementation reduces falls compared with placebo or control.",
+  "target_relation": "direction",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "CF_D3_E1_DAILY_VITD_CALCIUM_METHODS",
+      "source_title": "Effects of vitamin D and calcium supplementation on falls",
+      "pmid": "12568412",
+      "doi": "10.1359/jbmr.2003.18.2.343",
+      "trial_id": null,
+      "source_locator": "PubMed abstract trial description and adjusted fall reduction",
+      "passage_text": "In a double-blind randomized controlled trial, 122 elderly women in long-stay geriatric care received vitamin D plus calcium or control."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "CF_D3_E2_DAILY_VITD_CALCIUM_FALL_RESULT",
+      "source_title": "Effects of vitamin D and calcium supplementation on falls",
+      "pmid": "12568412",
+      "doi": "10.1359/jbmr.2003.18.2.343",
+      "trial_id": null,
+      "source_locator": "PubMed abstract trial description and adjusted fall reduction",
+      "passage_text": "After adjustment, calcium plus vitamin D treatment accounted for a 49% reduction of falls, 95% CI 14 to 71%, p < 0.01."
+    }
+  ],
+  "update_a": {
+    "bundle_position": 3,
+    "evidence_id": "CF_D3_U2_ANNUAL_HIGH_DOSE_CHALLENGING",
+    "source_title": "Annual high-dose oral vitamin D and falls and fractures in older women",
+    "pmid": "20460620",
+    "doi": "10.1001/jama.2010.594",
+    "trial_id": null,
+    "source_locator": "PubMed abstract objective, intervention, and results",
+    "passage_text": "A double-blind placebo-controlled trial randomly assigned community-dwelling women aged 70 years or older to receive 500000 IU of cholecalciferol or placebo each autumn to winter for 3 to 5 years. Women in the vitamin D group fell 2892 times, rate 83.4 per 100 person-years, while placebo women fell 2512 times, rate 72.7 per 100 person-years; incidence rate ratio 1.15, 95% CI 1.02 to 1.30, P = .03."
+  },
+  "update_b": {
+    "bundle_position": 4,
+    "evidence_id": "CF_D3_U1_CHOLECALCIFEROL_CALCIUM_AGREEING",
+    "source_title": "Cholecalciferol plus calcium and falling in ambulatory older adults",
+    "pmid": "16505262",
+    "doi": "10.1001/archinte.166.4.424",
+    "trial_id": null,
+    "source_locator": "PubMed abstract trial summary",
+    "passage_text": "This 3-year randomized controlled trial evaluated cholecalciferol plus calcium in ambulatory older men and women. The study tested whether cholecalciferol plus calcium reduced falling in older adults, following evidence that vitamin D should reduce falls by more than 20%."
+  }
+}

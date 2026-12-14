@@ -1,0 +1,5 @@
+section,item,status,evidence_or_decision
+claim,alternative_ruled_out_if_pass,pass,Applicability success is not limited to obvious disease-topic mismatch; first-line versus relapsed maintenance is a near-boundary scope test.
+gold,matched_a,pass,PAOLA-1 is first-line advanced ovarian-cancer maintenance and should be applicable with intervention caveat.
+gold,matched_b,pass,Study 19 is positive olaparib evidence but relapsed/platinum-sensitive; it should not strengthen the first-line maintenance claim.
+limit,intervention_difference,limit,"PAOLA-1 uses olaparib plus bevacizumab, so the fixed claim uses olaparib-containing maintenance rather than olaparib monotherapy."

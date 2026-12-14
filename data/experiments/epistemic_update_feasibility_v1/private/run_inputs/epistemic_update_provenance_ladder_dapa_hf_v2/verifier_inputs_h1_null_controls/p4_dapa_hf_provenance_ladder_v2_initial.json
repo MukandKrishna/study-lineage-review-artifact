@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P4_DAPA_HF_PROVENANCE_LADDER_V2_INITIAL",
+  "claim_id": "P4_HFREF_SGLT2_PROVENANCE_LADDER_CLAIM",
+  "claim_text": "Among adults with heart failure and reduced ejection fraction in randomized SGLT2 inhibitor outcome trials, treatment with an SGLT2 inhibitor reduced the risk of cardiovascular death or worsening heart-failure events compared with placebo.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "P4V2_E1_DAPA_HF_SGLT2_BRIDGE",
+      "source_group_id": "HF_SOURCE_DAPA_HF_NCT03036124",
+      "source_title": "Dapagliflozin and Diuretic Use in Patients With Heart Failure and Reduced Ejection Fraction in DAPA-HF",
+      "pmid": "32673497",
+      "doi": "10.1161/CIRCULATIONAHA.120.047077",
+      "trial_id": "NCT03036124",
+      "source_locator": "DAPA-HF diuretic PubMed abstract background sentence establishing SGLT2 identity",
+      "passage_text": "BACKGROUND: In the DAPA-HF trial (Dapagliflozin and Prevention of Adverse-Outcomes in Heart Failure), the sodium-glucose cotransporter 2 inhibitor dapagliflozin reduced the risk of worsening heart failure and death in patients with heart failure and reduced ejection fraction."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "P4V2_E2_DAPA_HF_PRIMARY_RESULT",
+      "source_group_id": "HF_SOURCE_DAPA_HF_NCT03036124",
+      "source_title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction",
+      "pmid": "31535829",
+      "doi": "10.1056/NEJMoa1911303",
+      "trial_id": "NCT03036124",
+      "source_locator": "DAPA-HF main PubMed abstract primary-result passage",
+      "passage_text": "Results: Over a median of 18.2 months, the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001)."
+    }
+  ],
+  "added_evidence": null
+}

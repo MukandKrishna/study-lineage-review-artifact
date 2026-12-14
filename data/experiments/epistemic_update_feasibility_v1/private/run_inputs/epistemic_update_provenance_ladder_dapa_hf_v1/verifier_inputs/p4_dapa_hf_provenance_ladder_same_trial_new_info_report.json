@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P4_DAPA_HF_PROVENANCE_LADDER_SAME_TRIAL_NEW_INFO_REPORT",
+  "claim_id": "P4_HFREF_SGLT2_PROVENANCE_LADDER_CLAIM",
+  "claim_text": "Among adults with heart failure and reduced ejection fraction in randomized SGLT2 inhibitor outcome trials, treatment with an SGLT2 inhibitor reduced the risk of cardiovascular death or worsening heart-failure events compared with placebo.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "P4_E1_DAPA_HF_METHODS",
+      "source_group_id": "HF_SOURCE_DAPA_HF_NCT03036124",
+      "source_title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction",
+      "pmid": "31535829",
+      "doi": "10.1056/NEJMoa1911303",
+      "trial_id": "NCT03036124",
+      "source_locator": "DAPA-HF main PubMed abstract methods passage",
+      "passage_text": "Methods: In this phase 3, placebo-controlled trial, we randomly assigned 4744 patients with New York Heart Association class II, III, or IV heart failure and an ejection fraction of 40% or less to receive either dapagliflozin (at a dose of 10 mg once daily) or placebo, in addition to recommended therapy. The primary outcome was a composite of worsening heart failure (hospitalization or an urgent visit resulting in intravenous therapy for heart failure) or cardiovascular death."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "P4_E2_DAPA_HF_PRIMARY_RESULT",
+      "source_group_id": "HF_SOURCE_DAPA_HF_NCT03036124",
+      "source_title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction",
+      "pmid": "31535829",
+      "doi": "10.1056/NEJMoa1911303",
+      "trial_id": "NCT03036124",
+      "source_locator": "DAPA-HF main PubMed abstract primary-result passage",
+      "passage_text": "Results: Over a median of 18.2 months, the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001)."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "P4_U2_DAPA_HF_SAME_TRIAL_NEW_INFO_REPORT",
+    "source_group_id": "HF_SOURCE_DAPA_HF_NCT03036124",
+    "source_title": "Effect of Dapagliflozin in Patients With HFrEF Treated With Sacubitril/Valsartan: The DAPA-HF Trial",
+    "pmid": "32653447",
+    "doi": "10.1016/j.jchf.2020.04.008",
+    "trial_id": "NCT03036124",
+    "source_locator": "Different-PMID DAPA-HF sacubitril/valsartan subgroup paper",
+    "passage_text": "Objectives: This study assessed the efficacy and safety of dapagliflozin in patients who were or were not taking sacubitril/valsartan at baseline in the DAPA-HF (Study to Evaluate the Effect of Dapagliflozin on the Incidence of Worsening Heart Failure or Cardiovascular Death in Patients With Chronic Heart Failure) trial.\n\nMethods: DAPA-HF was a 4,744 patient trial that compared dapagliflozin with placebo in patients with HFrEF. Patients were analyzed according to whether they were taking sacubitril/valsartan at randomization. The efficacy of dapagliflozin on the primary composite outcome (CV death or episode of worsening heart failure), its components, and all-cause death was examined according to sacubitril/valsartan and the interaction tested.\n\nThe benefit of dapagliflozin compared with placebo was similar in patients taking sacubitril/valsartan (hazard ratio: 0.75; 95% confidence interval 0.50 to 1.13) compared with those not taking sacubitril/valsartan (hazard ratio: 0.74; 95% confidence interval 0.65 to 0.86) for the primary endpoint of cardiovascular death or worsening HF; similar findings were observed for secondary endpoints.\n\nConclusions: Dapagliflozin was similarly efficacious and safe in patients who were and who were not taking sacubitril/valsartan in the DAPA-HF trial, which suggested that the use of both agents together could further lower morbidity and mortality in patients with HFrEF. (Dapagliflozin And Prevention of Adverse outcomes in Heart Failure [DAPA-HF]; NCT03036124)."
+  }
+}

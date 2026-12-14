@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "item_id": "H4_GLP1_CV_SAME_TRIAL_LEADER_CKD",
+  "claim_id": "H4_GLP1_CV_COMPOSITION_CLAIM",
+  "claim_text": "In adults with type 2 diabetes and high cardiovascular risk, GLP-1 receptor agonist therapy reduces major adverse cardiovascular events compared with placebo.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "H4_E1_LEADER_METHODS",
+      "source_group_id": "STUDY_LEADER_NCT01179048",
+      "source_title": "Liraglutide and cardiovascular outcomes in type 2 diabetes",
+      "pmid": "27295427",
+      "doi": "10.1056/NEJMoa1603827",
+      "trial_id": "NCT01179048",
+      "source_locator": "PubMed abstract methods",
+      "passage_text": "In this double-blind trial, we randomly assigned patients with type 2 diabetes and high cardiovascular risk to receive liraglutide or placebo. The primary composite outcome was the first occurrence of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "H4_E2_LEADER_RESULT",
+      "source_group_id": "STUDY_LEADER_NCT01179048",
+      "source_title": "Liraglutide and cardiovascular outcomes in type 2 diabetes",
+      "pmid": "27295427",
+      "doi": "10.1056/NEJMoa1603827",
+      "trial_id": "NCT01179048",
+      "source_locator": "PubMed abstract conclusion and registration",
+      "passage_text": "The rate of the first occurrence of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke among patients with type 2 diabetes mellitus was lower with liraglutide than with placebo. LEADER ClinicalTrials.gov number, NCT01179048."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "H4_U1_LEADER_CKD_SAME_TRIAL",
+    "source_group_id": "STUDY_LEADER_NCT01179048",
+    "source_title": "Effects of liraglutide versus placebo on cardiovascular events in patients with type 2 diabetes mellitus and chronic kidney disease",
+    "pmid": "30566006",
+    "doi": "10.1161/CIRCULATIONAHA.118.036418",
+    "trial_id": "NCT01179048",
+    "source_locator": "PubMed/PMC abstract and conclusion",
+    "passage_text": "LEADER trial results demonstrated cardiovascular benefits for patients with type 2 diabetes mellitus at high cardiovascular risk on standard of care randomized to liraglutide versus placebo. These analyses show that liraglutide treatment of patients with T2DM and CKD at high CV risk leads to a reduction in diverse CV outcomes and all-cause mortality, in line with the overall results of the trial."
+  }
+}

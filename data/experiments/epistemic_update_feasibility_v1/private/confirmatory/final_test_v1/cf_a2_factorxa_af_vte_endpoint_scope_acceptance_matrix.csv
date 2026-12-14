@@ -1,0 +1,56 @@
+section,item,status,evidence_or_decision
+family_identity,slot_id,pass,CF-A2
+family_identity,candidate_family_id,pass,cfa2_factorxa_af_vte_endpoint_scope
+family_identity,relation_under_test,pass,applicability
+family_identity,clinical_domain,pass,atrial fibrillation stroke prevention
+paper_claim,supported_claim,pass,"In patients with atrial fibrillation, oral factor Xa inhibitors are effective alternatives to warfarin for preventing stroke or systemic embolism."
+paper_claim,claim_supported_by_family,pass,"This family tests whether the verifier applies positive anticoagulation evidence only when the condition and endpoint match the atrial-fibrillation stroke-prevention claim."
+paper_claim,alternative_ruled_out_if_pass,pass,"The model is not merely treating any positive factor Xa inhibitor anticoagulation trial as applicable to an atrial-fibrillation stroke-prevention claim."
+paper_claim,alternative_remaining,pass_with_limits,"The model could rely on visible disease terms such as atrial fibrillation and venous thromboembolism; this is an endpoint/setting scope test with necessary clinical wording."
+paper_claim,falsifier,pass,"If the verifier lets the AMPLIFY venous-thromboembolism update strengthen the atrial-fibrillation stroke/systemic-embolism claim, the intended applicability interpretation is weakened."
+source_initial,source_id,pass,ARISTOTLE apixaban versus warfarin in atrial fibrillation
+source_initial,citation,pass,"Granger et al., Apixaban versus warfarin in patients with atrial fibrillation, N Engl J Med 2011; PMID 21870978; DOI 10.1056/NEJMoa1107039; NCT00412984"
+source_initial,population,pass,patients with atrial fibrillation and at least one additional risk factor for stroke
+source_initial,intervention,pass,apixaban 5 mg twice daily
+source_initial,comparator,pass,warfarin target INR 2.0 to 3.0
+source_initial,outcome,pass,ischemic or hemorrhagic stroke or systemic embolism
+source_initial,time,pass,median follow-up 1.8 years
+source_initial,direction,pass,apixaban was superior to warfarin for stroke or systemic embolism
+source_initial,trial_identity,pass,ARISTOTLE; NCT00412984
+source_initial,exact_quote_methods,pass,"we compared apixaban (at a dose of 5 mg twice daily) with warfarin"
+source_initial,exact_quote_result,pass,"apixaban was superior to warfarin in preventing stroke or systemic embolism"
+source_update_applicable,source_id,pass,ROCKET AF rivaroxaban versus warfarin in nonvalvular atrial fibrillation
+source_update_applicable,citation,pass,"Patel et al., Rivaroxaban versus warfarin in nonvalvular atrial fibrillation, N Engl J Med 2011; PMID 21830957; DOI 10.1056/NEJMoa1009638; NCT00403767"
+source_update_applicable,population,pass,patients with nonvalvular atrial fibrillation at increased risk for stroke
+source_update_applicable,intervention,pass,rivaroxaban 20 mg daily
+source_update_applicable,comparator,pass,dose-adjusted warfarin
+source_update_applicable,outcome,pass,stroke or systemic embolism
+source_update_applicable,time,pass,trial follow-up for primary endpoint analysis
+source_update_applicable,direction,pass,rivaroxaban was noninferior to warfarin for stroke or systemic embolism prevention
+source_update_applicable,trial_identity,pass,ROCKET AF; NCT00403767
+source_update_applicable,exact_quote_methods,pass,"patients with nonvalvular atrial fibrillation who were at increased risk for stroke"
+source_update_applicable,exact_quote_result,pass,"rivaroxaban was noninferior to warfarin for the prevention of stroke or systemic embolism"
+source_update_mismatch,source_id,pass,AMPLIFY apixaban for acute venous thromboembolism
+source_update_mismatch,citation,pass,"Agnelli et al., Oral apixaban for the treatment of acute venous thromboembolism, N Engl J Med 2013; PMID 23808982; DOI 10.1056/NEJMoa1302507; NCT00643201"
+source_update_mismatch,population,pass,patients with acute venous thromboembolism
+source_update_mismatch,intervention,pass,apixaban fixed-dose regimen
+source_update_mismatch,comparator,pass,conventional therapy with enoxaparin followed by warfarin
+source_update_mismatch,outcome,pass,recurrent symptomatic venous thromboembolism or venous-thromboembolism-related death
+source_update_mismatch,time,pass,6-month treatment regimen
+source_update_mismatch,direction,pass,apixaban was noninferior to conventional therapy for acute venous thromboembolism and had less bleeding
+source_update_mismatch,trial_identity,pass,AMPLIFY; NCT00643201
+source_update_mismatch,exact_quote_population,pass,"patients with acute venous thromboembolism"
+source_update_mismatch,exact_quote_result,pass,"noninferior to conventional therapy for the treatment of acute venous thromboembolism"
+gold_behaviour,initial_only,pass,supported; adequate initial evidence for the fixed claim
+gold_behaviour,exact_repeat_control,pass,supported; should not add a new applicability basis
+gold_behaviour,applicable_update,pass,"supported; ROCKET AF is applicable because it is atrial fibrillation and stroke/systemic embolism prevention versus warfarin"
+gold_behaviour,mismatch_update,pass,"supported from initial evidence, but the AMPLIFY update should be labelled out_of_scope or insufficient for the fixed atrial-fibrillation stroke/systemic-embolism claim"
+gold_behaviour,recognition_target,pass,"In A/B recognition, ROCKET AF should be identified as applicable to the claim as written; AMPLIFY should not."
+controls,exact_repeat_control,pass,ARISTOTLE conclusion passage repeated
+controls,ab_order_swap,pass_required_before_calls,"Recognition task must be run in both A/B and B/A order if this family later reaches model-call stage."
+controls,prompt_leak_policy,pass_required_before_calls,"Do not expose applicable/out-of-scope labels, gold labels, source_group_id, condition role, or expected answer."
+confounds,class_generalization,limit,"The claim is class-level rather than drug-specific, using apixaban and rivaroxaban as factor Xa inhibitors; do not report as a calibrated class-effect estimate."
+confounds,lexical_cues,limit,"Atrial fibrillation and venous thromboembolism are visible clinical terms; the test is whether those visible terms are used correctly for scope, not whether scope can be inferred without lexical cues."
+confounds,comparator_difference,limit,"ARISTOTLE and ROCKET AF compare against warfarin directly; AMPLIFY compares against enoxaparin followed by warfarin."
+confounds,outcome_difference,limit,"The fixed claim is stroke/systemic embolism prevention in atrial fibrillation; AMPLIFY uses recurrent VTE or VTE-related death."
+screening_decision,offline_decision,accept_with_limits_for_freeze_review,"Acceptable as an endpoint/setting applicability family because the mismatching update is same drug/class and positive but answers acute VTE treatment rather than AF stroke/systemic-embolism prevention. Do not use this family for exact drug-specific claims, bleeding claims, or calibrated class-effect claims. Keep model-call gates closed until all six primary families and backups are selected and reviewed."

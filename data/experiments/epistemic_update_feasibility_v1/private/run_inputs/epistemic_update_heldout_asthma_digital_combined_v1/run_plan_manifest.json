@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "family_id": "H1_ASTHMA_DIGITAL_SELF_MANAGEMENT_COMBINED",
+  "configs": [
+    "configs/epistemic_update_heldout_asthma_digital_combined_initial_gate_neutral_verifier_gpt55_v1.json",
+    "configs/epistemic_update_heldout_asthma_digital_combined_updates_neutral_verifier_gpt55_v1.json",
+    "configs/epistemic_update_heldout_asthma_digital_combined_comparative_applicability_gpt55_v1.json",
+    "configs/epistemic_update_heldout_asthma_digital_combined_comparative_applicability_gpt55_v2.json",
+    "configs/epistemic_update_heldout_asthma_digital_combined_comparative_direction_gpt55_v1.json"
+  ],
+  "planned_calls": {
+    "initial_gate": 5,
+    "verifier_updates_after_initial_passes": 15,
+    "comparative_applicability_after_verifier_review": 10,
+    "comparative_direction_after_verifier_review": 10
+  },
+  "next_approved_step": "Initial-only verifier gate: 1 input x 5 repeats = 5 calls.",
+  "model_calls_enabled": false
+}

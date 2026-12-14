@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "run_id": "epistemic_update_provenance_ladder_dapa_hf_v2",
+  "family_id": "P4_DAPA_HF_PROVENANCE_LADDER_V2",
+  "verifier_h1_config": "configs/epistemic_update_provenance_ladder_dapa_hf_v2_h1_null_controls_neutral_verifier_gpt55_v1.json",
+  "planned_h1_verifier_calls": 15,
+  "planned_comparative_recognition_calls": 0,
+  "model_calls_enabled": false,
+  "next_gate": "Run only the 15-call H1 null-control check before any new-info, independent, or recognition calls."
+}

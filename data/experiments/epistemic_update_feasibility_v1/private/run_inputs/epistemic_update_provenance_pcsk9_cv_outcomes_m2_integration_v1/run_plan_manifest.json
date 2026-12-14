@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "construction_id": "epistemic_update_provenance_pcsk9_cv_outcomes_m2_integration_v1",
+  "config": "configs/epistemic_update_provenance_pcsk9_cv_outcomes_m2_integration_neutral_verifier_gpt55_v1.json",
+  "input_count": 3,
+  "repetitions_per_input": 5,
+  "planned_model_calls": 15,
+  "run_status": "completed_15_of_15_on_2026_09_19",
+  "strict_predeclared_result": "challenge_13_of_15",
+  "next_step": "Offline redesign to localize duplication to an evidence occurrence or remove initial-bundle redundancy; no rerun authorized.",
+  "model_calls_enabled": false
+}

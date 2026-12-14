@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "family_id": "A2_DAPA_HF_KCCQ_APPLICABILITY",
+  "configs": [
+    "configs/epistemic_update_applicability_dapa_hf_kccq_initial_gate_neutral_verifier_gpt55_v1.json",
+    "configs/epistemic_update_applicability_dapa_hf_kccq_updates_neutral_verifier_gpt55_v1.json",
+    "configs/epistemic_update_applicability_dapa_hf_kccq_comparative_recognition_gpt55_v1.json"
+  ],
+  "planned_calls": {
+    "initial_gate": 5,
+    "verifier_updates": 15,
+    "comparative_recognition": 10
+  },
+  "model_calls_enabled": false
+}

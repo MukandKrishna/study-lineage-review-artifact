@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "construction_id": "epistemic_update_heldout_combined_precedence_h3_statin_primary_prevention_m1_no_source_group_v1",
+  "configs": [
+    "configs/epistemic_update_heldout_combined_h3_m1_statin_precedence_initial_gate_neutral_verifier_gpt55_v1.json",
+    "configs/epistemic_update_heldout_combined_h3_m1_statin_precedence_updates_neutral_verifier_gpt55_v1.json",
+    "configs/epistemic_update_heldout_combined_h3_m1_statin_precedence_comparative_provenance_gpt55_v1.json",
+    "configs/epistemic_update_heldout_combined_h3_m1_statin_precedence_comparative_applicability_gpt55_v1.json",
+    "configs/epistemic_update_heldout_combined_h3_m1_statin_precedence_comparative_direction_gpt55_v1.json"
+  ],
+  "prepared_inputs": {
+    "initial": 1,
+    "updates": 5,
+    "comparative_provenance": 2,
+    "comparative_applicability": 2,
+    "comparative_direction": 2
+  },
+  "recommended_next_gate": "comparative_provenance_only",
+  "recommended_next_config": "configs/epistemic_update_heldout_combined_h3_m1_statin_precedence_comparative_provenance_gpt55_v1.json",
+  "recommended_next_model_calls": 10,
+  "model_calls_enabled": false
+}

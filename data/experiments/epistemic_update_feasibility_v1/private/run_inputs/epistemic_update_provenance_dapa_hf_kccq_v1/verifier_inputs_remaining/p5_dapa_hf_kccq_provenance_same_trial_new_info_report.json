@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P5_DAPA_HF_KCCQ_PROVENANCE_SAME_TRIAL_NEW_INFO_REPORT",
+  "claim_id": "P5_HFREF_DAPA_KCCQ_PROVENANCE_CLAIM",
+  "claim_text": "Among patients with heart failure and reduced ejection fraction, dapagliflozin improved heart-failure symptoms compared with placebo.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "P5_E1_DAPA_HF_KCCQ_CONTEXT",
+      "source_group_id": "HF_KCCQ_SOURCE_DAPA_HF_NCT03036124",
+      "source_title": "Effects of Dapagliflozin on Symptoms, Function, and Quality of Life in Patients With Heart Failure and Reduced Ejection Fraction: Results From the DAPA-HF Trial",
+      "pmid": "31736335",
+      "doi": "10.1161/CIRCULATIONAHA.119.044138",
+      "trial_id": "NCT03036124",
+      "source_locator": "DAPA-HF KCCQ PubMed abstract background and methods",
+      "passage_text": "Background: Goals of management in patients with heart failure and reduced ejection fraction include reducing death and hospitalizations, and improving health status (symptoms, physical function, and quality of life). In the DAPA-HF trial (Dapagliflozin and Prevention of Adverse-Outcomes in Heart Failure), sodium-glucose cotransporter-2 inhibitor, dapagliflozin, reduced death and hospitalizations, and improved symptoms in patients with heart failure and reduced ejection fraction.\n\nMethods: KCCQ was evaluated at randomization, 4 and 8 months. Patients were divided by baseline KCCQ total symptom score (TSS); Cox proportional hazards models examined the effects of dapagliflozin on clinical events across these subgroups. We also evaluated the effects of dapagliflozin on KCCQ-TSS, clinical summary score, and overall summary score."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "P5_E2_DAPA_HF_KCCQ_RESULT",
+      "source_group_id": "HF_KCCQ_SOURCE_DAPA_HF_NCT03036124",
+      "source_title": "Effects of Dapagliflozin on Symptoms, Function, and Quality of Life in Patients With Heart Failure and Reduced Ejection Fraction: Results From the DAPA-HF Trial",
+      "pmid": "31736335",
+      "doi": "10.1161/CIRCULATIONAHA.119.044138",
+      "trial_id": "NCT03036124",
+      "source_locator": "DAPA-HF KCCQ PubMed abstract result and conclusion",
+      "passage_text": "Results: Patients treated with dapagliflozin had greater improvement in mean KCCQ-TSS, clinical summary score, and overall summary score at 8 months (2.8, 2.5 and 2.3 points higher versus placebo; P<0.0001 for all).\n\nConclusions: Dapagliflozin reduced cardiovascular death and worsening heart failure across the range of baseline KCCQ, and improved symptoms, physical function, and quality of life in patients with heart failure and reduced ejection fraction."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "P5_U2_DAPA_HF_SEX_NEW_INFO_KCCQ_SUBGROUP",
+    "source_group_id": "HF_KCCQ_SOURCE_DAPA_HF_NCT03036124",
+    "source_title": "Efficacy and Safety of Dapagliflozin in Men and Women With Heart Failure With Reduced Ejection Fraction",
+    "pmid": "33787831",
+    "doi": "10.1001/jamacardio.2021.0379",
+    "trial_id": "NCT03036124",
+    "source_locator": "Different-PMID DAPA-HF sex analysis KCCQ subgroup passage",
+    "passage_text": "Results: A total of 4744 patients were randomized in DAPA-HF, of whom 1109 were women (23.4%). Compared with placebo, dapagliflozin increased the proportion of patients with a meaningful improvement in symptoms (Kansas City Cardiomyopathy Questionnaire total symptom score of >=5 points; men, 59% vs 50%; women, 57% vs 54%; P for interaction = .14) and decreased the proportion with worsening symptoms (Kansas City Cardiomyopathy Questionnaire total symptom score decrease of >=5 points; men, 25% vs 34%; women, 27% vs 31%; P for interaction = .15), irrespective of sex.\n\nTrial registration: ClinicalTrials.gov Identifier: NCT03036124."
+  }
+}

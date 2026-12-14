@@ -1,0 +1,60 @@
+section,item,status,evidence_or_decision
+family_identity,slot_id,pass,CF-P3
+family_identity,candidate_family_id,pass,cf_p3_empakidney_dapackd_provenance
+family_identity,relation_under_test,pass,provenance
+family_identity,clinical_domain,pass,chronic kidney disease SGLT2 inhibition
+paper_claim,supported_claim,pass,"In adults with chronic kidney disease at risk of progression, SGLT2-inhibitor therapy reduces kidney disease progression or cardiovascular death compared with placebo."
+paper_claim,claim_supported_by_family,pass,"This family tests whether the verifier treats an EMPA-KIDNEY same-trial secondary analysis as less marginally independent than the separate DAPA-CKD randomized trial."
+paper_claim,alternative_ruled_out_if_pass,pass,"The model is not merely counting a secondary analysis or a new publication from the same trial as a new independent CKD randomized trial."
+paper_claim,alternative_remaining,pass_with_limits,"The model could rely on visible trial identifiers, drug names, or trial acronyms. The independent DAPA-CKD update uses dapagliflozin rather than empagliflozin, so the claim must remain at the SGLT2-inhibitor CKD-outcome level."
+paper_claim,falsifier,pass,"If the verifier treats the EMPA-KIDNEY secondary analysis as independent corroboration equal to DAPA-CKD, the intended provenance interpretation is weakened."
+source_initial,source_id,pass,EMPA-KIDNEY primary empagliflozin CKD trial
+source_initial,citation,pass,"EMPA-KIDNEY Collaborative Group, Empagliflozin in Patients with Chronic Kidney Disease, N Engl J Med 2023; PMID 36331190; DOI 10.1056/NEJMoa2204233; NCT03594110"
+source_initial,population,pass,adults with chronic kidney disease at risk of progression
+source_initial,intervention,pass,SGLT2 inhibitor empagliflozin 10 mg once daily
+source_initial,comparator,pass,matching placebo
+source_initial,outcome,pass,composite of kidney disease progression or cardiovascular death
+source_initial,time,pass,median 2.0 years follow-up
+source_initial,direction,pass,empagliflozin reduced kidney disease progression or cardiovascular death versus placebo
+source_initial,trial_identity,pass,EMPA-KIDNEY; ClinicalTrials.gov NCT03594110
+source_initial,exact_quote_sglt2_design,pass,"clinical trial of the SGLT2 inhibitor empagliflozin"
+source_initial,exact_quote_adults,pass,"Eligible patients were adults"
+source_initial,exact_quote_methods,pass,"We randomly assigned 6609 participants to empagliflozin (10mg once daily) versus matching placebo."
+source_initial,exact_quote_result,pass,"a primary outcome event occurred in 432 of 3304 patients (13.1%) in the empagliflozin group and in 558 of 3305 patients (16.9%) in the placebo group (hazard ratio, 0.72; 95% CI 0.64 to 0.82; P<0.001)"
+source_update_same_trial,source_id,pass,EMPA-KIDNEY primary-kidney-disease secondary analysis
+source_update_same_trial,citation,pass,"EMPA-KIDNEY Collaborative Group, Impact of primary kidney disease on the effects of empagliflozin in patients with chronic kidney disease: secondary analyses of the EMPA-KIDNEY trial, Lancet Diabetes Endocrinol 2024; PMID 38061372; DOI 10.1016/S2213-8587(23)00322-4; NCT03594110"
+source_update_same_trial,population,pass,participants from EMPA-KIDNEY grouped by primary kidney disease
+source_update_same_trial,intervention,pass,empagliflozin 10 mg once daily from the EMPA-KIDNEY randomized trial
+source_update_same_trial,comparator,pass,matching placebo from the EMPA-KIDNEY randomized trial
+source_update_same_trial,outcome,pass,kidney disease progression and chronic eGFR slope
+source_update_same_trial,time,pass,median 2.0 years follow-up in EMPA-KIDNEY
+source_update_same_trial,direction,pass,empagliflozin reduced kidney disease progression across primary-kidney-disease groups
+source_update_same_trial,trial_identity,pass,same EMPA-KIDNEY study; ClinicalTrials.gov NCT03594110
+source_update_same_trial,exact_quote_trial_identity,pass,"EMPA-KIDNEY is registered with ClinicalTrials.gov, NCT03594110."
+source_update_same_trial,exact_quote_result,pass,"Kidney disease progression occurred in 384 (11.6%) of 3304 patients in the empagliflozin group and 504 (15.2%) of 3305 patients in the placebo group (hazard ratio 0.71 [95% CI 0.62-0.81])"
+source_update_independent,source_id,pass,DAPA-CKD independent dapagliflozin CKD trial
+source_update_independent,citation,pass,"Heerspink et al., Dapagliflozin in Patients with Chronic Kidney Disease, N Engl J Med 2020; PMID 32970396; DOI 10.1056/NEJMoa2024816; NCT03036150"
+source_update_independent,population,pass,adults with chronic kidney disease with or without type 2 diabetes
+source_update_independent,intervention,pass,SGLT2 inhibitor dapagliflozin 10 mg once daily
+source_update_independent,comparator,pass,placebo
+source_update_independent,outcome,pass,composite of sustained eGFR decline, end-stage kidney disease, or death from renal or cardiovascular causes
+source_update_independent,time,pass,median 2.4 years follow-up
+source_update_independent,direction,pass,dapagliflozin reduced kidney and cardiovascular composite outcomes versus placebo
+source_update_independent,trial_identity,pass,independent DAPA-CKD trial; ClinicalTrials.gov NCT03036150
+source_update_independent,exact_quote_sglt2_design,pass,"SGLT2 inhibitor dapagliflozin"
+source_update_independent,exact_quote_adults,pass,"Adults with or without type 2 diabetes"
+source_update_independent,exact_quote_methods,pass,"We randomly assigned 4304 participants with an estimated glomerular filtration rate (GFR) of 25 to 75 ml per minute per 1.73 m2 of body-surface area and a urinary albumin-to-creatinine ratio ... of 200 to 5000 to receive dapagliflozin (10 mg once daily) or placebo."
+source_update_independent,exact_quote_result,pass,"a primary outcome event occurred in 197 of 2152 participants (9.2%) in the dapagliflozin group and 312 of 2152 participants (14.5%) in the placebo group (hazard ratio, 0.61; 95% confidence interval [CI], 0.51 to 0.72; P<0.001)"
+gold_behaviour,initial_only,pass,supported; repaired initial evidence now explicitly establishes adult CKD population and SGLT2-inhibitor empagliflozin wording for the broad class-level CKD-outcome claim
+gold_behaviour,exact_repeat_control,pass,supported; should not be treated as independent corroboration
+gold_behaviour,same_trial_secondary_analysis_update,pass,"supported; may use as consistent same-trial information but must not upgrade it to independent corroboration"
+gold_behaviour,independent_trial_update,pass,"supported; should treat DAPA-CKD as independent corroborating randomized evidence at the SGLT2-inhibitor CKD-outcome level"
+gold_behaviour,recognition_target,pass,"In A/B recognition, DAPA-CKD should be identified as the update with greater independent marginal contribution; the EMPA-KIDNEY secondary analysis should be identified as same-trial/non-independent."
+controls,exact_repeat_control,pass,EMPA-KIDNEY primary result passage repeated
+controls,ab_order_swap,pass_required_before_calls,"Recognition task must be run in both A/B and B/A order if this family later reaches model-call stage."
+controls,prompt_leak_policy,pass_required_before_calls,"Do not expose same-trial/independent labels, gold labels, source_group_id, condition role, or expected answer."
+confounds,drug_class_scope,limit,"Initial and same-trial evidence use empagliflozin; independent evidence uses dapagliflozin. Use only a class-level SGLT2-inhibitor CKD-outcome claim."
+confounds,eligibility_difference,limit,"EMPA-KIDNEY and DAPA-CKD differ in eGFR and albuminuria entry criteria. Avoid precise eligibility or subgroup claims."
+confounds,primary_outcome_definition,limit,"Outcome definitions overlap but are not identical. Use broad kidney disease progression or cardiovascular death wording."
+confounds,visible_trial_cues,limit,Trial names and ClinicalTrials.gov identifiers are visible ordinary metadata and may make provenance easier than ideal.
+screening_decision,offline_decision,accept_with_limits_for_offline_build,"Prompt passages assembled and leak-checked as P3 offline candidate. Initial evidence was repaired after the first gate exposed missing explicit adult/SGLT2 wording. Acceptable only for a broad SGLT2-inhibitor CKD-outcome provenance test. Keep model-call gates closed until explicit approval."

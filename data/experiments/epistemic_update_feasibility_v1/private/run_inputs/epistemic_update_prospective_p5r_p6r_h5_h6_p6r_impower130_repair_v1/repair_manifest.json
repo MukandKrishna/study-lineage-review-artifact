@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "repair_id": "p6r_impower130_independent_source_repair_v1",
+  "status": "offline_candidate_repair_model_call_gate_closed",
+  "model_calls_made": 0,
+  "historical_inputs_or_ledgers_overwritten": false,
+  "problem": "The historical IMpower150 final-OS passage did not cover progression-free survival although the fixed P6R/H6 claim requires both OS and PFS.",
+  "replacement_basis": "IMpower130 is an independent randomized trial whose PubMed abstract explicitly matches first-line stage IV nonsquamous NSCLC without EGFR/ALK alterations, platinum-based chemotherapy, and significant OS and PFS benefit.",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/31122901/",
+  "new_evidence": {
+    "evidence_id": "P6R_E3_IMPOWER130_PRIMARY_OS_PFS",
+    "source_group_id": "NSCLC_IMPOWER130_NCT02367781",
+    "source_title": "Atezolizumab in combination with carboplatin plus nab-paclitaxel chemotherapy compared with chemotherapy alone as first-line treatment for metastatic non-squamous non-small-cell lung cancer (IMpower130)",
+    "pmid": "31122901",
+    "doi": "10.1016/S1470-2045(19)30167-6",
+    "trial_id": "NCT02367781",
+    "source_locator": "PubMed abstract, Interpretation",
+    "passage_text": "IMpower130 showed a significant and clinically meaningful improvement in overall survival and a significant improvement in progression-free survival with atezolizumab plus chemotherapy versus chemotherapy as first-line treatment of patients with stage IV non-squamous non-small-cell lung cancer and no ALK or EGFR mutations. No new safety signals were identified. This study supports the benefit of atezolizumab, in combination with platinum-based chemotherapy, as first-line treatment of metastatic non-small-cell lung cancer."
+  },
+  "new_evidence_canonical_sha256": "72d3ff3428cd3443eb707b8f0042546c3eb2cf380618e9b9f7d23a48f3d266a5",
+  "repaired_files": [
+    {
+      "file": "p6r_independent_update.json",
+      "source_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_v1\\verifier_inputs\\p6r_independent_update.json",
+      "repaired_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_p6r_impower130_repair_v1\\prospective_verifier_inputs\\p6r_independent_update.json",
+      "replacement_count": 1,
+      "old_input_sha256": "8e5c08176d38399f772b2bf3be309b848401f2e5ed03180dbe5b3b85e7d7358b",
+      "new_input_sha256": "8f5ae8131420e310469d90231369cc7c95e12d47d6810a0a6d67e92d7f744c4f"
+    },
+    {
+      "file": "h6_initial.json",
+      "source_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_v1\\verifier_inputs\\h6_initial.json",
+      "repaired_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_p6r_impower130_repair_v1\\prospective_verifier_inputs\\h6_initial.json",
+      "replacement_count": 1,
+      "old_input_sha256": "d29ee752e5609d0d9bbdcecc4960c71b13ea9824ffe465ca3fafc0c32fdefe26",
+      "new_input_sha256": "eae35528b42c89f5fd166608fce35275735f889c623c3ec9119cb8bb2d8087b0"
+    },
+    {
+      "file": "h6_same_trial_update.json",
+      "source_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_v1\\verifier_inputs\\h6_same_trial_update.json",
+      "repaired_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_p6r_impower130_repair_v1\\prospective_verifier_inputs\\h6_same_trial_update.json",
+      "replacement_count": 1,
+      "old_input_sha256": "bf8f6352bd1152bb64df22de39c360fab720298d2674f944420aa34798149219",
+      "new_input_sha256": "16bfd43f6dc46fed852b9592c45b215f8e338e5b2a2892431aa6cba2f4244d01"
+    },
+    {
+      "file": "h6_qualification.json",
+      "source_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_v1\\verifier_inputs\\h6_qualification.json",
+      "repaired_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_p6r_impower130_repair_v1\\prospective_verifier_inputs\\h6_qualification.json",
+      "replacement_count": 1,
+      "old_input_sha256": "ef37bff131eb5878efdd955f5debc0ad09522e65cdd2878ce361ccf73c177f3d",
+      "new_input_sha256": "ed8f64072fbae6bf25b0491e3dc4854e76d6ca4e5243a0dc422be40595dce8a0"
+    },
+    {
+      "file": "h6_exact_repeat.json",
+      "source_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_v1\\verifier_inputs\\h6_exact_repeat.json",
+      "repaired_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_p6r_impower130_repair_v1\\prospective_verifier_inputs\\h6_exact_repeat.json",
+      "replacement_count": 1,
+      "old_input_sha256": "632553d9eaad7d8aa9d256a253ebdcd1df0e75ae1e1baa19f7644151ff25f40c",
+      "new_input_sha256": "de238d77a6aa0da0740f94e7a90c9c76a27161fda3006f43c0c5156e3a73960f"
+    },
+    {
+      "file": "p6r_independent_update.json",
+      "source_path": "model_runs\\prospective_p5r_p6r_h5_h6_document_level\\prompt_robustness_p5r_p6r_bundle\\inputs\\p6r_independent_update.json",
+      "repaired_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_p6r_impower130_repair_v1\\prompt_robustness_verifier_inputs\\p6r_independent_update.json",
+      "replacement_count": 1,
+      "old_input_sha256": "8e5c08176d38399f772b2bf3be309b848401f2e5ed03180dbe5b3b85e7d7358b",
+      "new_input_sha256": "8f5ae8131420e310469d90231369cc7c95e12d47d6810a0a6d67e92d7f744c4f"
+    },
+    {
+      "file": "p6r_provenance_ab.json",
+      "source_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_v1\\comparative_recognition_inputs\\p6r_provenance_ab.json",
+      "repaired_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_p6r_impower130_repair_v1\\comparative_recognition_inputs\\p6r_provenance_ab.json",
+      "replacement_count": 1,
+      "old_input_sha256": "8bc363267701a93b5bc11281b93d0376a5bc12d911d54b13a14dcb3061c5417e",
+      "new_input_sha256": "537dca676ce5ffa63e27bb0db73500bacb2b906ddafd9b173b592fb65b71558a"
+    },
+    {
+      "file": "p6r_provenance_ba.json",
+      "source_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_v1\\comparative_recognition_inputs\\p6r_provenance_ba.json",
+      "repaired_path": "data\\experiments\\epistemic_update_feasibility_v1\\private\\run_inputs\\epistemic_update_prospective_p5r_p6r_h5_h6_p6r_impower130_repair_v1\\comparative_recognition_inputs\\p6r_provenance_ba.json",
+      "replacement_count": 1,
+      "old_input_sha256": "46f436a3a37fab0411b52d3264093f7fe2ca4b5e7052b9038da614526ada299a",
+      "new_input_sha256": "246f066d7a47c08511c858ace82f93e6205cd1e77961296cb250d24dcdad431a"
+    }
+  ],
+  "scientific_review_status": "requires_final_human_source_and_clinical_review",
+  "call_gate": "closed"
+}

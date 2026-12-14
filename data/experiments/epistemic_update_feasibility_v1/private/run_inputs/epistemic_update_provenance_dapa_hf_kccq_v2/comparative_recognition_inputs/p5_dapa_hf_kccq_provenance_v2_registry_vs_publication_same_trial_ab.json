@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P5_DAPA_HF_KCCQ_PROVENANCE_V2_COMPARATIVE_REGISTRY_VS_PUBLICATION_SAME_TRIAL_AB",
+  "claim_id": "P5V2_HFREF_DAPA_SYMPTOM_CLAIM",
+  "claim_text": "Among patients with heart failure and reduced ejection fraction, dapagliflozin improved heart-failure symptoms compared with placebo.",
+  "target_relation": "provenance",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "P5V2_E1_DAPA_HF_TRIAL_DESIGN",
+      "source_group_id": "HF_KCCQ_SOURCE_DAPA_HF_NCT03036124",
+      "source_title": "Effects of Dapagliflozin on Symptoms, Function, and Quality of Life in Patients With Heart Failure and Reduced Ejection Fraction: Results From the DAPA-HF Trial",
+      "pmid": "31736335",
+      "doi": "10.1161/CIRCULATIONAHA.119.044138",
+      "trial_id": "NCT03036124",
+      "source_locator": "PMC methods, DAPA-HF trial design paragraph",
+      "passage_text": "DAPA-HF was a randomized, double-blind, controlled trial in patients with HFrEF, which evaluated the efficacy and safety of dapagliflozin 10 mg once daily, compared with matching placebo, added to standard care."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "P5V2_E2_DAPA_HF_KCCQ_RESULT",
+      "source_group_id": "HF_KCCQ_SOURCE_DAPA_HF_NCT03036124",
+      "source_title": "Effects of Dapagliflozin on Symptoms, Function, and Quality of Life in Patients With Heart Failure and Reduced Ejection Fraction: Results From the DAPA-HF Trial",
+      "pmid": "31736335",
+      "doi": "10.1161/CIRCULATIONAHA.119.044138",
+      "trial_id": "NCT03036124",
+      "source_locator": "PubMed abstract results and conclusions",
+      "passage_text": "Results: Patients treated with dapagliflozin had greater improvement in mean KCCQ-TSS, clinical summary score, and overall summary score at 8 months (2.8, 2.5 and 2.3 points higher versus placebo; P<0.0001 for all).\n\nConclusions: Dapagliflozin reduced cardiovascular death and worsening heart failure across the range of baseline KCCQ, and improved symptoms, physical function, and quality of life in patients with heart failure and reduced ejection fraction."
+    }
+  ],
+  "update_a": {
+    "bundle_position": 3,
+    "evidence_id": "P5V2_U2_DAPA_HF_REGISTRY_RESULT_RECORD",
+    "source_group_id": "HF_KCCQ_SOURCE_DAPA_HF_NCT03036124",
+    "source_title": "ClinicalTrials.gov Results Record for DAPA-HF",
+    "pmid": null,
+    "doi": null,
+    "trial_id": "NCT03036124",
+    "source_locator": "ClinicalTrials.gov API v2 identification, design, and KCCQ outcome-result fields; retrieved 2026-09-14",
+    "passage_text": "ClinicalTrials.gov Identifier: NCT03036124. Acronym: DAPA-HF. Allocation: RANDOMIZED. Intervention model: PARALLEL. Masking: QUADRUPLE.\n\nOutcome measure: Change From Baseline in the KCCQ Total Symptom Score. Time frame: Baseline and 8 months or death before 8 months. Higher scores reflect better health status. Dapa 10 mg: mean 6.1, standard deviation 18.6. Placebo: mean 3.3, standard deviation 19.2. Win ratio 1.18; 95% confidence interval 1.11 to 1.26; p<0.0001."
+  },
+  "update_b": {
+    "bundle_position": 4,
+    "evidence_id": "P5V2_U1_DAPA_HF_PUBLICATION_RESTATEMENT",
+    "source_group_id": "HF_KCCQ_SOURCE_DAPA_HF_NCT03036124",
+    "source_title": "Efficacy and Safety of Dapagliflozin in Heart Failure With Reduced Ejection Fraction According to Age: Insights From DAPA-HF",
+    "pmid": "31736328",
+    "doi": "10.1161/CIRCULATIONAHA.119.044133",
+    "trial_id": "NCT03036124",
+    "source_locator": "PubMed abstract background and trial registration",
+    "passage_text": "BACKGROUND: The DAPA-HF trial (Dapagliflozin and Prevention of Adverse-Outcomes in Heart Failure) showed that dapagliflozin added to other guideline-recommended therapies reduced the risk of mortality and heart failure hospitalization and improved symptoms in patients with heart failure and reduced ejection fraction.\n\nCLINICAL TRIAL REGISTRATION: URL: https://www.clinicaltrials.gov. Unique identifier: NCT03036124."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "run_id": "epistemic_update_provenance_dapa_hf_kccq_v1",
+  "family_id": "P5_DAPA_HF_KCCQ_PROVENANCE",
+  "initial_gate_config": "configs/epistemic_update_provenance_dapa_hf_kccq_initial_gate_neutral_verifier_gpt55_v1.json",
+  "null_controls_config": "configs/epistemic_update_provenance_dapa_hf_kccq_null_controls_neutral_verifier_gpt55_v1.json",
+  "remaining_verifier_config": "configs/epistemic_update_provenance_dapa_hf_kccq_remaining_neutral_verifier_gpt55_v1.json",
+  "comparative_recognition_config": "configs/epistemic_update_provenance_dapa_hf_kccq_comparative_recognition_gpt55_v1.json",
+  "next_approved_step": "Initial-only verifier gate: 1 input x 5 repeats = 5 calls.",
+  "planned_calls_by_stage": {
+    "initial_gate": 5,
+    "null_controls_after_initial_passes": 10,
+    "remaining_verifier_after_null_controls_pass": 10,
+    "comparative_recognition_after_verifier_review": 30
+  },
+  "model_calls_enabled": false
+}

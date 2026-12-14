@@ -1,0 +1,4 @@
+# Frozen experiment records use mixed historical line endings; preserve exact bytes.
+data/experiments/epistemic_update_feasibility_v1/** -text
+prompts/** -text
+schemas/** -text

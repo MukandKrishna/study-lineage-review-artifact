@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "item_id": "CF_A1_PEMBROLIZUMAB_APPLICABILITY_EVAL_04",
+  "claim_id": "CF_A1_PEMBROLIZUMAB_ADJUVANT_RFS_CLAIM",
+  "claim_text": "In patients with resected high-risk melanoma, adjuvant pembrolizumab improves recurrence-free survival compared with control.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "CF_A1_E1_KEYNOTE054_METHODS",
+      "source_title": "Adjuvant pembrolizumab versus placebo in resected stage III melanoma",
+      "pmid": "33857412",
+      "doi": "10.1016/S1470-2045(21)00065-6",
+      "trial_id": "NCT02362594",
+      "source_locator": "PubMed abstract Background and Methods sentences",
+      "passage_text": "Background: The European Organisation for Research and Treatment of Cancer (EORTC) 1325/KEYNOTE-054 trial assessed pembrolizumab versus placebo in patients with resected high-risk stage III melanoma. At 15-month median follow-up, pembrolizumab improved recurrence-free survival compared with placebo. Methods: Patients aged 18 years or older with complete resection of cutaneous melanoma metastatic to lymph node, classified as stage IIIA, IIIB, or IIIC, and with an Eastern Cooperative Oncology Group performance status of 0 or 1 were eligible."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "CF_A1_E2_KEYNOTE054_RESULTS",
+      "source_title": "Adjuvant pembrolizumab versus placebo in resected stage III melanoma",
+      "pmid": "33857412",
+      "doi": "10.1016/S1470-2045(21)00065-6",
+      "trial_id": "NCT02362594",
+      "source_locator": "PubMed abstract recurrence-free survival and interpretation sentences",
+      "passage_text": "Recurrence-free survival remained longer in the pembrolizumab group than the placebo group at this 3.5-year follow-up in the ITT population. Interpretation: Pembrolizumab adjuvant therapy provided a significant and clinically meaningful improvement in distant metastasis-free survival at a 3.5-year median follow-up, which was consistent with the improvement in recurrence-free survival."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "CF_A1_E3_KEYNOTE006_RESULTS",
+    "source_title": "Pembrolizumab versus ipilimumab for advanced melanoma: final overall survival results",
+    "pmid": "28822576",
+    "doi": "10.1016/S0140-6736(17)31601-X",
+    "trial_id": "NCT01866319",
+    "source_locator": "PubMed abstract Methods, Findings, and Interpretation sentences",
+    "passage_text": "Methods: Eligible patients were at least 18 years old, with an Eastern Cooperative Oncology Group performance status of 0 or 1, at least one measurable lesion, unresectable stage III or IV melanoma, and up to one previous systemic therapy. Findings: Median overall survival was not reached in either pembrolizumab group and was 16.0 months with ipilimumab. Interpretation: Pembrolizumab continued to provide superior overall survival versus ipilimumab, with no difference between pembrolizumab dosing schedules."
+  }
+}

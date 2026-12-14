@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "run_id": "epistemic_update_provenance_three_family_v1",
+  "family_ids": [
+    "P1_LDCT_PROVENANCE",
+    "P2_O2SAT_SUPPORT_PROVENANCE",
+    "P3_TIRZEPATIDE_SURMOUNT_PROVENANCE"
+  ],
+  "construction_ids": [
+    "epistemic_update_first3_families_v2_construct_review",
+    "epistemic_update_provenance_p2_v2_construct_review",
+    "epistemic_update_provenance_p3_v1_construct_review"
+  ],
+  "verifier_config": "configs/epistemic_update_provenance_three_family_neutral_verifier_gpt55_v1.json",
+  "comparative_recognition_config": "configs/epistemic_update_provenance_three_family_comparative_recognition_gpt55_v1.json",
+  "planned_verifier_calls": 60,
+  "planned_comparative_recognition_calls": 30,
+  "planned_total_calls_if_both_approved": 90,
+  "model_calls_enabled": false,
+  "interpretation_boundary": "The family is the later independent unit; repetitions estimate within-item variation. Warrant is the strongest candidate metric and support remains secondary."
+}

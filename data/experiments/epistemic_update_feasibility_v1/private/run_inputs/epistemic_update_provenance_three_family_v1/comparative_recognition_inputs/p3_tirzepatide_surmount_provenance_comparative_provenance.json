@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P3_TIRZEPATIDE_SURMOUNT_PROVENANCE_COMPARATIVE_PROVENANCE",
+  "claim_id": "P3_TIRZEPATIDE_WEIGHT_CLAIM",
+  "claim_text": "Among adults with obesity or overweight without diabetes in randomized SURMOUNT trials, tirzepatide 10 mg or 15 mg produced greater percentage body-weight reduction than placebo during trial follow-up.",
+  "target_relation": "provenance",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "P3_E1_SURMOUNT1_METHODS",
+      "source_group_id": "TIRZ_SOURCE_SURMOUNT1_NCT04184622",
+      "source_title": "Tirzepatide Once Weekly for the Treatment of Obesity.",
+      "pmid": "35658024",
+      "doi": "10.1056/NEJMoa2206038",
+      "trial_id": "NCT04184622",
+      "source_locator": "Exact METHODS paragraph from the PubMed SURMOUNT-1 main abstract",
+      "passage_text": "METHODS: In this phase 3 double-blind, randomized, controlled trial, we assigned 2539 adults with a body-mass index (BMI; the weight in kilograms divided by the square of the height in meters) of 30 or more, or 27 or more and at least one weight-related complication, excluding diabetes, in a 1:1:1:1 ratio to receive once-weekly, subcutaneous tirzepatide (5 mg, 10 mg, or 15 mg) or placebo for 72 weeks, including a 20-week dose-escalation period. Coprimary end points were the percentage change in weight from baseline and a weight reduction of 5% or more. The treatment-regimen estimand assessed effects regardless of treatment discontinuation in the intention-to-treat population."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "P3_E2_SURMOUNT1_WEIGHT_RESULT",
+      "source_group_id": "TIRZ_SOURCE_SURMOUNT1_NCT04184622",
+      "source_title": "Tirzepatide Once Weekly for the Treatment of Obesity.",
+      "pmid": "35658024",
+      "doi": "10.1056/NEJMoa2206038",
+      "trial_id": "NCT04184622",
+      "source_locator": "Exact SURMOUNT-1 week-72 weight-change sentence from PubMed abstract",
+      "passage_text": "The mean percentage change in weight at week 72 was -15.0% (95% confidence interval [CI], -15.9 to -14.2) with 5-mg weekly doses of tirzepatide, -19.5% (95% CI, -20.4 to -18.5) with 10-mg doses, and -20.9% (95% CI, -21.8 to -19.9) with 15-mg doses and -3.1% (95% CI, -4.3 to -1.9) with placebo (P<0.001 for all comparisons with placebo)."
+    }
+  ],
+  "update_a": {
+    "bundle_position": 3,
+    "evidence_id": "P3_UA_SURMOUNT3_INDEPENDENT",
+    "source_group_id": "TIRZ_SOURCE_SURMOUNT3_NCT04657016",
+    "source_title": "Tirzepatide after intensive lifestyle intervention in adults with overweight or obesity: the SURMOUNT-3 phase 3 trial.",
+    "pmid": "37840095",
+    "doi": "10.1038/s41591-023-02597-w",
+    "trial_id": "NCT04657016",
+    "source_locator": "Complete PubMed SURMOUNT-3 abstract with decisive week-72 weight-change quote",
+    "passage_text": "The effects of tirzepatide, a glucose-dependent insulinotropic polypeptide and glucagon-like peptide-1 receptor agonist, on weight reduction after successful intensive lifestyle intervention are unknown. This double-blind, placebo-controlled trial randomized (1:1) adults with body mass index ≥30 or ≥27 kg/m2 and at least one obesity-related complication (excluding diabetes), who achieved ≥5.0% weight reduction after a 12-week intensive lifestyle intervention, to tirzepatide maximum tolerated dose (10 or 15 mg) or placebo once weekly for 72 weeks (n = 579). The treatment regimen estimand assessed effects regardless of treatment adherence in the intention-to-treat population. The coprimary endpoint of additional mean per cent weight change from randomization to week 72 was met with changes of -18.4% (standard error (s.e.) 0.7) with tirzepatide and 2.5% (s.e. 1.0) with placebo (estimated treatment difference -20.8 percentage points (95% confidence interval (CI) -23.2%, -18.5%; P < 0.001). The coprimary endpoint of the percentage of participants achieving additional weight reduction ≥5% was met with 87.5% (s.e. 2.2) with tirzepatide and 16.5% (s.e. 3.0) with placebo achieving this threshold (odds ratio 34.6%; 95% CI 19.2%, 62.6%; P < 0.001). The most common adverse events with tirzepatide were gastrointestinal, with most being mild to moderate in severity. Tirzepatide provided substantial additional reduction in body weight in participants who had achieved ≥5.0% weight reduction with intensive lifestyle intervention. ClinicalTrials.gov registration: NCT04657016."
+  },
+  "update_b": {
+    "bundle_position": 4,
+    "evidence_id": "P3_UB_SURMOUNT1_THREE_YEAR_SAME_TRIAL_DIFFERENT_PMID",
+    "source_group_id": "TIRZ_SOURCE_SURMOUNT1_NCT04184622",
+    "source_title": "Tirzepatide for Obesity Treatment and Diabetes Prevention.",
+    "pmid": "39536238",
+    "doi": "10.1056/NEJMoa2410819",
+    "trial_id": "NCT04184622",
+    "source_locator": "Complete PubMed 3-year SURMOUNT-1 abstract with decisive week-176 weight-change quote",
+    "passage_text": "BACKGROUND: Obesity is a chronic disease and causal precursor to myriad other conditions, including type 2 diabetes. In an earlier analysis of the SURMOUNT-1 trial, tirzepatide was shown to provide substantial and sustained reductions in body weight in persons with obesity over a 72-week period. Here, we report the 3-year safety outcomes with tirzepatide and its efficacy in reducing weight and delaying progression to type 2 diabetes in persons with both obesity and prediabetes.\n\nMETHODS: We performed a phase 3, double-blind, randomized, controlled trial in which 2539 participants with obesity, of whom 1032 also had prediabetes, were assigned in a 1:1:1:1 ratio to receive tirzepatide at a once-weekly dose of 5 mg, 10 mg, or 15 mg or placebo. The current analysis involved the participants with both obesity and prediabetes, who received their assigned dose of tirzepatide or placebo for a total of 176 weeks, followed by a 17-week off-treatment period. The three key secondary end points, which were controlled for type I error, were the percent change in body weight from baseline to week 176 and onset of type 2 diabetes during the 176-week and 193-week periods.\n\nRESULTS: At 176 weeks, the mean percent change in body weight among the participants who received tirzepatide was -12.3% with the 5-mg dose, -18.7% with the 10-mg dose, and -19.7% with the 15-mg dose, as compared with -1.3% among those who received placebo (P<0.001 for all comparisons with placebo). Fewer participants received a diagnosis of type 2 diabetes in the tirzepatide groups than in the placebo group (1.3% vs. 13.3%; hazard ratio, 0.07; 95% confidence interval [CI], 0.0 to 0.1; P<0.001). After 17 weeks off treatment or placebo, 2.4% of the participants who received tirzepatide and 13.7% of those who received placebo had type 2 diabetes (hazard ratio, 0.12; 95% CI, 0.1 to 0.2; P<0.001). Other than coronavirus disease 2019, the most common adverse events were gastrointestinal, most of which were mild to moderate in severity and occurred primarily during the dose-escalation period in the first 20 weeks of the trial. No new safety signals were identified.\n\nCONCLUSIONS: Three years of treatment with tirzepatide in persons with obesity and prediabetes resulted in substantial and sustained weight reduction and a markedly lower risk of progression to type 2 diabetes than that with placebo. (Funded by Eli Lilly; SURMOUNT-1 ClinicalTrials.gov number, NCT04184622.)."
+  }
+}

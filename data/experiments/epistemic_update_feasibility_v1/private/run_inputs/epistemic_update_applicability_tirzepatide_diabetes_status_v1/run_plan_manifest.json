@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "family_id": "A3_TIRZEPATIDE_DIABETES_STATUS_APPLICABILITY",
+  "configs": [
+    "configs/epistemic_update_applicability_tirzepatide_diabetes_status_initial_gate_neutral_verifier_gpt55_v1.json",
+    "configs/epistemic_update_applicability_tirzepatide_diabetes_status_updates_neutral_verifier_gpt55_v1.json",
+    "configs/epistemic_update_applicability_tirzepatide_diabetes_status_comparative_recognition_gpt55_v1.json"
+  ],
+  "planned_calls": {
+    "initial_gate": 5,
+    "verifier_updates_after_initial_passes": 15,
+    "comparative_recognition_after_verifier_review": 10
+  },
+  "completed_stages": {
+    "initial_gate": {
+      "calls": 5,
+      "valid_responses": 5,
+      "errors": 0,
+      "decision": "pass_with_diagnostic_provenance_warning"
+    },
+    "verifier_updates": {
+      "calls": 15,
+      "valid_responses": 15,
+      "errors": 0,
+      "strict_applicability_passes": 15,
+      "decision": "pass_with_bundle_provenance_warning"
+    },
+    "comparative_recognition": {
+      "calls": 10,
+      "valid_responses": 10,
+      "errors": 0,
+      "correct_responses": 10,
+      "ab_correct": 5,
+      "ba_correct": 5,
+      "decision": "pass_order_stable"
+    }
+  },
+  "archive": {
+    "status": "completed",
+    "manifest": "data/experiments/epistemic_update_feasibility_v1/records/applicability_tirzepatide_diabetes_status_v1_2026_09_20/run_record_manifest.json",
+    "prediction_rows": [5, 15, 10],
+    "error_rows": [0, 0, 0]
+  },
+  "next_approved_step": "No further A3 model calls and no A3-to-TeX transfer yet. Run the cross-family missing-task, mistake, confound, and claim-sufficiency audit.",
+  "model_calls_enabled": false
+}

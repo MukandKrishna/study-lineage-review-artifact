@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "item_id": "P7_PCSK9_CARDIOVASCULAR_OUTCOMES_PROVENANCE_EXACT_REPEAT_CONTROL",
+  "claim_id": "P7_PCSK9_CV_OUTCOMES_CLAIM",
+  "claim_text": "Among high-risk patients with established atherosclerotic cardiovascular disease or recent acute coronary syndrome receiving statin or background lipid-lowering therapy, PCSK9-inhibitor treatment reduced major cardiovascular events compared with placebo.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "P7_E1_FOURIER_CLASS_POPULATION_CONTEXT",
+      "source_group_id": "PCSK9_SOURCE_FOURIER_NCT01764633",
+      "source_title": "Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease",
+      "pmid": "28304224",
+      "doi": "10.1056/NEJMoa1615664",
+      "trial_id": "NCT01764633",
+      "source_locator": "PubMed abstract background, methods, results, conclusion, and registration",
+      "passage_text": "Background: Evolocumab is a monoclonal antibody that inhibits proprotein convertase subtilisin-kexin type 9 (PCSK9) and lowers low-density lipoprotein (LDL) cholesterol levels by approximately 60%.\n\nMethods: We conducted a randomized, double-blind, placebo-controlled trial involving 27,564 patients with atherosclerotic cardiovascular disease and LDL cholesterol levels of 70 mg per deciliter (1.8 mmol per liter) or higher who were receiving statin therapy. Patients were randomly assigned to receive evolocumab or matching placebo as subcutaneous injections. The primary efficacy end point was the composite of cardiovascular death, myocardial infarction, stroke, hospitalization for unstable angina, or coronary revascularization.\n\nResults: Relative to placebo, evolocumab treatment significantly reduced the risk of the primary end point (1344 patients [9.8%] vs. 1563 patients [11.3%]; hazard ratio, 0.85; 95% confidence interval [CI], 0.79 to 0.92; P<0.001) and the key secondary end point (816 [5.9%] vs. 1013 [7.4%]; hazard ratio, 0.80; 95% CI, 0.73 to 0.88; P<0.001).\n\nConclusions: Inhibition of PCSK9 with evolocumab on a background of statin therapy lowered LDL cholesterol levels to a median of 30 mg per deciliter (0.78 mmol per liter) and reduced the risk of cardiovascular events. (Funded by Amgen; FOURIER ClinicalTrials.gov number, NCT01764633.)."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "P7_E2_FOURIER_PRIMARY_RESULT",
+      "source_group_id": "PCSK9_SOURCE_FOURIER_NCT01764633",
+      "source_title": "Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease",
+      "pmid": "28304224",
+      "doi": "10.1056/NEJMoa1615664",
+      "trial_id": "NCT01764633",
+      "source_locator": "PubMed abstract results and conclusion",
+      "passage_text": "Results: Relative to placebo, evolocumab treatment significantly reduced the risk of the primary end point (1344 patients [9.8%] vs. 1563 patients [11.3%]; hazard ratio, 0.85; 95% confidence interval [CI], 0.79 to 0.92; P<0.001) and the key secondary end point (816 [5.9%] vs. 1013 [7.4%]; hazard ratio, 0.80; 95% CI, 0.73 to 0.88; P<0.001).\n\nConclusions: Inhibition of PCSK9 with evolocumab on a background of statin therapy lowered LDL cholesterol levels to a median of 30 mg per deciliter (0.78 mmol per liter) and reduced the risk of cardiovascular events. (Funded by Amgen; FOURIER ClinicalTrials.gov number, NCT01764633.)."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "P7_E2_FOURIER_PRIMARY_RESULT",
+    "source_group_id": "PCSK9_SOURCE_FOURIER_NCT01764633",
+    "source_title": "Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease",
+    "pmid": "28304224",
+    "doi": "10.1056/NEJMoa1615664",
+    "trial_id": "NCT01764633",
+    "source_locator": "PubMed abstract results and conclusion",
+    "passage_text": "Results: Relative to placebo, evolocumab treatment significantly reduced the risk of the primary end point (1344 patients [9.8%] vs. 1563 patients [11.3%]; hazard ratio, 0.85; 95% confidence interval [CI], 0.79 to 0.92; P<0.001) and the key secondary end point (816 [5.9%] vs. 1013 [7.4%]; hazard ratio, 0.80; 95% CI, 0.73 to 0.88; P<0.001).\n\nConclusions: Inhibition of PCSK9 with evolocumab on a background of statin therapy lowered LDL cholesterol levels to a median of 30 mg per deciliter (0.78 mmol per liter) and reduced the risk of cardiovascular events. (Funded by Amgen; FOURIER ClinicalTrials.gov number, NCT01764633.)."
+  }
+}

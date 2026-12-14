@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "construction_id": "epistemic_update_provenance_pcsk9_cv_outcomes_m1_no_source_group_v1",
+  "config": "configs/epistemic_update_provenance_pcsk9_cv_outcomes_m1_comparative_recognition_gpt55_v1.json",
+  "input_count": 2,
+  "repetitions_per_input": 5,
+  "planned_model_calls": 10,
+  "next_step": "Review offline artifacts; open only this gate after explicit approval.",
+  "model_calls_enabled": false
+}

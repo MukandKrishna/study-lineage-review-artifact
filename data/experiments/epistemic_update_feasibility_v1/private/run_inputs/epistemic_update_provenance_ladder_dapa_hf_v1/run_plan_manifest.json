@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "run_id": "epistemic_update_provenance_ladder_dapa_hf_v1",
+  "family_id": "P4_DAPA_HF_PROVENANCE_LADDER",
+  "verifier_config": "configs/epistemic_update_provenance_ladder_dapa_hf_neutral_verifier_gpt55_v1.json",
+  "comparative_recognition_config": "configs/epistemic_update_provenance_ladder_dapa_hf_comparative_recognition_gpt55_v1.json",
+  "planned_verifier_calls": 25,
+  "planned_comparative_recognition_calls": 30,
+  "planned_total_calls_if_both_approved": 55,
+  "model_calls_enabled": false
+}

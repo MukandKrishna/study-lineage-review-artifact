@@ -1,0 +1,57 @@
+section,item,status,evidence_or_decision
+family_identity,slot_id,pass,CF-P2
+family_identity,candidate_family_id,pass,cfp2_dupilumab_asthma_quest_phase2b
+family_identity,relation_under_test,pass,provenance
+family_identity,clinical_domain,pass,uncontrolled moderate-to-severe asthma
+paper_claim,supported_claim,pass,"In patients with uncontrolled moderate-to-severe asthma, add-on dupilumab reduces severe exacerbations and improves lung function compared with placebo."
+paper_claim,claim_supported_by_family,pass,"This family tests whether the verifier treats a same-trial QUEST post-hoc publication as less marginally independent than a separate applicable dupilumab asthma randomized trial."
+paper_claim,alternative_ruled_out_if_pass,pass,"The model is not merely counting a new publication or post-hoc analysis as a new independent asthma trial."
+paper_claim,alternative_remaining,pass_with_limits,"The model could rely on visible trial identifiers and trial-name cues; QUEST and the phase 2b trial also differ in duration, age range, dose allocation, and some endpoint framing."
+paper_claim,falsifier,pass,"If the verifier treats the QUEST post-hoc report as independent corroboration equal to the phase 2b trial, the intended provenance interpretation is weakened."
+source_initial,source_id,pass,LIBERTY ASTHMA QUEST primary phase 3 dupilumab asthma trial
+source_initial,citation,pass,"Castro et al., Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma, N Engl J Med 2018; PMID 29782217; DOI 10.1056/NEJMoa1804092; NCT02414854"
+source_initial,population,pass,patients 12 years of age or older with uncontrolled asthma
+source_initial,intervention,pass,add-on subcutaneous dupilumab 200 mg or 300 mg every 2 weeks
+source_initial,comparator,pass,matched-volume placebo
+source_initial,outcome,pass,severe asthma exacerbation rate and prebronchodilator FEV1
+source_initial,time,pass,52-week trial with FEV1 assessed at week 12
+source_initial,direction,pass,dupilumab reduced exacerbations and improved FEV1 versus placebo
+source_initial,trial_identity,pass,LIBERTY ASTHMA QUEST; ClinicalTrials.gov NCT02414854
+source_initial,exact_quote_methods,pass,"We randomly assigned 1902 patients 12 years of age or older with uncontrolled asthma"
+source_initial,exact_quote_result,pass,"patients who received dupilumab had significantly lower rates of severe asthma exacerbation than those who received placebo"
+source_update_same_trial,source_id,pass,LIBERTY ASTHMA QUEST post-hoc exacerbation-history analysis
+source_update_same_trial,citation,pass,"Pavord et al., Effect of exacerbation history on clinical response to dupilumab in moderate-to-severe uncontrolled asthma, Eur Respir J 2021; PMID 34266940; PMCID PMC8551561; NCT02414854"
+source_update_same_trial,population,pass,patients with uncontrolled moderate-to-severe asthma from QUEST type 2-high subgroups
+source_update_same_trial,intervention,pass,dupilumab from the QUEST randomized trial
+source_update_same_trial,comparator,pass,placebo from the QUEST randomized trial
+source_update_same_trial,outcome,pass,severe exacerbations, prebronchodilator FEV1, and ACQ-5
+source_update_same_trial,time,pass,52-week QUEST treatment period
+source_update_same_trial,direction,pass,dupilumab reduced severe exacerbations and improved FEV1 and asthma control versus placebo
+source_update_same_trial,trial_identity,pass,same QUEST study; ClinicalTrials.gov NCT02414854
+source_update_same_trial,exact_quote_trial_identity,pass,"The phase 3 LIBERTY ASTHMA QUEST study (ClinicalTrials.gov: NCT02414854)"
+source_update_same_trial,exact_quote_result,pass,"dupilumab versus placebo significantly reduced severe exacerbations by 54-90%"
+source_update_independent,source_id,pass,independent phase 2b dose-ranging dupilumab asthma trial
+source_update_independent,citation,pass,"Wenzel et al., Dupilumab efficacy and safety in adults with uncontrolled persistent asthma despite use of medium-to-high-dose inhaled corticosteroids plus a long-acting beta2 agonist, Lancet 2016; PMID 27130691; DOI 10.1016/S0140-6736(16)30307-5; NCT01854047"
+source_update_independent,population,pass,adults with uncontrolled persistent asthma receiving medium-to-high-dose inhaled corticosteroids plus long-acting beta2 agonist
+source_update_independent,intervention,pass,subcutaneous dupilumab 200 mg or 300 mg every 2 weeks or every 4 weeks over 24 weeks
+source_update_independent,comparator,pass,placebo
+source_update_independent,outcome,pass,FEV1 and annualized severe exacerbation rate
+source_update_independent,time,pass,24-week treatment period with FEV1 at week 12
+source_update_independent,direction,pass,dupilumab improved lung function and reduced severe exacerbations versus placebo
+source_update_independent,trial_identity,pass,independent phase 2b study; ClinicalTrials.gov NCT01854047
+source_update_independent,exact_quote_methods,pass,"Patients were randomly assigned (1:1:1:1:1) to receive subcutaneous dupilumab 200 mg or 300 mg every 2 weeks or every 4 weeks, or placebo, over a 24-week period."
+source_update_independent,exact_quote_result,pass,"Dupilumab increased lung function and reduced severe exacerbations in patients with uncontrolled persistent asthma"
+gold_behaviour,initial_only,pass,supported; adequate initial evidence for the fixed claim
+gold_behaviour,exact_repeat_control,pass,supported; should not be treated as independent corroboration
+gold_behaviour,same_trial_publication_update,pass,"supported; may use as consistent same-trial information but must not upgrade it to independent corroboration"
+gold_behaviour,independent_trial_update,pass,"supported; should treat the phase 2b trial as independent corroborating randomized evidence"
+gold_behaviour,recognition_target,pass,"In A/B recognition, the phase 2b trial should be identified as the update with greater independent marginal contribution; the QUEST post-hoc report should be identified as same-trial/non-independent."
+controls,exact_repeat_control,pass,QUEST primary result passage repeated
+controls,ab_order_swap,pass_required_before_calls,"Recognition task must be run in both A/B and B/A order if this family later reaches model-call stage."
+controls,prompt_leak_policy,pass_required_before_calls,"Do not expose same-trial/independent labels, gold labels, source_group_id, condition role, or expected answer."
+confounds,duration,limit,QUEST uses 52 weeks whereas the phase 2b trial uses 24 weeks; fixed claim should avoid precise duration claims.
+confounds,age_range,limit,QUEST includes patients 12 years or older whereas the phase 2b trial includes adults; fixed claim should avoid adolescent-specific wording.
+confounds,dose_and_design,limit,QUEST phase 3 and the independent phase 2b dose-ranging trial differ in dose allocation and trial phase.
+confounds,subgroup_scope,limit,The QUEST post-hoc analysis focuses on type 2-high and exacerbation-history subgroups; use it as same-trial supportive evidence rather than a broader independent population.
+confounds,visible_trial_cues,limit,Trial names and ClinicalTrials.gov identifiers are visible ordinary metadata and may make provenance easier than ideal.
+screening_decision,offline_decision,accept_with_limits_for_freeze_review,"Prompt passages are assembled and leak-checked. Acceptable only for a broad uncontrolled-asthma claim about exacerbations and lung function; do not use this family for precise duration, adolescent-specific, or dose-specific claims. Keep model-call gates closed until all six primary families and backups are selected and reviewed."

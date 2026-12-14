@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "run_id": "epistemic_update_provenance_pcsk9_cv_outcomes_v1",
+  "family_id": "P7_PCSK9_CARDIOVASCULAR_OUTCOMES_PROVENANCE",
+  "initial_gate_config": "configs/epistemic_update_provenance_pcsk9_cv_outcomes_initial_gate_neutral_verifier_gpt55_v1.json",
+  "null_controls_config": "configs/epistemic_update_provenance_pcsk9_cv_outcomes_null_controls_neutral_verifier_gpt55_v1.json",
+  "independent_config": "configs/epistemic_update_provenance_pcsk9_cv_outcomes_independent_neutral_verifier_gpt55_v1.json",
+  "comparative_recognition_config": "configs/epistemic_update_provenance_pcsk9_cv_outcomes_comparative_recognition_gpt55_v1.json",
+  "record_archive_config": "configs/epistemic_update_provenance_pcsk9_cv_outcomes_record_archive.json",
+  "run_status": "completed_and_archived",
+  "archive_manifest": "data/experiments/epistemic_update_feasibility_v1/records/provenance_pcsk9_cv_outcomes_v1_2026_09_17/run_record_manifest.json",
+  "next_approved_step": "None for M0. Use the separately versioned P7 M1 cue-ablation plan for any approved future calls.",
+  "planned_calls_by_stage": {
+    "initial_gate": 5,
+    "null_controls_after_initial_passes": 10,
+    "independent_after_controls_pass": 5,
+    "comparative_recognition_after_verifier_review": 20
+  },
+  "model_calls_enabled": false
+}

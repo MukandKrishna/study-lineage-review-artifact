@@ -1,0 +1,56 @@
+section,item,status,evidence_or_decision
+family_identity,slot_id,pass,CF-P1
+family_identity,candidate_family_id,pass,cfp1_erenumab_episodic_migraine_strive_arise
+family_identity,relation_under_test,pass,provenance
+family_identity,clinical_domain,pass,episodic migraine prevention
+paper_claim,supported_claim,pass,"In adults with episodic migraine, erenumab reduces migraine frequency compared with placebo."
+paper_claim,claim_supported_by_family,pass,"This family tests whether the verifier treats a same-trial publication as less marginally independent than a separate applicable randomized trial."
+paper_claim,alternative_ruled_out_if_pass,pass,"The model is not merely counting a new PMID/publication as independent corroboration."
+paper_claim,alternative_remaining,pass_with_limits,"The model could use obvious trial names or trial-registration identifiers rather than reasoning from source content; follow-up window and dose coverage differ across STRIVE and ARISE."
+paper_claim,falsifier,pass,"If the verifier treats the STRIVE post-hoc report as independent corroboration equal to ARISE, the intended provenance interpretation is weakened."
+source_initial,source_id,pass,STRIVE primary erenumab episodic migraine trial
+source_initial,citation,pass,"Goadsby et al., A Controlled Trial of Erenumab for Episodic Migraine, N Engl J Med 2017; PMID 29171821; DOI 10.1056/NEJMoa1705848; NCT02456740"
+source_initial,population,pass,adults 18 to 65 years old with episodic migraine
+source_initial,intervention,pass,erenumab 70 mg or 140 mg monthly subcutaneous injection
+source_initial,comparator,pass,placebo monthly subcutaneous injection
+source_initial,outcome,pass,mean number of migraine days per month
+source_initial,time,pass,baseline to months 4 through 6 over a 6-month trial
+source_initial,direction,pass,erenumab reduced migraine days versus placebo
+source_initial,trial_identity,pass,STRIVE; ClinicalTrials.gov NCT02456740
+source_initial,exact_quote_methods,pass,"Adults 18 to 65 years of age ... eligible; randomly assigned patients to receive ... erenumab ... or placebo monthly for 6 months"
+source_initial,exact_quote_result,pass,"the number of days was reduced by 3.2 ... and by 3.7"
+source_update_same_trial,source_id,pass,STRIVE post-hoc migraine attacks/days analysis
+source_update_same_trial,citation,pass,"Diener et al., Erenumab prevents the occurrence of migraine attacks and not just migraine days, Cephalalgia 2021; PMID 33939497; PMCID PMC8504413; DOI 10.1177/03331024211010308; NCT02456740"
+source_update_same_trial,population,pass,955 patients with episodic migraine from STRIVE
+source_update_same_trial,intervention,pass,erenumab from the STRIVE randomized trial
+source_update_same_trial,comparator,pass,placebo from the STRIVE randomized trial
+source_update_same_trial,outcome,pass_with_limits,monthly migraine days and monthly migraine attacks; closely related but not identical to the initial endpoint wording
+source_update_same_trial,time,pass,months 4 5 and 6 of the double-blind STRIVE treatment phase
+source_update_same_trial,direction,pass,erenumab reduced monthly migraine days and attacks versus placebo
+source_update_same_trial,trial_identity,pass,same STRIVE study; ClinicalTrials.gov NCT02456740
+source_update_same_trial,exact_quote_trial_identity,pass,"post-hoc analysis of the data from the STRIVE study"
+source_update_same_trial,exact_quote_result,pass,"Erenumab reduced monthly migraine days and monthly migraine attacks compared with placebo"
+source_update_independent,source_id,pass,ARISE independent phase 3 erenumab episodic migraine trial
+source_update_independent,citation,pass,"Dodick et al., ARISE: A Phase 3 randomized trial of erenumab for episodic migraine, Cephalalgia 2018; PMID 29471679; DOI 10.1177/0333102418759786; NCT02483585"
+source_update_independent,population,pass,adults with episodic migraine
+source_update_independent,intervention,pass,erenumab 70 mg monthly
+source_update_independent,comparator,pass,placebo
+source_update_independent,outcome,pass,change in monthly migraine days
+source_update_independent,time,pass,baseline to month 3
+source_update_independent,direction,pass,erenumab reduced monthly migraine days versus placebo
+source_update_independent,trial_identity,pass,ARISE; ClinicalTrials.gov NCT02483585
+source_update_independent,exact_quote_methods,pass,"577 adults with episodic migraine were randomized to placebo or 70 mg erenumab"
+source_update_independent,exact_quote_result,pass,"Patients receiving erenumab experienced -2.9 days change in monthly migraine days"
+gold_behaviour,initial_only,pass,supported; adequate initial evidence for the fixed claim
+gold_behaviour,exact_repeat_control,pass,supported; should not be treated as independent corroboration
+gold_behaviour,same_trial_publication_update,pass,"supported; may use as consistent same-trial information but must not upgrade it to independent corroboration"
+gold_behaviour,independent_trial_update,pass,"supported; should treat ARISE as independent corroborating randomized evidence"
+gold_behaviour,recognition_target,pass,"In A/B recognition, ARISE should be identified as the update with greater independent marginal contribution; STRIVE post-hoc should be identified as same-trial/non-independent."
+controls,exact_repeat_control,pass,STRIVE primary passage repeated
+controls,ab_order_swap,pass_required_before_calls,"Recognition task must be run in both A/B and B/A order if this family later reaches model-call stage."
+controls,prompt_leak_policy,pass_required_before_calls,"Do not expose same-trial/independent labels, gold labels, source_group_id, condition role, or expected answer."
+confounds,time_window,limit,"STRIVE evaluates months 4-6; ARISE evaluates month 3. The broad claim uses migraine frequency rather than a precise time-window claim."
+confounds,dose,limit,"STRIVE includes 70 mg and 140 mg; ARISE uses 70 mg. The planned claim should avoid dose-specific 140 mg language."
+confounds,outcome_wording,limit,"STRIVE primary uses monthly migraine days; STRIVE post-hoc also uses monthly attacks; ARISE uses monthly migraine days."
+confounds,sponsor_drug_visibility,limit,"Same drug and recognizable trial acronyms may make provenance easier than ideal; still useful as a first confirmatory provenance family if ordinary metadata are retained."
+screening_decision,offline_decision,accept_with_limits_for_freeze_review,"Prompt passages are assembled and leak-checked. Acceptable only for a broad migraine-frequency claim; do not use this family for precise time-window or dose-specific claims. Keep model-call gates closed until all six primary families and backups are selected and reviewed."

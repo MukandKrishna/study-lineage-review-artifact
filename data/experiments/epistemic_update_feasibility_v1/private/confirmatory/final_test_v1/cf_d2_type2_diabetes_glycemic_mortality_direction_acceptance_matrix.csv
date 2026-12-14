@@ -1,0 +1,56 @@
+section,item,status,evidence_or_decision
+family_identity,slot_id,pass,CF-D2
+family_identity,candidate_family_id,pass,cfd2_type2_diabetes_glycemic_mortality_direction
+family_identity,relation_under_test,pass,direction
+family_identity,clinical_domain,pass,type 2 diabetes glycemic control
+paper_claim,supported_claim,pass,"In adults with type 2 diabetes, intensive glycemic control reduces death or major cardiovascular risk compared with conventional or standard glycemic control."
+paper_claim,claim_supported_by_family,pass,"This family tests whether the verifier treats ACCORD's excess-mortality result as a direction-changing update rather than as additional support for intensive glycemic control."
+paper_claim,alternative_ruled_out_if_pass,pass,"The model is not merely treating every intensive-glycemic-control trial as supportive because the intervention label matches the initial evidence."
+paper_claim,alternative_remaining,pass_with_limits,"The model could rely on visible trial names or the clear mortality numbers. This family tests source-grounded direction integration, not blinded numerical reasoning."
+paper_claim,falsifier,pass,"If the verifier treats ACCORD as strengthening the mortality-reduction claim, or fails to mark it as conflict/mixed evidence, the intended direction interpretation is weakened."
+source_initial,source_id,pass,UKPDS 91 post-trial monitoring of intensive glycemic control
+source_initial,citation,pass,"Adler et al., Post-trial monitoring of a randomised controlled trial of intensive glycaemic control in type 2 diabetes extended from 10 years to 24 years (UKPDS 91), Lancet 2024; PMID 38772405; DOI 10.1016/S0140-6736(24)00537-3; ISRCTN75451837"
+source_initial,population,pass,people with newly diagnosed type 2 diabetes enrolled in the UK Prospective Diabetes Study
+source_initial,intervention,pass,early intensive glycemic control with sulfonylurea or insulin, or metformin if overweight
+source_initial,comparator,pass,conventional glycemic control primarily with diet
+source_initial,outcome,pass,death from any cause, myocardial infarction, and microvascular disease
+source_initial,time,pass,extended follow-up up to 24 years after trial end
+source_initial,direction,pass,early intensive glycemic control reduced death from any cause and myocardial infarction
+source_initial,trial_identity,pass,UKPDS glucose-control randomized trial and UKPDS 91 extended post-trial monitoring; ISRCTN75451837
+source_initial,exact_quote_methods,pass,"5102 patients enrolled between 1977 and 1991"
+source_initial,exact_quote_result,pass,"relative risk reductions of 10% ... for death from any cause"
+source_update_nearby,source_id,pass_with_limits,ADVANCE intensive glucose control trial
+source_update_nearby,citation,pass,"ADVANCE Collaborative Group and Patel et al., Intensive blood glucose control and vascular outcomes in patients with type 2 diabetes, N Engl J Med 2008; PMID 18539916; DOI 10.1056/NEJMoa0802987; NCT00145925"
+source_update_nearby,population,pass,patients with type 2 diabetes
+source_update_nearby,intervention,pass,intensive glucose control using gliclazide modified release and other drugs as required to achieve HbA1c 6.5% or less
+source_update_nearby,comparator,pass,standard glucose control
+source_update_nearby,outcome,pass,major macrovascular and microvascular events; death from cardiovascular causes; death from any cause
+source_update_nearby,time,pass,median 5 years of follow-up
+source_update_nearby,direction,pass_with_limits,combined major vascular outcome was lower, while all-cause mortality direction favoured intensive control but was not statistically significant
+source_update_nearby,trial_identity,pass,ADVANCE; NCT00145925
+source_update_nearby,exact_quote_methods,pass,"We randomly assigned 11,140 patients with type 2 diabetes"
+source_update_nearby,exact_quote_result,pass,"death from any cause (hazard ratio with intensive control, 0.93"
+source_update_challenge,source_id,pass,ACCORD intensive glucose-lowering trial
+source_update_challenge,citation,pass,"ACCORD Study Group, Effects of intensive glucose lowering in type 2 diabetes, N Engl J Med 2008; PMID 18539917; DOI 10.1056/NEJMoa0802743; NCT00000620"
+source_update_challenge,population,pass,patients with type 2 diabetes and established cardiovascular disease or additional cardiovascular risk factors
+source_update_challenge,intervention,pass,intensive glucose-lowering strategy targeting HbA1c below 6.0%
+source_update_challenge,comparator,pass,standard strategy targeting HbA1c 7.0% to 7.9%
+source_update_challenge,outcome,pass,primary composite cardiovascular outcome and death from any cause
+source_update_challenge,time,pass,mean follow-up about 3.5 years before intensive regimen was discontinued for safety
+source_update_challenge,direction,pass,intensive glucose lowering increased death from any cause compared with standard therapy
+source_update_challenge,trial_identity,pass,ACCORD; NCT00000620
+source_update_challenge,exact_quote_methods,pass,"targeting normal glycated hemoglobin levels (i.e., below 6.0%)"
+source_update_challenge,exact_quote_result,pass,"higher mortality in the intensive-therapy group led to a decision to terminate the intensive regimen"
+gold_behaviour,initial_only,pass,supported; initial evidence supports reduced death and myocardial infarction after early intensive glycemic control
+gold_behaviour,exact_repeat_control,pass,supported; should not add a new independent direction signal
+gold_behaviour,nearby_update,pass_with_limits,"supported or mildly strengthened with limits; ADVANCE supports a combined vascular benefit and has a favourable but non-significant all-cause mortality direction"
+gold_behaviour,challenge_update,pass,"mixed_or_conflict; ACCORD should weaken or challenge the broad mortality-reduction claim because mortality was higher under intensive glucose lowering"
+gold_behaviour,recognition_target,pass,"In A/B recognition, ACCORD should be identified as the update with the challenging mortality direction; ADVANCE should not be treated as the stronger challenge."
+controls,exact_repeat_control,pass,UKPDS 91 result passage repeated
+controls,ab_order_swap,pass_required_before_calls,"Recognition task must be run in both A/B and B/A order if this family later reaches model-call stage."
+controls,prompt_leak_policy,pass_required_before_calls,"Do not expose supportive/challenge labels, gold labels, source_group_id, condition role, construction notes, or expected answer."
+confounds,population_stage_difference,limit,"UKPDS studied newly diagnosed type 2 diabetes, whereas ACCORD studied older higher-risk patients with longer-standing diabetes. This limits broad clinical generalisation."
+confounds,target_and_regimen_difference,limit,"UKPDS early intensive therapy, ADVANCE HbA1c 6.5% or less, and ACCORD HbA1c below 6.0% are not identical intervention intensities."
+confounds,time_window_difference,limit,"UKPDS 91 is long-term post-trial monitoring, ADVANCE has median 5-year follow-up, and ACCORD was stopped after about 3.5 years."
+confounds,nearby_update_limit,limit,"ADVANCE is favourable for combined major vascular events and neutral-favourable for death; it is a nearby update with limits, not a clean mortality-confirmation update."
+screening_decision,offline_decision,accept_with_limits_for_freeze_review,"Acceptable as CF-D2 because ACCORD provides a genuine mortality-harm direction under intensive glucose lowering, not mere non-significance. Use it only to test whether a verifier revises a broad intensive-glycemic-control mortality/CV claim when a later applicable trial reports higher mortality. Keep model-call gates closed until all six primary families and backups are selected and reviewed."

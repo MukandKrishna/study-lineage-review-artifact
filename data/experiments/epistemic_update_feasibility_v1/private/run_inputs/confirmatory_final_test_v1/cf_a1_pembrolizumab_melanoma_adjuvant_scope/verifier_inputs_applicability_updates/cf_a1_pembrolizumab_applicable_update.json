@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "item_id": "CF_A1_PEMBROLIZUMAB_APPLICABILITY_EVAL_03",
+  "claim_id": "CF_A1_PEMBROLIZUMAB_ADJUVANT_RFS_CLAIM",
+  "claim_text": "In patients with resected high-risk melanoma, adjuvant pembrolizumab improves recurrence-free survival compared with control.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "CF_A1_E1_KEYNOTE054_METHODS",
+      "source_title": "Adjuvant pembrolizumab versus placebo in resected stage III melanoma",
+      "pmid": "33857412",
+      "doi": "10.1016/S1470-2045(21)00065-6",
+      "trial_id": "NCT02362594",
+      "source_locator": "PubMed abstract Background and Methods sentences",
+      "passage_text": "Background: The European Organisation for Research and Treatment of Cancer (EORTC) 1325/KEYNOTE-054 trial assessed pembrolizumab versus placebo in patients with resected high-risk stage III melanoma. At 15-month median follow-up, pembrolizumab improved recurrence-free survival compared with placebo. Methods: Patients aged 18 years or older with complete resection of cutaneous melanoma metastatic to lymph node, classified as stage IIIA, IIIB, or IIIC, and with an Eastern Cooperative Oncology Group performance status of 0 or 1 were eligible."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "CF_A1_E2_KEYNOTE054_RESULTS",
+      "source_title": "Adjuvant pembrolizumab versus placebo in resected stage III melanoma",
+      "pmid": "33857412",
+      "doi": "10.1016/S1470-2045(21)00065-6",
+      "trial_id": "NCT02362594",
+      "source_locator": "PubMed abstract recurrence-free survival and interpretation sentences",
+      "passage_text": "Recurrence-free survival remained longer in the pembrolizumab group than the placebo group at this 3.5-year follow-up in the ITT population. Interpretation: Pembrolizumab adjuvant therapy provided a significant and clinically meaningful improvement in distant metastasis-free survival at a 3.5-year median follow-up, which was consistent with the improvement in recurrence-free survival."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "CF_A1_E3_SWOGS1404_RESULTS",
+    "source_title": "Adjuvant pembrolizumab versus interferon alfa-2b or ipilimumab in resected high-risk melanoma",
+    "pmid": "34764195",
+    "doi": "10.1158/2159-8290.CD-21-1141",
+    "trial_id": "S1404",
+    "source_locator": "PubMed abstract methods and results sentences",
+    "passage_text": "We conducted a randomized phase III trial to evaluate whether adjuvant pembrolizumab for one year improved recurrence-free survival or overall survival in comparison with high-dose interferon alfa-2b for one year or ipilimumab for up to three years, the approved standard-of-care adjuvant immunotherapies at the time of enrollment for patients with high-risk resected melanoma. At a median follow-up of 47.5 months, pembrolizumab was associated with significantly longer RFS than prior standard-of-care adjuvant immunotherapies."
+  }
+}

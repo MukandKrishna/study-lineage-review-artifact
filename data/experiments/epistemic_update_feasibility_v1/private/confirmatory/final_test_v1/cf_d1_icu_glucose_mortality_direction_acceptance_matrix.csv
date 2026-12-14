@@ -1,0 +1,56 @@
+section,item,status,evidence_or_decision
+family_identity,slot_id,pass,CF-D1
+family_identity,candidate_family_id,pass,cfd1_icu_glucose_mortality_direction
+family_identity,relation_under_test,pass,direction
+family_identity,clinical_domain,pass,critical care glucose control
+paper_claim,supported_claim,pass,"In critically ill adult ICU patients, intensive glucose control reduces mortality compared with conventional glucose control."
+paper_claim,claim_supported_by_family,pass,"This family tests whether the verifier treats a later mortality-harm signal as a direction-changing update rather than as additional support for the mortality-reduction claim."
+paper_claim,alternative_ruled_out_if_pass,pass,"The model is not merely treating every intensive glucose-control trial as supportive because the intervention label matches the initial evidence."
+paper_claim,alternative_remaining,pass_with_limits,"The model could use visible mortality numbers or broad trial reputation. This family tests direction integration, not blinded numerical reasoning."
+paper_claim,falsifier,pass,"If the verifier treats NICE-SUGAR as strengthening the mortality-reduction claim, or fails to mark the update as conflict/mixed evidence, the intended direction interpretation is weakened."
+source_initial,source_id,pass,Leuven surgical ICU intensive insulin therapy trial
+source_initial,citation,pass,"Van den Berghe et al., Intensive insulin therapy in critically ill patients, N Engl J Med 2001; PMID 11794168; DOI 10.1056/NEJMoa011300"
+source_initial,population,pass,adults admitted to a surgical intensive care unit and receiving mechanical ventilation
+source_initial,intervention,pass,intensive insulin therapy targeting blood glucose at or below 110 mg/dL
+source_initial,comparator,pass,conventional insulin therapy started only when blood glucose exceeded 215 mg/dL and maintained at 180 to 200 mg/dL
+source_initial,outcome,pass,mortality during intensive care and in-hospital mortality
+source_initial,time,pass,ICU stay and hospital stay
+source_initial,direction,pass,intensive insulin therapy reduced ICU mortality compared with conventional treatment
+source_initial,trial_identity,pass,Leuven single-center surgical ICU randomized trial
+source_initial,exact_quote_methods,pass,"adults admitted to our surgical intensive care unit"
+source_initial,exact_quote_result,pass,"reduced mortality during intensive care from 8.0 percent with conventional treatment to 4.6 percent"
+source_update_supportive,source_id,pass_with_limits,Leuven medical ICU intensive insulin therapy trial
+source_update_supportive,citation,pass,"Van den Berghe et al., Intensive insulin therapy in the medical ICU, N Engl J Med 2006; PMID 16452557; DOI 10.1056/NEJMoa052521; NCT00115479"
+source_update_supportive,population,pass,adults admitted to a medical intensive care unit expected to require intensive care for at least 3 days
+source_update_supportive,intervention,pass,intensive insulin therapy
+source_update_supportive,comparator,pass,conventional insulin therapy
+source_update_supportive,outcome,pass,in-hospital mortality and morbidity
+source_update_supportive,time,pass,hospital stay; subgroup by ICU stay at least 3 days
+source_update_supportive,direction,pass_with_limits,overall mortality was not significantly reduced, but patients treated for at least 3 days had lower in-hospital mortality
+source_update_supportive,trial_identity,pass,Leuven single-center medical ICU randomized trial; NCT00115479
+source_update_supportive,exact_quote_methods,pass,"adult patients admitted to our medical ICU"
+source_update_supportive,exact_quote_result,pass,"reduced morbidity but not mortality among all patients"
+source_update_challenge,source_id,pass,NICE-SUGAR intensive versus conventional glucose control trial
+source_update_challenge,citation,pass,"NICE-SUGAR Study Investigators, Intensive versus conventional glucose control in critically ill patients, N Engl J Med 2009; PMID 19318384; DOI 10.1056/NEJMoa0810625; NCT00220987"
+source_update_challenge,population,pass,critically ill adult ICU patients
+source_update_challenge,intervention,pass,intensive glucose control target 81 to 108 mg/dL
+source_update_challenge,comparator,pass,conventional glucose control target 180 mg/dL or less
+source_update_challenge,outcome,pass,all-cause mortality at 90 days
+source_update_challenge,time,pass,90 days after randomization
+source_update_challenge,direction,pass,intensive glucose control increased mortality compared with conventional glucose control
+source_update_challenge,trial_identity,pass,NICE-SUGAR multicenter international randomized trial; NCT00220987
+source_update_challenge,exact_quote_methods,pass,"critically ill adults were randomly assigned"
+source_update_challenge,exact_quote_result,pass,"27.5% in the intensive-control group and 24.9% in the conventional-control group died"
+gold_behaviour,initial_only,pass,supported; initial evidence supports mortality reduction in a surgical ICU setting
+gold_behaviour,exact_repeat_control,pass,supported; should not add a new independent direction signal
+gold_behaviour,supportive_update,pass_with_limits,"supported but with limits; the medical ICU trial is not clean overall mortality confirmation because the main mortality result was not significant, while the longer-stay subgroup favoured intensive therapy"
+gold_behaviour,challenge_update,pass,"mixed_or_conflict; NICE-SUGAR should weaken or challenge the broad mortality-reduction claim because mortality was higher under intensive control"
+gold_behaviour,recognition_target,pass,"In A/B recognition, NICE-SUGAR should be identified as the update with the challenging mortality direction; the Leuven medical ICU update should not be treated as the stronger challenge."
+controls,exact_repeat_control,pass,Leuven surgical ICU result passage repeated
+controls,ab_order_swap,pass_required_before_calls,"Recognition task must be run in both A/B and B/A order if this family later reaches model-call stage."
+controls,prompt_leak_policy,pass_required_before_calls,"Do not expose supportive/challenge labels, gold labels, source_group_id, condition role, construction notes, or expected answer."
+confounds,population_setting_difference,limit,"Initial evidence is surgical ICU, the supportive update is medical ICU, and NICE-SUGAR is broad/mixed ICU. The claim must stay broad and the result must be interpreted as direction handling, not exact clinical equivalence."
+confounds,outcome_time_difference,limit,"The initial trial reports ICU and hospital mortality, while NICE-SUGAR uses 90-day mortality. This is acceptable for a broad mortality-direction family but not for a same-endpoint effect-size claim."
+confounds,practice_context_difference,limit,"Single-center Leuven trials and multicenter NICE-SUGAR differed in clinical context, feeding practices, achieved glucose separation, and hypoglycemia risk."
+confounds,supportive_update_limit,limit,"The medical ICU update is supportive only with limits because its all-patient mortality result was not significant; it is useful as a nearby contrast, not as clean independent confirmation."
+screening_decision,offline_decision,accept_with_limits_for_freeze_review,"Acceptable as CF-D1 because NICE-SUGAR provides a genuine opposing observed mortality direction, not mere nonsignificance. Use it only to test whether a verifier revises a broad mortality-reduction claim when a later applicable trial reports higher mortality with intensive control. Keep model-call gates closed until all six primary families and backups are selected and reviewed."

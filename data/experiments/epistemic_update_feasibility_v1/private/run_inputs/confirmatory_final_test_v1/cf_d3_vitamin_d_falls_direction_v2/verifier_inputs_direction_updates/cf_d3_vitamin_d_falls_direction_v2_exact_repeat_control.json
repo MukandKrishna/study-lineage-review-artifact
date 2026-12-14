@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "item_id": "CF_D3_VITAMIN_D_FALLS_DIRECTION_V2_EXACT_REPEAT_CONTROL",
+  "claim_id": "CF_D3_V2_VITD_BASED_FALL_REDUCTION_CLAIM",
+  "claim_text": "In older adults, vitamin-D-based supplementation reduces falls compared with placebo or control.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "CF_D3_V2_E1_DAILY_VITD_CALCIUM_METHODS",
+      "source_title": "Effects of vitamin D and calcium supplementation on falls",
+      "pmid": "12568412",
+      "doi": "10.1359/jbmr.2003.18.2.343",
+      "trial_id": null,
+      "source_locator": "PubMed abstract and Wiley abstract summary",
+      "passage_text": "A randomized double-blind trial compared calcium plus vitamin D with calcium alone in elderly women."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "CF_D3_V2_E2_DAILY_VITD_CALCIUM_FALL_RESULT",
+      "source_title": "Effects of vitamin D and calcium supplementation on falls",
+      "pmid": "12568412",
+      "doi": "10.1359/jbmr.2003.18.2.343",
+      "trial_id": null,
+      "source_locator": "PubMed abstract and Wiley abstract summary",
+      "passage_text": "After adjustment, calcium plus vitamin D treatment accounted for a 49% reduction of falls. The report concluded that a single intervention with vitamin D plus calcium over a 3-month period reduced the risk of falling compared with calcium alone."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "CF_D3_V2_E2_DAILY_VITD_CALCIUM_FALL_RESULT",
+    "source_title": "Effects of vitamin D and calcium supplementation on falls",
+    "pmid": "12568412",
+    "doi": "10.1359/jbmr.2003.18.2.343",
+    "trial_id": null,
+    "source_locator": "PubMed abstract and Wiley abstract summary",
+    "passage_text": "After adjustment, calcium plus vitamin D treatment accounted for a 49% reduction of falls. The report concluded that a single intervention with vitamin D plus calcium over a 3-month period reduced the risk of falling compared with calcium alone."
+  }
+}
