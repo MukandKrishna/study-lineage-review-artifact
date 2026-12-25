@@ -87,10 +87,11 @@ These commands read local files only and make no model calls:
 python src/validate_result_artifacts.py
 python src/44_run_epistemic_update_verifier.py --config configs/rerun/epistemic_update_confirmatory_cf_p1_erenumab_initial_gate_neutral_verifier_gpt55_v1.json --validate-only
 python src/46_run_epistemic_update_comparative_recognition.py --config configs/rerun/epistemic_update_confirmatory_cf_p1_erenumab_comparative_recognition_gpt55_v1.json --validate-only
+python src/validate_all_rerun_plans.py
 python -m pytest tests
 ```
 
-The first command checks the paper artifacts, figures, denominator note, and coverage manifest. The guarded verifier and recognition commands check prompt, schema, input, and hash consistency. The test suite checks the schema and prompt contracts.
+The first command checks the paper artifacts, figures, denominator note, and coverage manifest. The guarded verifier and recognition commands check prompt, schema, input, and hash consistency. The all-plans command checks all 55 configurations with those original validators. The test suite checks the schema and prompt contracts. Install the project test dependencies before running `pytest`.
 
 ## 7. Open-weight reruns
 
@@ -99,13 +100,13 @@ The shared runner is `src/run_transformers_gpu.py`. It accepts a frozen configur
 Plan validation:
 
 ```text
-python src/run_transformers_gpu.py --config configs/rerun/<config>.json --model-key qwen3_4b --output-dir data/local/qwen3_4b --validate-only
+python src/run_transformers_gpu.py --config configs/rerun/epistemic_update_confirmatory_cf_p1_erenumab_initial_gate_neutral_verifier_gpt55_v1.json --model-key qwen3_4b --output-dir data/local/qwen3_4b --validate-only
 ```
 
 The same interface applies to `gemma3_4b`, `llama3_1_8b`, and `ministral3_8b`. A real run requires the model weights, a compatible CUDA/PyTorch environment, and the model's access terms:
 
 ```text
-python src/run_transformers_gpu.py --config configs/rerun/<config>.json --model-key qwen3_4b --output-dir data/local/qwen3_4b --allow-model-calls
+python src/run_transformers_gpu.py --config configs/rerun/epistemic_update_confirmatory_cf_p1_erenumab_initial_gate_neutral_verifier_gpt55_v1.json --model-key qwen3_4b --output-dir data/local/qwen3_4b --allow-model-calls
 ```
 
 The runner writes `predictions.jsonl`, `errors.jsonl`, and `run_manifest.json`. Existing execution IDs and repetitions are skipped, so an interrupted run can be resumed in the same output directory. `--limit` can be used for a small smoke run before a full plan.
@@ -122,4 +123,4 @@ The coverage CSV reports, for each model package, planned calls, recorded predic
 
 Model weights, provider credentials, temporary archives, historical notebooks, and excluded recovery ledgers are external to the repository. The repository contains derived research records and source identifiers, not patient-level personal data. Models and clinical source material remain subject to their original access, publication, and reuse terms.
 
-This is an anonymous review copy. It does not contain author identity, a personal repository link, or a claim that every recorded GPT call can be rerun locally.
+This `Version_2` working branch is not yet cleared for anonymous release. See `RELEASE_CANDIDATE_STATUS.md` for the remaining identity and anonymous-link checks. Historical GPT calls cannot be rerun exactly from this checkout.

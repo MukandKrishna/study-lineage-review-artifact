@@ -10,13 +10,13 @@ A rerun may use other compatible hardware with enough memory.
 Validate a plan without making calls:
 
 ```text
-python src/run_transformers_gpu.py --config configs/rerun/<config>.json --model-key qwen3_4b --output-dir data/local/qwen3_4b --validate-only
+python src/run_transformers_gpu.py --config configs/rerun/epistemic_update_confirmatory_cf_p1_erenumab_initial_gate_neutral_verifier_gpt55_v1.json --model-key qwen3_4b --output-dir data/local/qwen3_4b --validate-only
 ```
 
 After checking the model revision and GPU memory, run the plan with:
 
 ```text
-python src/run_transformers_gpu.py --config configs/rerun/<config>.json --model-key qwen3_4b --output-dir data/local/qwen3_4b --allow-model-calls
+python src/run_transformers_gpu.py --config configs/rerun/epistemic_update_confirmatory_cf_p1_erenumab_initial_gate_neutral_verifier_gpt55_v1.json --model-key qwen3_4b --output-dir data/local/qwen3_4b --allow-model-calls
 ```
 
 Use `gemma3_4b`, `llama3_1_8b`, or `ministral3_8b` for the other recorded
