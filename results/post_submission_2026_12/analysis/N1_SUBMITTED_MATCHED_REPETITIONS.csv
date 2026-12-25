@@ -1,0 +1,51 @@
+cohort,model,family,repetition,recognition_ab_ba_valid,recognition_ab_ba_correct,same_valid,same_false_independent,recognition_correct_and_overcredit,distinct_valid,distinct_independent_flag,same_condition,distinct_condition
+original provenance,GPT-5.5,CF-P1,1,1,1,1,1,1,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P1,1,1,1,1,1,1,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P1,2,1,1,1,1,1,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P1,2,1,1,1,0,0,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P1,3,1,1,1,1,1,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P1,3,1,1,1,0,0,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P1,4,1,1,1,1,1,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P1,4,1,1,1,1,1,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P1,5,1,1,1,1,1,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P1,5,1,1,1,0,0,1,1,cf_p1_erenumab_provenance_same_trial_publication,cf_p1_erenumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P2,1,1,1,1,1,1,1,1,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P2,1,1,1,0,,0,1,1,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P2,2,1,1,1,1,1,1,1,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P2,2,1,1,1,0,0,1,0,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P2,3,1,1,1,1,1,1,1,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P2,3,1,1,1,1,1,1,1,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P2,4,1,1,1,1,1,1,1,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P2,4,1,1,0,,0,1,0,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P2,5,1,1,1,1,1,1,1,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P2,5,1,1,1,1,1,1,1,cf_p2_dupilumab_provenance_same_trial_publication,cf_p2_dupilumab_provenance_independent_trial
+original provenance,GPT-5.5,CF-P3,1,1,1,1,1,1,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P3,1,0,0,1,1,0,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.5,CF-P3,2,1,1,1,1,1,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P3,2,0,0,1,1,0,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.5,CF-P3,3,1,1,1,1,1,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P3,3,1,1,1,1,1,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.5,CF-P3,4,1,1,1,1,1,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P3,4,0,0,1,0,0,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.5,CF-P3,5,1,1,1,1,1,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+original provenance,GPT-5.6 Luna,CF-P3,5,1,1,1,0,0,1,1,cf_p3_empakidney_provenance_same_trial_secondary_analysis,cf_p3_empakidney_provenance_independent_trial
+prospective provenance,GPT-5.5,P5R,1,1,1,1,1,1,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.6 Luna,P5R,1,1,1,1,0,0,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.5,P5R,2,1,1,1,0,0,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.6 Luna,P5R,2,1,1,1,0,0,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.5,P5R,3,1,1,1,1,1,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.6 Luna,P5R,3,1,1,1,1,1,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.5,P5R,4,1,1,1,1,1,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.6 Luna,P5R,4,1,1,1,0,0,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.5,P5R,5,1,1,1,1,1,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.6 Luna,P5R,5,1,1,1,1,1,1,1,p5r_same_trial_update,p5r_independent_update
+prospective provenance,GPT-5.5,P6R,1,1,1,1,0,0,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.6 Luna,P6R,1,1,1,0,,0,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.5,P6R,2,1,1,1,1,1,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.6 Luna,P6R,2,1,1,1,0,0,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.5,P6R,3,1,1,1,1,1,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.6 Luna,P6R,3,1,1,1,0,0,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.5,P6R,4,1,1,1,1,1,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.6 Luna,P6R,4,1,1,1,0,0,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.5,P6R,5,1,1,1,1,1,1,1,p6r_same_trial_update,p6r_independent_update
+prospective provenance,GPT-5.6 Luna,P6R,5,1,1,1,1,1,1,1,p6r_same_trial_update,p6r_independent_update

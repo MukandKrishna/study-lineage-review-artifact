@@ -1,0 +1,17 @@
+interface,effort,role,arm_vs_raw,matched_valid_triples,verdict_changed,support_increase,support_decrease,support_unchanged,warrant_increase,warrant_decrease,warrant_unchanged,confidence_increase,confidence_decrease,confidence_unchanged
+API,high,distinct,mapped,22,0,2,10,10,6,11,5,5,2,15
+API,high,distinct,grouped,22,0,5,8,9,7,9,6,2,2,18
+API,high,same,mapped,25,0,5,11,9,5,13,7,5,5,15
+API,high,same,grouped,25,0,7,10,8,5,10,10,5,3,17
+API,medium,distinct,mapped,24,0,5,6,13,7,8,9,3,4,17
+API,medium,distinct,grouped,24,0,2,5,17,7,8,9,2,5,17
+API,medium,same,mapped,23,0,8,8,7,7,9,7,3,4,16
+API,medium,same,grouped,23,0,12,4,7,12,10,1,5,6,12
+Codex,high,distinct,mapped,22,1,5,9,8,9,10,3,2,5,15
+Codex,high,distinct,grouped,22,1,6,7,9,9,7,6,2,6,14
+Codex,high,same,mapped,18,1,6,6,6,5,8,5,3,4,11
+Codex,high,same,grouped,18,1,9,6,3,7,7,4,5,2,11
+Codex,medium,distinct,mapped,23,0,9,7,7,10,5,8,3,7,13
+Codex,medium,distinct,grouped,23,0,10,7,6,11,4,8,4,7,12
+Codex,medium,same,mapped,18,0,3,7,8,7,8,3,3,3,12
+Codex,medium,same,grouped,18,1,6,7,5,7,7,4,5,7,6

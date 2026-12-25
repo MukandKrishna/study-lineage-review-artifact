@@ -1,0 +1,13 @@
+model,family,document_same_false,document_same_valid,grouped_same_false,grouped_same_valid,document_distinct_flag,document_distinct_valid,grouped_distinct_flag,grouped_distinct_valid,note
+GPT-5.5,P5R,4,5,0,5,5,5,5,5,
+GPT-5.6 Luna,P5R,2,5,0,5,5,5,5,5,
+GPT-5.5,P6R,4,5,0,5,5,5,5,5,P6R GPT-5.5 original distinct control used superseded OS-only input
+GPT-5.6 Luna,P6R,1,4,0,5,5,5,5,5,
+Qwen3-4B,P5R,5,5,5,5,5,5,5,5,
+Qwen3-4B,P6R,5,5,5,5,5,5,5,5,
+Gemma3-4B,P5R,5,5,5,5,5,5,5,5,
+Gemma3-4B,P6R,5,5,5,5,5,5,5,5,
+Llama-3.1-8B,P5R,0,5,0,5,5,5,5,5,
+Llama-3.1-8B,P6R,5,5,0,0,5,5,0,0,
+Ministral-3-8B,P5R,0,0,0,0,5,5,0,0,
+Ministral-3-8B,P6R,5,5,0,5,5,5,5,5,
