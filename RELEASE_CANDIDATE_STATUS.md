@@ -1,16 +1,16 @@
-# Version_2 local release candidate — 25 December 2026
+# Version_2 release status — 25 December 2026
 
 ## Progress (update this section)
 
 - Frozen inputs: 337 restored; manifest check 807/807 passed.
-- December results: N1-N4, MedGemma-27B and N6/E2 material kept separate from submitted results.
+- December results: N1-N4, MedGemma-27B, N6/E2 and N6b material kept separate from submitted results.
 - Experiment inputs/results: extracted under `results/post_submission_2026_12/source_files/`; no ZIP files remain in this branch. Original compressed copies are preserved outside the submission folder.
-- Two commits are local and not pushed. Further analysis and validation files are staged but not committed. Anonymous reviewer-link test: pending.
+- `Version_2` is pushed at commit `b1ae679` (local branch matches `origin/Version_2`). The anonymous reviewer link has not yet been switched or tested against this branch.
 
 **Extracted-file integrity: passed. Anonymous access: not yet tested.** This branch began at
 submitted commit `4ae9b30b9340c3492d4ee4722d5c22c7bab09a1a`; that commit,
 its scientific inputs, historical model outputs and scoring rules were not
-changed. No model calls or pushes were made during this extraction.
+changed. No model calls were made during this extraction.
 
 ## Restored and verified
 
@@ -30,7 +30,7 @@ changed. No model calls or pushes were made during this extraction.
 - `src/validate_result_artifacts.py` passes five paper-artifact checks;
   `pytest -q tests` passes **25/25** using the project virtual environment.
 - The separate December data are under `results/post_submission_2026_12/`,
-  not mixed into `results/final_naacl/`. All **3,542 extracted source files**
+  not mixed into `results/final_naacl/`. All **3,838 extracted source files**
   match their SHA-256 manifest; original package hashes are retained separately.
   MedGemma-27B replay from the raw files passes **840/840 slots: 765 valid, 75 invalid**; the original
   scorer's five CSV outputs match byte-for-byte.
@@ -45,9 +45,15 @@ changed. No model calls or pushes were made during this extraction.
 - The 13 December N6 and corrected E2 Qwen analysis is in
   `results/post_submission_2026_12/analysis/dec13_n6_e2/`; its read-only
   verifier passes against the extracted, hash-matched source folders.
+- The N6b summary covers 300 selected slots across five configurations.
+  The later Llama and GPT raw responses (180 slots) and frozen API protocol
+  are extracted under `source_files/origin_count_decision/`; the other 120
+  Qwen and MedGemma-27B results were verified separately on 13 December.
+  The 180-slot offline replay reproduces nine CSV tables byte-for-byte and
+  `audit.json` semantically.
 
 Repeat the local integrity check with `python src/verify_release_candidate.py`.
-It checks the 807-file manifest, 3,542 extracted files, absence of ZIPs,
+It checks the 807-file manifest, 3,838 extracted files, absence of ZIPs,
 source-rights inventory and identity scan. Source identity matches remain.
 
 ## Source status
@@ -66,17 +72,21 @@ now records the redacted release-candidate bytes.
 
 ## Remaining release checks
 
-1. The extracted source files contain **558 identity/path matches**. The
-   original compressed copies are preserved outside the branch. Anonymity
-   remains unresolved for release.
-2. The named GitHub URL exposes the repository owner. The submitted paper's
-   anonymous mirror was not successfully tested from a logged-out browser in
-   the available environment. Do not represent this named branch as an
-   anonymous reviewer artifact without that check.
+1. The extracted source files contain **558 identity/path matches**;
+   **546 Git-visible text files** are also flagged by the same check (these
+   counts overlap). Most sampled matches are local Windows user paths
+   inside saved Codex logs. Do not rewrite those raw logs just to clear the
+   scan; their original hashes and records are preserved. The two figure PDFs
+   have no matches for the checked personal-name/path terms in text or PDF
+   metadata.
+2. The named GitHub URL exposes the repository owner. Before switching the
+   existing anonymous mirror to `Version_2`, review its custom anonymization
+   terms for the repository owner, local Windows username, and drive label.
+   After switching and refreshing it, inspect representative raw logs and the artifact README
+   while logged out. The mirror has not yet been tested against this branch.
 3. Live GPU reruns and paid API/Codex calls were intentionally not tested.
 
 The original submitted results and later December results must remain separate
-in any paper table or reviewer explanation. Review anonymity first;
-then make a publication copy, rerun `src/verify_release_candidate.py`, all
-offline commands in `README.md`, and a logged-out anonymous-link test before
-any commit or push.
+in any paper table or reviewer explanation. The local integrity checks pass;
+the release checker still reports `RELEASE_BLOCKED` for identity/path text
+until the anonymous mirror has been reviewed from a logged-out browser.
