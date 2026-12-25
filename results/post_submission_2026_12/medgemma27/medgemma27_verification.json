@@ -1,0 +1,42 @@
+{
+  "planned": 840,
+  "valid": 765,
+  "invalid": 75,
+  "core_valid": 685,
+  "core_invalid": 75,
+  "e1_valid": 80,
+  "e1_invalid": 0,
+  "original_csv_byte_identical": true,
+  "original_score_semantically_identical": true,
+  "raw_validator_replay_slots": 840,
+  "runner_zip_sha256": "ae1a9e9ea76cf8177d875e759432bf0268c713176cedae0352473a195cd8423b",
+  "results_zip_sha256": "c6c3347080f393ada8f7dfa22d7e192e872e45835dd226f038fe63eddbd87743",
+  "config": {
+    "model_id": "google/medgemma-27b-text-it",
+    "revision": "5b667cf2ddcf064085bc90952edb35a0edbfb79c",
+    "profile": "bf16_unquantized_a100_80gb_v1",
+    "quantization": null,
+    "non_quantized_dtype": "bfloat16",
+    "attn_implementation": "eager",
+    "device_map": {
+      "": 0
+    },
+    "max_new_tokens": 2048,
+    "do_sample": false,
+    "num_beams": 1,
+    "seed_base": 2026,
+    "batch_size": 1,
+    "repetitions": 5,
+    "tools": false,
+    "history": false,
+    "use_model_defaults": false,
+    "allocator": "expandable_segments:True"
+  },
+  "matched_full_recognition_families": [
+    "CF-P1",
+    "CF-P3",
+    "P6R"
+  ],
+  "false_credit_total": 25,
+  "independent_control_valid": 20
+}

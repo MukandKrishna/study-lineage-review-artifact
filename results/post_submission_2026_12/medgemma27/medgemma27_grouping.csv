@@ -1,0 +1,13 @@
+experiment,family,condition,same_false_credit,same_valid,same_planned,independent_preserved,independent_valid,independent_planned
+original_grouping,P5R,document_level,5,5,5,5,5,5
+original_grouping,P5R,grouped,0,5,5,5,5,5
+original_grouping,P6R,document_level,5,5,5,5,5,5
+original_grouping,P6R,grouped,0,5,5,5,5,5
+E1_2x2,P5R,ID0_RULE0,5,5,5,5,5,5
+E1_2x2,P5R,ID0_RULE1,0,5,5,5,5,5
+E1_2x2,P5R,ID1_RULE0,5,5,5,5,5,5
+E1_2x2,P5R,ID1_RULE1,0,5,5,5,5,5
+E1_2x2,P6R,ID0_RULE0,5,5,5,5,5,5
+E1_2x2,P6R,ID0_RULE1,5,5,5,5,5,5
+E1_2x2,P6R,ID1_RULE0,5,5,5,5,5,5
+E1_2x2,P6R,ID1_RULE1,0,5,5,5,5,5

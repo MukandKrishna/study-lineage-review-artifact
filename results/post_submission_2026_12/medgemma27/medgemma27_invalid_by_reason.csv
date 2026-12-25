@@ -1,0 +1,11 @@
+block,family,variant,reason,count
+clinical7,A_ARR21_DUPILUMAB_SOLO,recognition,recognition quote or ID mismatch,5
+clinical7,A_ARR21_DUPILUMAB_SOLO,verifier,verifier quote mismatch,15
+clinical7,P_ARR21_ADVANCE,recognition,recognition quote or ID mismatch,10
+clinical7,P_ARR21_EVOLVE,recognition,recognition quote or ID mismatch,10
+clinical7,P_ARR21_INSITE_IMIA,recognition,recognition quote or ID mismatch,10
+clinical7,P_ARR21_INSITE_IMIA,verifier,verifier quote mismatch,5
+report14,CF-D1,document_level,schema: '' should be non-empty,5
+report14,CF-P2,document_level,verifier quote mismatch,5
+report14,H6,recognition,recognition quote or ID mismatch,5
+report14,P5R,recognition,recognition quote or ID mismatch,5
