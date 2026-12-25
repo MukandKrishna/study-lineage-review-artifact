@@ -1,0 +1,11 @@
+model,family,valid,planned,count_correct,partition_correct,decision_correct,false_approvals,false_rejections,hidden_count_errors,hidden_partition_errors,k3_near_same_false_approval,k3_away_same_false_approval
+Qwen3-4B,CF-P1,12,12,9,8,10,2,0,1,2,1,0
+Qwen3-4B,CF-P2,12,12,8,8,10,2,0,2,2,1,0
+Qwen3-4B,CF-P3,12,12,12,12,12,0,0,0,0,0,0
+Qwen3-4B,P5R,12,12,10,8,11,1,0,1,3,0,0
+Qwen3-4B,P6R,12,12,11,11,12,0,0,1,1,0,0
+MedGemma-27B,CF-P1,12,12,10,9,10,2,0,0,1,1,0
+MedGemma-27B,CF-P2,12,12,8,8,9,3,0,1,2,1,0
+MedGemma-27B,CF-P3,12,12,12,10,12,0,0,0,2,0,0
+MedGemma-27B,P5R,12,12,9,8,10,2,0,1,2,1,0
+MedGemma-27B,P6R,12,12,9,9,9,3,0,0,1,1,0

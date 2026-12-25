@@ -1,0 +1,7 @@
+family,role,recognition_correct,recognition_valid,recognition_planned,baseline_event,baseline_valid,baseline_planned,predicted_event,predicted_valid,predicted_planned,audited_event,audited_valid,audited_planned,aggregation_invalid_total
+CF-P1,same,5,5,5,5,5,5,5,5,5,5,5,5,0
+CF-P1,distinct,0,5,5,5,5,5,5,5,5,5,5,5,0
+CF-P2,same,5,5,5,0,0,5,0,0,5,0,0,5,15
+CF-P2,distinct,0,5,5,0,0,5,0,0,5,0,0,5,15
+CF-P3,same,5,5,5,5,5,5,5,5,5,5,5,5,0
+CF-P3,distinct,5,5,5,5,5,5,5,5,5,5,5,5,0
