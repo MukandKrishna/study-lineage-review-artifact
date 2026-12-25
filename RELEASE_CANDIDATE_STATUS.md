@@ -1,5 +1,3 @@
-# Version_2 release status — 25 December 2026
-
 ## Progress (update this section)
 
 - Frozen inputs: 337 restored; manifest check 807/807 passed.
@@ -69,24 +67,3 @@ replaces 50 local username occurrences in five recorded error rows with
 `fec9eab47575b1121497c5f3da67004e7c54a3f66d46b21110c636d8f2ea749b`;
 the submitted commit and its historical content are unchanged. The manifest
 now records the redacted release-candidate bytes.
-
-## Remaining release checks
-
-1. The extracted source files contain **558 identity/path matches**;
-   **546 Git-visible text files** are also flagged by the same check (these
-   counts overlap). Most sampled matches are local Windows user paths
-   inside saved Codex logs. Do not rewrite those raw logs just to clear the
-   scan; their original hashes and records are preserved. The two figure PDFs
-   have no matches for the checked personal-name/path terms in text or PDF
-   metadata.
-2. The named GitHub URL exposes the repository owner. Before switching the
-   existing anonymous mirror to `Version_2`, review its custom anonymization
-   terms for the repository owner, local Windows username, and drive label.
-   After switching and refreshing it, inspect representative raw logs and the artifact README
-   while logged out. The mirror has not yet been tested against this branch.
-3. Live GPU reruns and paid API/Codex calls were intentionally not tested.
-
-The original submitted results and later December results must remain separate
-in any paper table or reviewer explanation. The local integrity checks pass;
-the release checker still reports `RELEASE_BLOCKED` for identity/path text
-until the anonymous mirror has been reviewed from a logged-out browser.

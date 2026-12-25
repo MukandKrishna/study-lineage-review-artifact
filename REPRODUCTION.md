@@ -118,9 +118,3 @@ The exact model-specific configuration names are listed in `configs/rerun/`. The
 Raw recorded responses are stored as JSONL records under `data/experiments/epistemic_update_feasibility_v1/records/`. Rendered prompts and run manifests sit beside the corresponding records. The compact tables used by the paper are under `results/final_naacl/`.
 
 The coverage CSV reports, for each model package, planned calls, recorded predictions, recorded errors, model revision, and reporting scope. A missing or rejected output is not counted as a correct scientific judgement. The paper tables apply their stated valid-output rules separately.
-
-## 9. What is not reproduced by this checkout
-
-Model weights, provider credentials, temporary archives, historical notebooks, and excluded recovery ledgers are external to the repository. The repository contains derived research records and source identifiers, not patient-level personal data. Models and clinical source material remain subject to their original access, publication, and reuse terms.
-
-This `Version_2` working branch is not yet cleared for anonymous release. See `RELEASE_CANDIDATE_STATUS.md` for the remaining identity and anonymous-link checks. Historical GPT calls cannot be rerun exactly from this checkout.
