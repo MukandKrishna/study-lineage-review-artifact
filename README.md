@@ -95,9 +95,6 @@ python -m pytest tests
 
 These checks verify paper artifacts, frozen hashes, prompt contracts, all 55 rerun plans, and the validation code. Install the project test dependencies before running `pytest`. Model calls require the relevant provider access and are never started by these checks. The separate local release check is `python src/verify_release_candidate.py`; it reports remaining permission/anonymity blocks rather than approving publication.
 
-## Repository status
-
-`Version_2` is the branch for updating the GitHub artifact. The original submitted results are in `results/final_naacl/`; later results are in `results/post_submission_2026_12/`. The `paper/` snapshot is not the latest COLING manuscript. After pushing the branch, check that the anonymous reviewer link shows the intended version. See [RELEASE_CANDIDATE_STATUS.md](RELEASE_CANDIDATE_STATUS.md) for the current checks.
 
 ## Generative-AI assistance disclosure
 
