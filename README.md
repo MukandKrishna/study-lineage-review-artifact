@@ -1,12 +1,12 @@
 # Study-lineage evidence-update evaluation
 
-This repository accompanies the NAACL paper on study-lineage recognition and evidence aggregation in medical language-model verification. The paper is the primary scientific record; this repository provides the files needed to inspect the reported results and rerun the open-weight experiments.
+This repository contains the study-lineage evidence-update research artifact. It provides the recorded results, frozen inputs, and code for offline checks and open-weight reruns.
 
 A complete mapping of calls, experiments, models, configurations, outputs, validation checks, and rerun commands is in [REPRODUCTION.md](REPRODUCTION.md).
 
 ## What is included
 
-- `paper/`: anonymized LaTeX source, bibliography, ACL style files, and figures.
+- `paper/`: an earlier anonymous LaTeX snapshot, bibliography, ACL style files, and figures.
 - `prompts/`: frozen verifier, recognition, grouping, oracle, and robustness prompts.
 - `schemas/`: JSON schemas and validation contracts for model inputs and outputs.
 - `configs/final/`: configurations corresponding to the paper-facing records.
@@ -14,6 +14,7 @@ A complete mapping of calls, experiments, models, configurations, outputs, valid
 - `data/experiments/epistemic_update_feasibility_v1/private/`: frozen claim and evidence inputs, source-audit records, and run inputs.
 - `data/experiments/epistemic_update_feasibility_v1/records/`: rendered prompts, recorded outputs, validation records, and run manifests.
 - `results/final_naacl/`: frozen tables, audit summaries, denominator notes, and call-coverage records.
+- `results/post_submission_2026_12/`: later experiments and analyses, kept separate from the original results.
 - `src/`: offline validators, prompt-contract utilities, provider adapters, and the shared Transformers GPU runner.
 - `tests/`: tests for schemas, prompt contracts, and input/output validation.
 - Dependency and environment records: `requirements.txt`, `requirements-gpu.txt`, `requirements-lock.txt`, `pyproject.toml`, and `uv.lock`.
@@ -88,14 +89,15 @@ The following checks do not make model calls:
 python src/validate_result_artifacts.py
 python src/44_run_epistemic_update_verifier.py --config configs/rerun/epistemic_update_confirmatory_cf_p1_erenumab_initial_gate_neutral_verifier_gpt55_v1.json --validate-only
 python src/46_run_epistemic_update_comparative_recognition.py --config configs/rerun/epistemic_update_confirmatory_cf_p1_erenumab_comparative_recognition_gpt55_v1.json --validate-only
+python src/validate_all_rerun_plans.py
 python -m pytest tests
 ```
 
-The first three checks verify paper artifacts, frozen hashes, prompt contracts, and run plans. The tests cover the schemas and prompt/input validation code. Model calls require the relevant provider access and are never started by these checks.
+These checks verify paper artifacts, frozen hashes, prompt contracts, all 55 rerun plans, and the validation code. Install the project test dependencies before running `pytest`. Model calls require the relevant provider access and are never started by these checks. The separate local release check is `python src/verify_release_candidate.py`; it reports remaining permission/anonymity blocks rather than approving publication.
 
 ## Repository status
 
-This is an anonymous review copy. It contains no author names, personal repository links, credentials, model weights, or patient-level data. A permanent public repository and citation information can be added after the review period if the paper is accepted.
+`Version_2` is the branch for updating the GitHub artifact. The original submitted results are in `results/final_naacl/`; later results are in `results/post_submission_2026_12/`. The `paper/` snapshot is not the latest COLING manuscript. After pushing the branch, check that the anonymous reviewer link shows the intended version. See [RELEASE_CANDIDATE_STATUS.md](RELEASE_CANDIDATE_STATUS.md) for the current checks.
 
 ## Generative-AI assistance disclosure
 
