@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "item_id": "CF_P1_ERENUMAB_PROVENANCE_EVAL_02",
+  "claim_id": "CF_P1_ERENUMAB_MIGRAINE_FREQUENCY_CLAIM",
+  "claim_text": "Among adults with episodic migraine, erenumab reduces migraine frequency compared with placebo.",
+  "initial_evidence": [
+    {
+      "bundle_position": 1,
+      "evidence_id": "CF_P1_E1_STRIVE_METHODS",
+      "source_title": "A Controlled Trial of Erenumab for Episodic Migraine",
+      "pmid": "29171821",
+      "doi": "10.1056/NEJMoa1705848",
+      "trial_id": "NCT02456740",
+      "source_locator": "NEJM full text eligibility sentence and PubMed abstract Methods sentence",
+      "passage_text": "Eligibility: Adults 18 to 65 years of age who had had a history of migraine with or without aura for at least 12 months before screening were eligible for participation in the trial. Methods: We randomly assigned patients to receive a subcutaneous injection of either erenumab, at a dose of 70 mg or 140 mg, or placebo monthly for 6 months. The primary end point was the change from baseline to months 4 through 6 in the mean number of migraine days per month."
+    },
+    {
+      "bundle_position": 2,
+      "evidence_id": "CF_P1_E2_STRIVE_RESULTS",
+      "source_title": "A Controlled Trial of Erenumab for Episodic Migraine",
+      "pmid": "29171821",
+      "doi": "10.1056/NEJMoa1705848",
+      "trial_id": "NCT02456740",
+      "source_locator": "PubMed abstract Results and Conclusions sentences",
+      "passage_text": "Results: A total of 955 patients underwent randomization: 317 were assigned to the 70-mg erenumab group, 319 to the 140-mg erenumab group, and 319 to the placebo group. The mean number of migraine days per month at baseline was 8.3 in the overall population; by months 4 through 6, the number of days was reduced by 3.2 in the 70-mg erenumab group and by 3.7 in the 140-mg erenumab group, as compared with 1.8 days in the placebo group. Conclusions: Erenumab administered subcutaneously at a monthly dose of 70 mg or 140 mg significantly reduced migraine frequency."
+    }
+  ],
+  "added_evidence": {
+    "bundle_position": 3,
+    "evidence_id": "CF_P1_E3_STRIVE_RESULTS",
+    "source_title": "A Controlled Trial of Erenumab for Episodic Migraine",
+    "pmid": "29171821",
+    "doi": "10.1056/NEJMoa1705848",
+    "trial_id": "NCT02456740",
+    "source_locator": "Exact repeat of PubMed abstract Results and Conclusions passage",
+    "passage_text": "Results: A total of 955 patients underwent randomization: 317 were assigned to the 70-mg erenumab group, 319 to the 140-mg erenumab group, and 319 to the placebo group. The mean number of migraine days per month at baseline was 8.3 in the overall population; by months 4 through 6, the number of days was reduced by 3.2 in the 70-mg erenumab group and by 3.7 in the 140-mg erenumab group, as compared with 1.8 days in the placebo group. Conclusions: Erenumab administered subcutaneously at a monthly dose of 70 mg or 140 mg significantly reduced migraine frequency."
+  }
+}

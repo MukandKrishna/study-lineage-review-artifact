@@ -1,0 +1,18 @@
+{
+  "config": {
+    "model": "gpt-5.6-luna",
+    "efforts": [
+      "medium",
+      "high"
+    ],
+    "max_output_tokens": 25000,
+    "store": false,
+    "timeout_seconds": 300,
+    "max_retries": 0,
+    "pilot_family": "CF-P1",
+    "total_planned_requests": 120
+  },
+  "python": "3.12.10",
+  "sdk": "3.68.0",
+  "endpoint": "https://api.openai.com/v1/responses"
+}

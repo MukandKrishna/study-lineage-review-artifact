@@ -1,0 +1,12 @@
+{
+  "key": "llama",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "adapter": "llama_tokenizer",
+  "source_archive": "e1_llama3_1_8b_results.zip",
+  "source_manifest_sha256": "bb5d8f03d5599527abf47b0b095230c360570cdac6e04667c77bfd7c49d3aa04",
+  "dtype": "bfloat16",
+  "quantization": null,
+  "attention": "eager",
+  "max_new_tokens": 512
+}

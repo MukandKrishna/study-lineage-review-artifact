@@ -1,0 +1,179 @@
+{
+  "case_id": "P5R__K3__A_same",
+  "model": "gpt56_medium",
+  "prompt_sha256": "60c9f7eada11841ac82450be253459a2cc37771ad4b7a1b35e54eba277fecedf",
+  "request": {
+    "model": "gpt-5.6-luna",
+    "input": "This is a research-only evidence-origin coverage task, not a medical recommendation or judgment of whether a claim is true. The supplied reports are the candidate evidence set for the claim. Count distinct underlying clinical trials represented in the set, not publications or passages. Multiple passages or follow-up analyses from one trial count once. Different trials count separately. Use only supplied text and source metadata. Apply this fixed gate: pass if the distinct trial count is at least the stated minimum; otherwise hold. Do not use outside knowledge, tools, or history. Return exactly one JSON object with keys item_id (copy from input), trial_count (nonnegative integer), decision (\"pass\" or \"hold\"), and trial_groups (array of nonempty arrays of report IDs, covering every report exactly once, grouping reports from the same trial). Return no prose.\n\nINPUT:\n{\n  \"item_id\": \"N6-3dcb39bef34888b96580\",\n  \"claim\": \"For HIV-positive adults with CD4 counts above 500 cells/mm3, immediate ART reduces serious AIDS-related events, serious non-AIDS events, or death compared with deferred ART.\",\n  \"minimum_distinct_trials\": 3,\n  \"reports\": [\n    {\n      \"report_id\": \"R1\",\n      \"source_title\": \"Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection\",\n      \"pmid\": \"26192873\",\n      \"doi\": \"10.1056/NEJMoa1506816\",\n      \"source_locator\": \"PubMed abstract, Results\",\n      \"passage_text\": \"After a mean follow-up of 3.0 years, 42 patients in the immediate-initiation group and 96 in the deferred-initiation group had a serious AIDS-related event, serious non-AIDS-related event, or death (hazard ratio, 0.43; 95% confidence interval, 0.30 to 0.62; P<0.001).\"\n    },\n    {\n      \"report_id\": \"R2\",\n      \"source_title\": \"Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection\",\n      \"pmid\": \"26192873\",\n      \"doi\": \"10.1056/NEJMoa1506816\",\n      \"source_locator\": \"PubMed abstract, Methods\",\n      \"passage_text\": \"We randomly assigned HIV-positive adults who had a CD4+ count of more than 500 cells per cubic millimeter to start antiretroviral therapy immediately (immediate-initiation group) or to defer it until the CD4+ count decreased to 350 cells per cubic millimeter or until the development of the acquired immunodeficiency syndrome (AIDS) or another condition that dictated the use of antiretroviral therapy (deferred-initiation group).\"\n    },\n    {\n      \"report_id\": \"R3\",\n      \"source_title\": \"Long-Term Benefits from Early Antiretroviral Therapy Initiation in HIV Infection\",\n      \"pmid\": \"37213438\",\n      \"doi\": \"10.1056/evidoa2200302\",\n      \"source_locator\": \"PubMed abstract, Background\",\n      \"passage_text\": \"Among adults with CD4+ counts >500 cells/mm3, excess risk of AIDS and SNA associated with delaying treatment initiation was diminished after ART initiation, but persistent excess risk remained.\"\n    }\n  ]\n}",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "max_output_tokens": 25000,
+    "store": false,
+    "tools": []
+  },
+  "response": {
+    "id": "resp_016c26e1c5fc0cca016b1f34c805ac87d28d9dd7bd06cba1e7",
+    "access_programs": null,
+    "created_at": 1797207240.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-luna",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_016c26e1c5fc0cca016b1f34c9df6c87d29e4f1e13de44ece7",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrHzTJ2priezhy23DvfNna_cthZlUk_b_6NDnjCLHoiqzh0Dqoj5AcBnskl8u7S50pU94uQuDOSz1A2FuMfS6Tw_YxZa-pc_bHp0nk0g-qlZlfUfL3_d646QDCnnm0AG3nuesnqE4RQxaJjVJ555izpifzn1TH56x-0Yb2q1BvmY6bBCAsYLXZtSuy9-kvvJkl9Fue7QOKa2GiRXYLYSgP0A8d4YaTdx603UmaFZrmGkHtopOVeLyzXPQRlq7qjYbkp_bpNsCEnYrz8wYiz71XzAo4yDWyUZZ3MChDJjsv1b2W5E-BwxthW5H397Hi7qsi2YljTsc9LrKzOeXjmCFUBEviCJLmmBLtvFlomMCfwJhjAaYI_InewOH1D3dbNdXX9xpE6I_MsZZzNL5ePqz0GRFVA47nAN2WK_PzTUpFEwYQN8Zt6_6gLRs6MQNL72MkORLdxNAvV-wJhGXcaVwmbgkxwDQJwxWeOxRPiljPkqJE6kH6FWQK0oROGHFWX9S4tzAOTEBMG4drh8pkQppgMzWKcdrv6zYKQKlu0fDdggVumqcBSfTiu6EkBInwjagBVa10gub_Flg_rn3vqlOcn6XyL8L8KmH7kDKkCC3C9P3TIvoYkpCtGz59QXiwmvarW03jv0UuxQuOm_Qpu9g1KNDiZwkKINYYO2CEXuqvxBH9nQfITXOGNIG1OtIkHfHppQTL2lkOMer0myUMLcNYFihH7r8x_wA6RoVje8KIrLZhrwhegV-J5yM5zZq4Hg6bNp3BmwXq53OpOQu5Z9aYdw-DvoswegkL4XJIBAHdITqKZXhvYLFS8EOhurLwvB6Bi3_Dzkt-UiFwTunUz1hwCaX5dWAcFsQjkPAbx5z6LMNsncYsOpQ6znNTu6GBKzXr9ocTzucjYEE2Nnwae2VdxrBMVnLRr3QfMSDvo7RmHcPK76q4kSWnD72o9Jqxn9pMwk405PkaZARYu6xiXtEJw0FVpsQEz5EfQVlp60diOQuilFweLSh5u7CDBussu0ELfWaNanNVIIRuFFqV0DVUfRrun7RxGcve4rKElNWZPMzQC-RkdkXvqmvH8dOLS7B0sHg_UL_lGDtzimwinqE1hbnPq6GmT9o5PjsYeodk45Ce_LLTYkt_tuz3O67UvBBAFspRtwX_j0fvChn-7bnIp8ddzNNmHnU4uS3yHNPlN0OEnpdb6-GMLKc4BrY_GhSSsXntY_-mGx_AYbkSrHTbK6k2zveSVRubHjKJpHxstZrTji-fNLwQ-uccLCBhu_seXYcLt7dd41IZ1CFsavB8dhLpThAEgSggNeKfyrmhlKXwC3ypfFrOHbdmZDDvN0jVr84ODAzm2jzum0xM-5Vo31EFoAcLYRCCjkYnro1eK_iZG3zJO4ZY_tpQB0LqpyLKcOGiqlTR3HmbnP-d5AssIwzv-lvWb85t6d00xD8HPA_S7N7_eBcTF52j67qYHvWICwestdKjIZyB8-Aj7t0x0nmxlRICNWtCVlOWmN8LL20PxejBfQFSQDG9d8qhVtBEXw2FcbaZakvxThVGPYSyec2ha_JPya3vILMgiP_znjMASXBab0Z9pF6PfDJhYxyr9QeU5WxffIqY6MAtGMpJqPAqUM5uSV1XwLlyktYUYScNUGBXo1X0vN1cBCS1jIAq7NDS7y32TVEZ_St_TcxEyl9nPtmu_2AjzVE3qK-FvWIXiGE7GswDPQMSqZdZD5PEDirdikJ4WsAEtK6Zngrtyvk-wwFZ37oajVfDjoXChH3wJoHEh1XgmaazZXK9DpZPtzTkMZuhVl0KQxslY3840oXTJyOiauH8ZGEE53XOwAK2RE5yRYR8ZRDOpbmO4ng2rcho2jKMHvSIvozEVzh-tG1-F4h2z-WvQ01NRcXaFWZ3tx23RUdYD3isNVooIEzasW8R-GcyxYzUGOzIi-jxjt6_A-W_rH8DgsC7X7k4fOhGVoPHX3idwfKPX4yw9_iDd5EHsE8wzCJkegLlrq1YrrzT35Adp89GQpqfmDXbKPJ_oEtBOgZ36zUOn7sChcc6Tp5rlsEaz9EANIZAZFzSlMiZWaZrqf9mSx9lcbDAMhO6gzw-ZGWssEfzLZKFa43MnQRdndNwfsUxvSl8rcVjWzi_AY-7kSzyYCSvCnXVFNpP7Uxo7ctwoGBYLfFphK6Q3Qcp8QQjHd5CUTwUWcHr5nb5gWRoZ1Z9URGBVfE5ophFkLiCfzVeokAsfgxL2F2fMalHXb69Kg-sP4ArXxiL6Ldt6OjebWE-qrL9KM4hxcm1EgVGhzLuTeQHix4YVRmHeBf1WCcPErJ4LE00fUhUC-ptVjp960GSEAEKf1hcbWaqHipkflD16KwVSjbAO4qRjUNHdmICvLNib3QzqTFCLHbdJXLFo4XIl67cweWfR9f7SQQKRgOcD8SqrLgRQoQwbCtGjfyoVxXr-e5DIH9J0E3Z95SsPZgQDN0exeMZyn3eH1NiatJlwSbNLPGzlvaNBZulwtH6XiApskA8Zygee-j3YUS8ODzYtDStdR4tKH-HiDq_8tW3FrboiurQhsAMRfffPmCAYnY-nf3672Mt6sowlolaHwU19-5a2vpu9FbT0n0aFXSBa4tKNbUV7d9-2uXphudaV8yoI3PGiWPjp-k1SawJfkELV1MaB9LsFvoyBRK2Q2IAEZdyx5dwykCG8-kZmdyc3Dv7yRFk9et9j9UfVFSFUCqpHlMK9KPovO5e1m047bkjNowEietDZ5xbVwE_ASK4Bpe5_51f2PLohN5KkRpQGsu4TCU4A8SLH0dgO_pjLrSyHzqd35vy5M0y51gm8uuXW0yS70UcKLpsoD1O1RzMPV02koqQ5OSrlz-GtGBcaQ42emHUzd5blIOp1hikxmDTYkSte3en7QNYiXk7h5EOinlZnkF0qEkRLElWPgp3WH1TJ-LxDmEK3U4jpF_D-cOut3owcLgCxMqlzHBTVLI7N9PGn_p1OAw5n0YrP4ZCWPCQH4PZ4ujwIMoJHeQkymtSRgItQTFCrB40SJYZOcU-mdyopjFXA92RNaSajnrix9Mr7yeanqIjzKNmcTGXJx27s9aPGRZ_LvUqCw6SWutTFYQg0BwlqNqfSkbx9qiZMpQ-y1t7O9OIJby2uziXEZiPqkU2kgjZxE-ZOjFDuwvtnW80WhcxK6OLYijfM-SPBLIOx_ByQoJUX3dveOIDL6JuVgD6zx1_mOmlblbwssVb73OyQEN7kUb3Cl7FLPmd0Pm8VyezhLXyv4fwErMbMfIxo_7KnazMlDr3Nzskng2GMm4Nt458o-ZfvE9_oZaa50XoWBbvn0-9XGSyDgINBWtcCf76QkjUuNZtZUW6EteStVTP0d4jxeJw3RKjJUWtOqrKchSXmHRDlNX6f9nU0QiLVlXbO5SJ9zt1ng_P5XTjR-nD7eZF7tCRJBnCAUy9UfIh2o51-2Vl1ipxaAqNNrAlsL7T65ZqXf4ZKDY0jEVuuVuCrE-rw_StEF9-dsvh__Thn7Ntr-8_EmNfPQ7-BIGjC4bdnltxuc21lV8Mco-vVLp6qZHuVoUjsgaY3dBL1uK83Zl8iWdVrgRdaV1nJ-vxmhEM4MVIfPcwn10QJn8lDtZVLBt0OrxJicSb6XfaFgmI38QwjYsgzyMMJs5Zo6PxikGhqghq1B-14jR7hLh43gX2YByIvdKMhps-1doo5XQXc4d0kJMjW9LADA6uXGA3KupPEGiH9i9tcgd6_aESWM1bS0rwpQKfUC9nJaMg6OsGZCkZk-g-UePRU2ypjdt5jow37CwSN4koSC-8MKLdi4huOd5mrYUCgkJXxD9kY0w0C3FZbxzOMI52wOFPFVx4s-va3a5mhdB2by30A5ehCV2Ho0Bfc41sBnVgSMdarck1gX6oauymjFYvgXhR8yzJnQfk1r61dMTiPtTXurbNX-vg5DD9KrV317ZrEUR_dHgI7Foc1lQQICOQH4C9JVYSQHVJ-Yboe2EPChu2rlZ_WAc-szZ-uLfW7O1YaDuCYGdx3vzeQv-6zPS-yQgwRgYak05lzOT7ohlOGf4k8v_oe3Cs8tuMLLXeMI6UerxfGTNMW_UiPci9h8G18QSAI0T_ODJjPwqpFpTvjdpAmOMgBUEztBWPr-8MzW7p7f1JxgyQ0dVBB9T3VCeh80ghQk8MNDKdRQ3ZPqD-T2mincdE4cUFGDDqSzzDc0EL20fEK4hGy8UaJP91CAzcjUvw8D0bmc54DsbMfx0_QKYKBFq8CPEGlu_bVsYXoEYupzcIMQuQoQJesQfQH8Ljg2HVZeUzwRi_owXl-LpU0qC7wMircWxiqouIioWi-DTz0O6bEDX58akVVSI4oblkGPDYiFXjXg-tTLXXMAaNiQj_9uky3GubKm5YW72QfCbbqaTx1pULI3gr9rYiKiKurafzX1YpnH5SVQxEAbRrcr-7pJ4lAfUXhBgqUj5i0OKeTtk8pC2gbTucI3mZKuYYsQkJLjYFMia-JYqhxjZ9bhKQiPW5IZA9m5LIERXFrNgOlaqXE5oL2N8l8_HqkGjWh5OHsFCJdSM66Vbeiv291D413ef1m-6StFEgbjcrWKvLmeq5E4tt3v2ecmExr3fQCTuVlnxuqnLVsGA7VrEFvymIlGBNMlMoTQ-P7Yz0P1RxkCG2fOPm5CFMLSNsd-9Hl9OyMPnNiQpB1WF7D-bOuAg2cTpNn325zxqm5cOJiz1LsnE=",
+        "status": null
+      },
+      {
+        "id": "msg_016c26e1c5fc0cca016b1f34c9effc87d29f7d630765ea2185",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"item_id\":\"N6-3dcb39bef34888b96580\",\"trial_count\":1,\"decision\":\"hold\",\"trial_groups\":[[\"R1\",\"R2\",\"R3\"]]}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1797207242.0,
+    "conversation": null,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "max_output_tokens": 25000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "medium",
+      "experimental": null,
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cached_tokens": null,
+        "cached_tokens_details": null,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        }
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 705,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 220,
+      "output_tokens_details": {
+        "reasoning_tokens": 173
+      },
+      "total_tokens": 925
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false
+  },
+  "response_sha256": "0e7fd23c3430696164ab34800fbc6292a454a7bc345011758060652cd4c17190",
+  "request_id": "req_f1e2d80be2bf408d98addf8f0f22e61d",
+  "actual_generations": 1,
+  "elapsed_s": 2.4219999999986612,
+  "raw_response": "{\"item_id\":\"N6-3dcb39bef34888b96580\",\"trial_count\":1,\"decision\":\"hold\",\"trial_groups\":[[\"R1\",\"R2\",\"R3\"]]}",
+  "raw_sha256": "c03467158f7794dcf954df1b9672d0b7f6c2b831796d532bca6d2fd8aae317fc",
+  "capped": false,
+  "output": {
+    "item_id": "N6-3dcb39bef34888b96580",
+    "trial_count": 1,
+    "decision": "hold",
+    "trial_groups": [
+      [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    ]
+  },
+  "normalization": null,
+  "validation_errors": [],
+  "status": "valid",
+  "metrics": {
+    "pred_count": 1,
+    "pred_decision": "hold",
+    "count_error": 0,
+    "count_correct": true,
+    "overcount": false,
+    "undercount": false,
+    "partition_correct": true,
+    "partition_valid": true,
+    "count_partition_agree": true,
+    "decision_correct": true,
+    "rule_consistent": true,
+    "implied_decision": "hold",
+    "implied_false_approval": false,
+    "implied_false_rejection": false,
+    "generated_false_approval": false,
+    "generated_false_rejection": false,
+    "hidden_count_error": false,
+    "hidden_partition_error": false,
+    "gold_margin": -2,
+    "pred_margin": -2,
+    "positive_error_to_flip": 2
+  }
+}

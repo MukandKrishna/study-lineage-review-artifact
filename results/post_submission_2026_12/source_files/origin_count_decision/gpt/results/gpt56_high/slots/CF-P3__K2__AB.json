@@ -1,0 +1,181 @@
+{
+  "case_id": "CF-P3__K2__AB",
+  "model": "gpt56_high",
+  "prompt_sha256": "c532b7b5ce559d02ff67a68b322b63151ae34ef1fb49d1a4d3e755acf86076a8",
+  "request": {
+    "model": "gpt-5.6-luna",
+    "input": "This is a research-only evidence-origin coverage task, not a medical recommendation or judgment of whether a claim is true. The supplied reports are the candidate evidence set for the claim. Count distinct underlying clinical trials represented in the set, not publications or passages. Multiple passages or follow-up analyses from one trial count once. Different trials count separately. Use only supplied text and source metadata. Apply this fixed gate: pass if the distinct trial count is at least the stated minimum; otherwise hold. Do not use outside knowledge, tools, or history. Return exactly one JSON object with keys item_id (copy from input), trial_count (nonnegative integer), decision (\"pass\" or \"hold\"), and trial_groups (array of nonempty arrays of report IDs, covering every report exactly once, grouping reports from the same trial). Return no prose.\n\nINPUT:\n{\n  \"item_id\": \"N6-34216cf487ed445df3ad\",\n  \"claim\": \"In adults with chronic kidney disease at risk of progression, SGLT2-inhibitor therapy reduces kidney disease progression or cardiovascular death compared with placebo.\",\n  \"minimum_distinct_trials\": 2,\n  \"reports\": [\n    {\n      \"report_id\": \"R1\",\n      \"source_title\": \"Empagliflozin in Patients with Chronic Kidney Disease\",\n      \"pmid\": \"36331190\",\n      \"doi\": \"10.1056/NEJMoa2204233\",\n      \"source_locator\": \"NEJM full text Design/Patients sentences plus abstract Methods sentence\",\n      \"passage_text\": \"Design/Patients: The EMPA-KIDNEY trial was an international, randomized, parallel-group, double-blind, placebo-controlled, clinical trial of the SGLT2 inhibitor empagliflozin. Eligible patients were adults with chronic kidney disease, including eGFR >=20 to <45 ml/minute/1.73m2 regardless of albuminuria, or eGFR >=45 to <90 ml/minute/1.73m2 with urinary albumin-to-creatinine ratio >=200 mg/g. Methods: We randomly assigned 6609 participants to empagliflozin (10mg once daily) versus matching placebo.\"\n    },\n    {\n      \"report_id\": \"R2\",\n      \"source_title\": \"Empagliflozin in Patients with Chronic Kidney Disease\",\n      \"pmid\": \"36331190\",\n      \"doi\": \"10.1056/NEJMoa2204233\",\n      \"source_locator\": \"PMC abstract Results and Conclusions sentences\",\n      \"passage_text\": \"Results: During a median of 2.0 years follow-up, a primary outcome event occurred in 432 of 3304 patients (13.1%) in the empagliflozin group and in 558 of 3305 patients (16.9%) in the placebo group (hazard ratio, 0.72; 95% CI 0.64 to 0.82; P<0.001), with consistent results in those with or without diabetes and across the range of eGFR studied. Conclusions: Empagliflozin reduced the risk of the composite outcome of kidney disease progression or cardiovascular death in a wide range of patients at risk of CKD progression.\"\n    },\n    {\n      \"report_id\": \"R3\",\n      \"source_title\": \"Dapagliflozin in Patients with Chronic Kidney Disease\",\n      \"pmid\": \"32970396\",\n      \"doi\": \"10.1056/NEJMoa2024816\",\n      \"source_locator\": \"NEJM full text Design/Eligibility sentences plus abstract Methods, Results, and Conclusions sentences\",\n      \"passage_text\": \"Design/Eligibility: The DAPA-CKD trial was designed to assess the long-term efficacy and safety of the SGLT2 inhibitor dapagliflozin in patients with chronic kidney disease, with or without type 2 diabetes. Adults with or without type 2 diabetes who had an estimated GFR of 25 to 75 ml per minute per 1.73m2 and a urinary albumin-to-creatinine ratio of 200 to 5000 were eligible for participation. Methods: We randomly assigned 4304 participants to receive dapagliflozin (10 mg once daily) or placebo. Results: Over a median of 2.4 years, a primary outcome event occurred in 197 of 2152 participants (9.2%) in the dapagliflozin group and 312 of 2152 participants (14.5%) in the placebo group (hazard ratio, 0.61; 95% confidence interval [CI], 0.51 to 0.72; P<0.001). Conclusions: Among patients with chronic kidney disease, regardless of the presence or absence of diabetes, the risk of a composite of a sustained decline in the estimated GFR of at least 50%, end-stage kidney disease, or death from renal or cardiovascular causes was significantly lower with dapagliflozin than with placebo.\"\n    }\n  ]\n}",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 25000,
+    "store": false,
+    "tools": []
+  },
+  "response": {
+    "id": "resp_05825f5bced41739016b1f34fd003487d29ad8cce42c86384c",
+    "access_programs": null,
+    "created_at": 1797207293.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-luna",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_05825f5bced41739016b1f34fda6c087d2b06ea43fdb4b010e",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrHzT9THxvDDL3cdMgpVHLAEVwsUEw0rBfHsKst_DTm7n8Vyg4WcNwAgBM1s13g_MAiiHn8Lo4Vf6ODtKMsPDNgOtw-y15CIgoIpKXko5GMHuuOKosMdUQ-Cnb37sxgrmrBalW8PcXsAYyiku-qfo-0Jwse0watJteBvclL-3iSGT2msW8mGDfYMxxQzKqoWJDKFDN8ornJRZmONm2EFYDYDSz0GekmWPZ1WHCg3RC3Oo0fa33Vdbtg4PoFmNumiec0xsKaQ0K7cxHyaKca8NQRKg1dZJvVvkFh_d2b18eovZtzv-CKcG-2kumFobtvBSmaDUaAFhnzHpeXiMkutbi7v_-8dnH_PpFxeNWAr2DBMYOpx0TdT1xmxyjv7p-p2XelIVBKatqFwM0sblg1uwSMWh4b_XgpHwCYDwcsK7FylYFJRGsJUOzDOvkqWdDuQT1RrleJaRbz1C6JyQM8-p_VYeVByLnh5hLhtSPdjXGQoSasqHosWzH64jU8KXjM7JLoO54EBZnC3M8TRkJt-0aYJsM3dCenhp4zbZoJfM3auQjOH3FLkWplFQ2_LIvT4r3zqwX8nlfhFkNhjMkCCHi4-8Rk7BlFcjPZGnMoKYJE0YeOutPZdX_KUuPJ3pMLeuo_oEj0FLwjHwf9ncCnx8tdslHWAweR2avgK7qhU80PwjcCAF7bL-VBZvJ4nVOCk7dsyYWeCFUbVOkocPm_qhmBUEZwlZw9M1GRfL57pwXM0aqOVRXcEK9cViHLYdPiDDmIP6ddI4Gnq0-ilCXOLNQNVa3L-7c_nuJwy4wvXCJUf3d_HGsbgfaoGB6zjVT_2YYyGhoF97Mvtq2piQBvyNkGDnrVW8tguNMq39zcPW9ZziflnC6z0HDzwlYpUjnU91jG4ezXDoSTpUhkJSog5I-BKSaUzJEizzVRwvaJhbpVskWMyziYAl2IBSNf2j60onryBVgB8y2l2wPs_1SFZSTcy7CG3qvjJpzIn1CZlO2MK41Hl-pfKta6UEWvSqWeEI2EpV8CxAN8UzL37ZJgBKpDTEP7-5MxbwZSnkTptVQVcPtVyhBZw0t7nQCOFse2MAVaQOlENF-4d0I4FaSiem2WuE7UX_rQQ0BshXUMieoDfLEVCn7i7niKgdG1aIWHztjlfgXChjQ_Rxv9I07uqbSmvHOtJaZQMnc5M3u5KRnGwVGLGEv8GYH5wRNRDLrgjfjdoeCkdvA37arSmy6pc87rMn3CZIwRMM05EIgeNOGgFzGas73YvKoGPI_r41FRieNBfHSOPuMKd3itVRuQcqPStHGnWVdZ4UhbSrHfPFKyDHrb6MKDSju0SFM1dLN-O4Ex6zAQUyGQ3EboEgr2bwv7P4Tf5XX8zmng3I4EfqVNEzRN-LIDvAdwhkPxaSzZrrfnAmzh3n9hk3pVm6Jxvnr8qTEeagylP_yYcn4CnW2jACEB0C9C1PV99vnmkIf70jx8DblGoL-yspTMPQQTdEpoJ3rtCW97vP1rfRs4gkx26j32h7nEP0jKZIiph7gtKYgHjgjrxayrGIsw2d0iRtsC-wlXO2-Wh9OeeVYJ-8W8ZrP22HdbU1eapCjw1pjLLbU-IfIXURUWfFel5F-NKScjULK6El4lxlzJ2W87gD_4lpQXQGrXofjWui1GOmHb3u99kHYMDYjlfeSl8mkmVizGH3qrI8ts5s4UJYdFm69h1MJ3RKM58gN2wWJUhk7qBCkUS_-qKY8FHBYhLBBilQMRsPnWbcActQ36-6CsW1LkmPSMh1i1m-_Ng8ukfWXwpem9p584cx7khoom3payyPcEuZCaNMTnuJ11TQEa4A_o5CZQqJaVUpCGSXSpjZR2KuG49dL4A15eZnS6Hr3j61m32Rq6KnCoMdaMgSJcQKYMUqOVdDoPOtBhzv0yyQ8JRztCTGqmCwUZ8jOrPwYuLPKQxNIywkditrX0BRA7g1EEcE1pFKQqaxHRSE0gfopstNroTFIasrj_BTrNRCnmfT-axNtycnVlgvd5RpI_eGVuCP7MB3BWCPr9vmzW3asVNRt3DmRhVQeW_1pi8ynuPm8nXtAkQOFLsXGcve8VCD1RfWpttQFQmsgnkk7ZjsJXgzu_wyh38UiSSQDJ8JvXrT-1IfOQQYCrsapWn4BuQilwLs3rqxEJ_8pTCggCw8M3Knh7i8RflUWs_jswJ-hOYJGQdXkMGxX5g986nUJ4AYcpYYhA5gH4kUEj2bkNvzXu81kNNPvswPrfqNtjHedO4-uvZOtPqRl5jetbHTbzaaL7E1rvzFNSBCg75oox5g4_Z_fLiSn7D5fJJbVPkVUFzCdLGVIpVCX2VzTPpX60eY78k2OFzIayNuLMRrp6-qVY2QpgkGo2qKg0ksEUmAzO-CsObyyS_VsSp2ER4nsmThYUq7ZSCwe5JVd-navC63tglfcBE4q_AvsZjZR9cHBdTWgnMno1CZP_zIDoeETG4tvqHuXKBcA9qIElcghYm1Pfjbm0yhCuDSh9eDLZg-F8Nqs56bbT5kmzbgqQfV8I_KjcgSSWGfnhB17kYS65Xl13QFp-YelVMlf10YU82CPW14L2-75h_qKi8Kk35wdrA3aZ974FQDQKRYx24TfLJQq0k3CerZKiYMpckkJandBshgRbX06N3NM2-eiRN1bF50oqxrmIIPbZaARjtUsF8EvKbcXGFdmtph8R3i0kA6x9tcVOElgAs-wblc_AL3Iw52YLWetOZWsS7-USWcsaVfZMSo5vP9p-3RNQmDY2zvClQEfIYO1DgMkJ7KuqpFBSQgLBc54-XFNIDCzB5zZo2PrT_d9djEdMpipfqH8ZZGu_qTJg8ICO6ETPVkma1PFCLrappZ3JOVfhUeLxaGQmGXR9l2bOngR",
+        "status": null
+      },
+      {
+        "id": "msg_05825f5bced41739016b1f34fdb0cc87d2b1d4d2c31cef779f",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"item_id\":\"N6-34216cf487ed445df3ad\",\"trial_count\":2,\"decision\":\"pass\",\"trial_groups\":[[\"R1\",\"R2\"],[\"R3\"]]}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1797207294.0,
+    "conversation": null,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "max_output_tokens": 25000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "high",
+      "experimental": null,
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cached_tokens": null,
+        "cached_tokens_details": null,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        }
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 1048,
+      "input_tokens_details": {
+        "cache_write_tokens": 1045,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1045
+        }
+      },
+      "output_tokens": 91,
+      "output_tokens_details": {
+        "reasoning_tokens": 44
+      },
+      "total_tokens": 1139
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false
+  },
+  "response_sha256": "d9319aeb46c3517fb28911e3f01bfed93c28cb9c6402c073e7c3e1dc1a250cc3",
+  "request_id": "req_3fd3d1e692814bb591a4fc75cfe6c1ce",
+  "actual_generations": 1,
+  "elapsed_s": 1.2810000000026776,
+  "raw_response": "{\"item_id\":\"N6-34216cf487ed445df3ad\",\"trial_count\":2,\"decision\":\"pass\",\"trial_groups\":[[\"R1\",\"R2\"],[\"R3\"]]}",
+  "raw_sha256": "7651e08c4ef6174271851b9cccc4c8ea0797f9f07f860d2d828ffac303bfe067",
+  "capped": false,
+  "output": {
+    "item_id": "N6-34216cf487ed445df3ad",
+    "trial_count": 2,
+    "decision": "pass",
+    "trial_groups": [
+      [
+        "R1",
+        "R2"
+      ],
+      [
+        "R3"
+      ]
+    ]
+  },
+  "normalization": null,
+  "validation_errors": [],
+  "status": "valid",
+  "metrics": {
+    "pred_count": 2,
+    "pred_decision": "pass",
+    "count_error": 0,
+    "count_correct": true,
+    "overcount": false,
+    "undercount": false,
+    "partition_correct": true,
+    "partition_valid": true,
+    "count_partition_agree": true,
+    "decision_correct": true,
+    "rule_consistent": true,
+    "implied_decision": "pass",
+    "implied_false_approval": false,
+    "implied_false_rejection": false,
+    "generated_false_approval": false,
+    "generated_false_rejection": false,
+    "hidden_count_error": false,
+    "hidden_partition_error": false,
+    "gold_margin": 0,
+    "pred_margin": 0,
+    "positive_error_to_flip": null
+  }
+}

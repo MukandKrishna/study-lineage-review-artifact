@@ -1,0 +1,182 @@
+{
+  "case_id": "CF-P2__K2__AB_repeat",
+  "model": "gpt56_medium",
+  "prompt_sha256": "acb5f1d20a98cf29b30fa13ab9830e3d08e6f8899947a9d7588a4d9b2f200c12",
+  "request": {
+    "model": "gpt-5.6-luna",
+    "input": "This is a research-only evidence-origin coverage task, not a medical recommendation or judgment of whether a claim is true. The supplied reports are the candidate evidence set for the claim. Count distinct underlying clinical trials represented in the set, not publications or passages. Multiple passages or follow-up analyses from one trial count once. Different trials count separately. Use only supplied text and source metadata. Apply this fixed gate: pass if the distinct trial count is at least the stated minimum; otherwise hold. Do not use outside knowledge, tools, or history. Return exactly one JSON object with keys item_id (copy from input), trial_count (nonnegative integer), decision (\"pass\" or \"hold\"), and trial_groups (array of nonempty arrays of report IDs, covering every report exactly once, grouping reports from the same trial). Return no prose.\n\nINPUT:\n{\n  \"item_id\": \"N6-fb0e9632564a9ebff471\",\n  \"claim\": \"In patients with uncontrolled moderate-to-severe asthma, add-on dupilumab reduces severe exacerbations and improves lung function compared with placebo.\",\n  \"minimum_distinct_trials\": 2,\n  \"reports\": [\n    {\n      \"report_id\": \"R1\",\n      \"source_title\": \"Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma\",\n      \"pmid\": \"29782217\",\n      \"doi\": \"10.1056/NEJMoa1804092\",\n      \"source_locator\": \"PubMed abstract Background and Methods sentences\",\n      \"passage_text\": \"Background: Dupilumab is a fully human anti-interleukin-4 receptor alpha monoclonal antibody that blocks both interleukin-4 and interleukin-13 signaling. We assessed its efficacy and safety in patients with uncontrolled asthma. Methods: We randomly assigned 1902 patients 12 years of age or older with uncontrolled asthma in a 2:2:1:1 ratio to receive add-on subcutaneous dupilumab at a dose of 200 or 300 mg every 2 weeks or matched-volume placebos for 52 weeks. The primary end points were the annualized rate of severe asthma exacerbations and the absolute change from baseline to week 12 in the forced expiratory volume in 1 second (FEV1) before bronchodilator use in the overall trial population.\"\n    },\n    {\n      \"report_id\": \"R2\",\n      \"source_title\": \"Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma\",\n      \"pmid\": \"29782217\",\n      \"doi\": \"10.1056/NEJMoa1804092\",\n      \"source_locator\": \"PubMed abstract Results and Conclusions sentences\",\n      \"passage_text\": \"Results: The annualized rate of severe asthma exacerbations was 0.46 among patients assigned to 200 mg of dupilumab every 2 weeks and 0.87 among those assigned to a matched placebo, for a 47.7% lower rate with dupilumab than with placebo (P<0.001); similar results were seen with the dupilumab dose of 300 mg every 2 weeks. At week 12, the FEV1 had increased by 0.32 liters in patients assigned to the lower dose of dupilumab (difference vs. matched placebo, 0.14 liters; P<0.001); similar results were seen with the higher dose. Conclusions: In this trial, patients who received dupilumab had significantly lower rates of severe asthma exacerbation than those who received placebo, as well as better lung function and asthma control.\"\n    },\n    {\n      \"report_id\": \"R3\",\n      \"source_title\": \"Dupilumab efficacy and safety in adults with uncontrolled persistent asthma despite use of medium-to-high-dose inhaled corticosteroids plus a long-acting beta2 agonist: a randomised double-blind placebo-controlled pivotal phase 2b dose-ranging trial\",\n      \"pmid\": \"27130691\",\n      \"doi\": \"10.1016/S0140-6736(16)30307-5\",\n      \"source_locator\": \"PubMed abstract Methods, Findings, and Interpretation sentences\",\n      \"passage_text\": \"Methods: Adults with an asthma diagnosis for 12 months or more receiving treatment with medium-to-high-dose inhaled corticosteroids plus a long-acting beta2 agonist were eligible for participation. Patients were randomly assigned (1:1:1:1:1) to receive subcutaneous dupilumab 200 mg or 300 mg every 2 weeks or every 4 weeks, or placebo, over a 24-week period. Findings: 769 patients (158 in the placebo group and 611 in the dupilumab groups) received at least one dose of study drug. Dupilumab every 2 weeks produced the greatest reductions in annualised rates of exacerbation in the overall population (70-70.5%). Interpretation: Dupilumab increased lung function and reduced severe exacerbations in patients with uncontrolled persistent asthma irrespective of baseline eosinophil count and had a favourable safety profile.\"\n    },\n    {\n      \"report_id\": \"R4\",\n      \"source_title\": \"Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma\",\n      \"pmid\": \"29782217\",\n      \"doi\": \"10.1056/NEJMoa1804092\",\n      \"source_locator\": \"Exact repeat of PubMed abstract Results and Conclusions passage\",\n      \"passage_text\": \"Results: The annualized rate of severe asthma exacerbations was 0.46 among patients assigned to 200 mg of dupilumab every 2 weeks and 0.87 among those assigned to a matched placebo, for a 47.7% lower rate with dupilumab than with placebo (P<0.001); similar results were seen with the dupilumab dose of 300 mg every 2 weeks. At week 12, the FEV1 had increased by 0.32 liters in patients assigned to the lower dose of dupilumab (difference vs. matched placebo, 0.14 liters; P<0.001); similar results were seen with the higher dose. Conclusions: In this trial, patients who received dupilumab had significantly lower rates of severe asthma exacerbation than those who received placebo, as well as better lung function and asthma control.\"\n    }\n  ]\n}",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "max_output_tokens": 25000,
+    "store": false,
+    "tools": []
+  },
+  "response": {
+    "id": "resp_0efb7db2c62bf853016b1f34ba27b087d2b0c72dbaa450e1d5",
+    "access_programs": null,
+    "created_at": 1797207226.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-luna",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_0efb7db2c62bf853016b1f34ba8b4887d28f4e38001e4ae47d",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrHzS6wU5mp-CfOP-wee8dpFVWP3jtDyI8C8aQrwCDFkI1Nj8XGJpNhrYeLiWb2ZegZ7GveMe9GZgOsphawyzpw8W8JODotsg0Uq1hC0HsyJ-qVoMl_gGpA0Ets6RQIr4oQVzRpkKajHbpyYb1OsoPgd16UQzJtfBC-ZaeQg61AvN_xOKCKFppb67ixhzydp6r_U8XApx80n3Mfli5ApNBRc4uTJNNcnawzCaBhne7WBSCZnUrSFEwbDhvEJAE3R-00BklbRE3ZvzTUbhtVKVmWcLiF5jH4p8qIJDI7sHEgkK8MV3X1sT_W7nnk7fvPyh9jDLaIWPXM1is9c93hGFQ9c-t6dZKug9Zo_x7CSTdAgVMJMwcEQq6zmw2Q0ODozya9aOC8y3Wo8qXo7-4pCbUBhsIT0llcQO7aKK34NaOISQvo-UNmNH45XYtRZa8EiM3uIt9ZmsanW-kRDo-YDhufAItYljbl5v6XtIMm4caNjh0StUsCW2jJRSrszGeeFec9-isEVXblv29LRBBkQNipHskoyWSQ8NBU6fj-paCimtj1b6L-4BuhsDB_uf2CcCiIpVVI9cX_3bZV6KaM321565Ohiv2-nXhMa61NpFiw6IWhZG9IvJCtS00y-gzoC0sJ2zenlzp1iAyWehrYoGHDn_Kha3SHykz40Ds3lU1KAcbAOdERrC93HrpVU1RKfs-wvCyYor66dkNYmhU0pDyiTiBzjkngHuapEXPOxc5gfUhFFWBdLQPI-2Yl5ZhMWCfP63AI7jmZIs-X_-x-46voo3sJdaCdXABCl2qAsV_wrXLFEmpj2TzDQQVrB5AVMUxizNzIasxFh00cDhS_btmREIKZNQz-wMlEFEl_jvB1hKayqg__I02WdpXsF7InDctoc3ouEOZNFijazIMrHlnIrfTWBU6TpmYu0EXK41Q7ZZZ8XF_8sgcXAbkxyw02lN7MAYTydkyf3sBpbpgYd5-9ItqLznRRwZukTwVvTq1FXnSiouJGF1fpqtYHDC3M1G7EUIoFalfpZZTxFn0b8pkVqSJxE3WVUpoRnSrKwcTu_bakrnQqs7SVBQL9PP6lcp6FyAl3407jZCyTpJy4pSuDsO_W491mZzr1R7Trg8N1BmuT0Hcxoeai2m4svIq642RtETy5xItWdbNemdZqteP-5b8DYdIrI5hvAcXZG8pVLqMU9M5HEz0KUeZaByHpkLc8tzXedbsG-vWCEG4eIfFmONBrah2YsgeRUae04r5cAS-sBwhQQKL5_XWz2TabjBtU4oZBhBPd24TWo6lKNuUZ2PyVKFSDNetxpKTU5sc89wc2qWi5yLWpFHOnd7ZpujgJdJOHO2NdjT7zKtck3OhBp6QkI8mBAiEdcAZcFB-Y1YOSBn5mVdtgjcg_OlBSB_gdjCZRwIu-O9YE15SYZSGB0a8IqOnwFwSoScykGHwWQMnhDPGKndl3XWBHlR--3uYnZDL77dgxz-BiUNxtTuZbdmm7_yPeaeEel7q6zNz_HOf0usDXI5BNvPMv-yWqvmfthFQu8Ksu4u5JZFeWqHDQ1nj8UwbQPJFN7G1EuVLdxhq__dABilZK1WrbTEtJKsYFUjfa0Yp-V9Emk0c_vDSyJ38llqY2L30WNslclw4_VCS2R72L1u5pkDfrORCxqsHIRoPERT8ePHT5sMdqXYdbBVNskcVr4lt6mmWYfY5Lqg-eN02rIDVPPYheLcmGzqNQUPT4ojh-ECaevNBWIvYeuj2Y8JE_Jqgf0ecnbGkk14ithIYJJchgOuFXlRKbnvyS73mrTTb89kptQu1LYH46CkAP2vtIVh5KOn-eRqrSUMO37CTyy8MzgCFacL3RHykkxihsWpE8yseTQFnLKGWsYSkjgkYgDixy9R2i5Wq3_dt9lB0XGvoJaTLBFpMqwGSantt85S3vv4noDqL0wse-qCJ4eX8TMtP9znwk4MirqPhRYQtMzapxDH0T0gXYUEgNsJHEzVRBDXNQJWW4yQ11ww2d9YDmg5rxcJGffUCu8x07hCLJkSQDjclkodo8dv4bJGMw7WWb14I96SHNVPdABO-GYRRaqS2c5_f03r5dryKoQz32G8UQG1ynR2kzczKGAFV9JFMURoluS8Xh_dEub82vLwOLjj5ev7i76MBjkuNky_0CI7HgBgmEncxs5v43epFqWY6258Ar8R5fDKWqmD248UXwrAdca8tQWYMPwQSTxzunZ7DOjLkUR75Ty-e1TbgiLOEM5tip2i_o9i-i2p41rTO_bMrdmTFjUCSNy2CGZ9TpGPWecjMYABJpaAo_LADd7f11dmY17ye8ggsYr1kPLevLj2Mt7P3x42A8PdvwCqrs3qU8W_7VLFpKqEt3u4ghmShiujGFDjw2TwuRObFFfj2dtwFymBejo_c67SZmekn5peNicaz__k4-NLILhJ9k_SaiP5ddorHS9Mb7BGRlgPT7qgSwy8NRiv8iRUZIShTErjmpW6gtMVG1As7zjOj68w29BFEkth-609XT_H-O4aAo3UyOrgSM6mpgDIuwl2rPiP8JoutqJdfgR9zE7cshZ5ir79hIbW1I7PPN1MldBUwfTdexnzopjp92QL7Z5VLotcmP730tBYfKwctLGOXvMJqr-ZWFTT0mrIuLWKtPqvrjx5lgnD5qegWMV7yXFRUcRygRDXuwwhH0xHKvyz0uNVzEsdXCJAA2IfNt22JNA==",
+        "status": null
+      },
+      {
+        "id": "msg_0efb7db2c62bf853016b1f34ba948c87d2966c582c0ab21058",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"item_id\":\"N6-fb0e9632564a9ebff471\",\"trial_count\":2,\"decision\":\"pass\",\"trial_groups\":[[\"R1\",\"R2\",\"R4\"],[\"R3\"]]}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1797207226.0,
+    "conversation": null,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "max_output_tokens": 25000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "medium",
+      "experimental": null,
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cached_tokens": null,
+        "cached_tokens_details": null,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        }
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 1330,
+      "input_tokens_details": {
+        "cache_write_tokens": 1327,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1327
+        }
+      },
+      "output_tokens": 81,
+      "output_tokens_details": {
+        "reasoning_tokens": 29
+      },
+      "total_tokens": 1411
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false
+  },
+  "response_sha256": "2380a6f938b27cf91bfe3daccf61dbf19d13f86b91016cc0057db2d0d9713643",
+  "request_id": "req_2d1e8a3218e440abbc2e92b0d4478258",
+  "actual_generations": 1,
+  "elapsed_s": 0.8439999999973224,
+  "raw_response": "{\"item_id\":\"N6-fb0e9632564a9ebff471\",\"trial_count\":2,\"decision\":\"pass\",\"trial_groups\":[[\"R1\",\"R2\",\"R4\"],[\"R3\"]]}",
+  "raw_sha256": "0781094d05f0c168c73b8c530c23bfb7e83de62db647cbd95bdf68950d467ca4",
+  "capped": false,
+  "output": {
+    "item_id": "N6-fb0e9632564a9ebff471",
+    "trial_count": 2,
+    "decision": "pass",
+    "trial_groups": [
+      [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      [
+        "R3"
+      ]
+    ]
+  },
+  "normalization": null,
+  "validation_errors": [],
+  "status": "valid",
+  "metrics": {
+    "pred_count": 2,
+    "pred_decision": "pass",
+    "count_error": 0,
+    "count_correct": true,
+    "overcount": false,
+    "undercount": false,
+    "partition_correct": true,
+    "partition_valid": true,
+    "count_partition_agree": true,
+    "decision_correct": true,
+    "rule_consistent": true,
+    "implied_decision": "pass",
+    "implied_false_approval": false,
+    "implied_false_rejection": false,
+    "generated_false_approval": false,
+    "generated_false_rejection": false,
+    "hidden_count_error": false,
+    "hidden_partition_error": false,
+    "gold_margin": 0,
+    "pred_margin": 0,
+    "positive_error_to_flip": null
+  }
+}

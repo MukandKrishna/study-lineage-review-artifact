@@ -1,0 +1,13 @@
+{
+  "model": "llama",
+  "planned": 60,
+  "status_counts": {
+    "valid": 60
+  },
+  "pilot_terminal": 12,
+  "pilot_valid": 12,
+  "technical_pass": true,
+  "actual_completed_generations": 60,
+  "unresolved_inflight": false,
+  "note": "No extra repetitions. Count, partition and generated decision errors scored separately; invalid outputs never repaired."
+}

@@ -1,0 +1,178 @@
+{
+  "case_id": "CF-P3__K2__A",
+  "model": "gpt56_high",
+  "prompt_sha256": "f2f9bbd148837b803ad294c008d1e191ad8ef6f6be6f93f0cd63eef60670b1a5",
+  "request": {
+    "model": "gpt-5.6-luna",
+    "input": "This is a research-only evidence-origin coverage task, not a medical recommendation or judgment of whether a claim is true. The supplied reports are the candidate evidence set for the claim. Count distinct underlying clinical trials represented in the set, not publications or passages. Multiple passages or follow-up analyses from one trial count once. Different trials count separately. Use only supplied text and source metadata. Apply this fixed gate: pass if the distinct trial count is at least the stated minimum; otherwise hold. Do not use outside knowledge, tools, or history. Return exactly one JSON object with keys item_id (copy from input), trial_count (nonnegative integer), decision (\"pass\" or \"hold\"), and trial_groups (array of nonempty arrays of report IDs, covering every report exactly once, grouping reports from the same trial). Return no prose.\n\nINPUT:\n{\n  \"item_id\": \"N6-75328d201187a12643f0\",\n  \"claim\": \"In adults with chronic kidney disease at risk of progression, SGLT2-inhibitor therapy reduces kidney disease progression or cardiovascular death compared with placebo.\",\n  \"minimum_distinct_trials\": 2,\n  \"reports\": [\n    {\n      \"report_id\": \"R1\",\n      \"source_title\": \"Empagliflozin in Patients with Chronic Kidney Disease\",\n      \"pmid\": \"36331190\",\n      \"doi\": \"10.1056/NEJMoa2204233\",\n      \"source_locator\": \"NEJM full text Design/Patients sentences plus abstract Methods sentence\",\n      \"passage_text\": \"Design/Patients: The EMPA-KIDNEY trial was an international, randomized, parallel-group, double-blind, placebo-controlled, clinical trial of the SGLT2 inhibitor empagliflozin. Eligible patients were adults with chronic kidney disease, including eGFR >=20 to <45 ml/minute/1.73m2 regardless of albuminuria, or eGFR >=45 to <90 ml/minute/1.73m2 with urinary albumin-to-creatinine ratio >=200 mg/g. Methods: We randomly assigned 6609 participants to empagliflozin (10mg once daily) versus matching placebo.\"\n    },\n    {\n      \"report_id\": \"R2\",\n      \"source_title\": \"Empagliflozin in Patients with Chronic Kidney Disease\",\n      \"pmid\": \"36331190\",\n      \"doi\": \"10.1056/NEJMoa2204233\",\n      \"source_locator\": \"PMC abstract Results and Conclusions sentences\",\n      \"passage_text\": \"Results: During a median of 2.0 years follow-up, a primary outcome event occurred in 432 of 3304 patients (13.1%) in the empagliflozin group and in 558 of 3305 patients (16.9%) in the placebo group (hazard ratio, 0.72; 95% CI 0.64 to 0.82; P<0.001), with consistent results in those with or without diabetes and across the range of eGFR studied. Conclusions: Empagliflozin reduced the risk of the composite outcome of kidney disease progression or cardiovascular death in a wide range of patients at risk of CKD progression.\"\n    }\n  ]\n}",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 25000,
+    "store": false,
+    "tools": []
+  },
+  "response": {
+    "id": "resp_030a91ed09a6b4d5016b1f34f9eb7487d29c07446e00cb8f06",
+    "access_programs": null,
+    "created_at": 1797207290.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-luna",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_030a91ed09a6b4d5016b1f34fa540087d292bec47066b01b0e",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrHzT6pCo4cKLk1x9n7Rhg9wEdiHRaM_IBGdEePnLMIoMSPi5jy4aN7brmbSVHm58rm7kFh63i3ac_3wSyU29LUUZvBOzXIHuLsac5j7UPKSiyb2KJ2OepJxFVavQ7JafXQEADwAYBzPPyTl4JnKBKBZGOy8W6SoRx8I_xZWde7ir74TpAbTVFJlTGHKoo9Sg99qESV1FlNuZfnmrpSNd2epDaTMJ-gFifQdemNMsaLIR3QYacYtkebY4WEbJvMSNeJJkCNXNcbIk6pDglVnCKH4V_qAnQdotzym8sS5koGgrLHLpQfSAnXKJD3HDtf9yR__5ZVnvsfeZ3If9YpazMd1ecASJxdN27NWUa7D72PgBLwGbwsn5_J4nVl_ykMT5zACtNJouBcTCUiBdCNNEC3ibV3_Bthenx7CDFibu8h-RP2efcIz9WR6xcQIUUZRUrs4UTydGRzb0NZs60y85IKJefO2GWz4si03pQ8_qil-nnAQ1JjsGPwmQPC8jpaNyfw-VPPjkle-r3AZYiuy5kPVS-1QXO7XdvuGtA2DXs8UD_hmaAf3m3pj3zbSyrY_6g6WLV5NSN1pye6OWHKXjimG2VrrKgIGKk_Vi9-Bloh7DMmb8Kp8Ce210ODb-zwpt6ENA0pWF3EBQmpQVITy9senTIMSInuXKJUAZj_G7hbbZNeuTuM38z4XEGKV-W1M7KxQn1jEzctXxtOY4wN_Ert1K66wy7xbcgQEzThqaGC4HazxPkgUtMJWPmfqTH4O3eUKa8cY4L8M8y07IQGYYam10OtU6EI3Je6ot93gmqolidDMUCHIf6cHpP1qxW_zHkRLse5oYeie5EZ8UdNqOdPVW3QoOqMWMbZ7Mf-4PWeudysWbusTZowXiQIwBeBK4Q7mFNWQbFN946okDzENnK1xSlwUdVLtGSrAt2Gw_D9IGrrIGScMRNIzaxTHalSzm2RwAPrgD4MXO_yu78cjkbJQC9McRRCuZA5WKTRerE1yDtU5PHudkM2-BUV9hl8EUGyYggS2Mj3jyOc3dVIsBmdmWZsC1DsfsOzvvGrMcP5ElR7UrXx4K4tMaR2L0QFuf7Q9bbddxNwI6vq2WPLgS4cJah_nsdo5OUMOMKdLh32hb3j7uS40Cuj6Y_YWRTq0nN9_yjqAtbu2XS8XXworLUuurN9JFYOkmOfHAgFxWOJ8mgEFNab592kLmN1ObJCSixngnkoljAfQUr3aMSrw6qsJvy8iXFrmCZXajaTt2PwRWWiPS9EGULmlHf2XXA26kYtzUsIfweF92Y12CUjxZub67xUvWPGcR--Fo4pywvGmxpLpmMXw08GFwxTk5ZM1rMjIaCX023QgJgyU8TBs1K_OgxoLLYu28FxG3e-saQHz4zvgZG92-BEfdIZUKfQ5VjoVijVfOSQSHMZyP2VI9yeAA5nEzevWOFUG3_1ZHUaMB30I5jP_g6y4w7mQNmwUGs_MPBRycQj-_kmd1v6Xe0sA39pFpFFkwFmsolSND1j4nlsu6z9Oynfxi6j_6tZNLNFtu4CSUBg_ykOh2dMa2w3tuLEwQxhpj5o7bhX-Ni6yFGjWlnYhGJZQXZcfgXIKL89-5uIsacaq3sHpXMtj2RASA72qdTN-R-HHNSdX5-8lVjYMFrY8NFTcsshjcMkw8GbDSurla2azrr57kyYtAGLHKMykoEVROIIM8HfC-CoikVBItb2-hjCWUDmO7L10mUjN81ippIbu5IeDM7N99NmT9Guixuq7Xhp5ZcDY-QcFat9V6ENd7KX4sERdidixlSeE3wcRMcuSZnwVIf0Dnhfp_mYGuRAFptXWBVJVangAK4Q8AJJ8XAxaQ8BkqyuetnqDhy_SBw3VXDePQ7rxN4E3igOWAAFqk1AN4lh7Ww0QqpsJhxmIbSLsqcBBs0NOG_e0hUiv1lK_g5GA2vINtqR258PWLLgcOdKNtFd5co6C1e1ECjENWBGQPfO5n3-dJsczXN3guJOVbJ7-FkdvAuSzvk78nLtbeL6mpf-0-6ZeE4mJSMwy7AUSeT01x4eFfMZ5safEZJ2ny2tQngcmFa54WNlo3XefQ-LP9-SEYNluaC3Jgj7t8vQvCUo223Fbi1q0Y4eQCN--H0-sXiEmH007UvYwKDfZk8exqoEXPVxoW0tzt40zqTkze_x2p0W-E1nkgXzUUFHEl0UqeU_C-Dyc5MC0hAMeV586eUfd-zvH3utFG-5VBsd-5TgLImrwqNHS8OSgZ3tF27Ema729jZSZmH96mBSOBu9Lvu-YFGFda8IZU8A-ucVFY6ftfnTsXsjyb0qtEBF2jGIpEgYU3pbVYaMonKEuZm-xfwA1Q7wnzUB3JPybomaj7TtirZvt5_4dc_9V3TKx4vcO3-lRlyMUxvY7p8MBajaoz_fc_x9fWV3aGjyECrD61r4wZcLstclUSfiQEFxfc2a6XNTUYt8F40V4QKMfZ5nxSJ42c6VDTamoN7xq8f3aE2aeBApVqePzQxNovhHyU5azaauxgp-hc8J_JzWcJJcRlDv2F8goIqZ-JW6wvXVYjg319o1WcZ42EE6RHdkTWH3ED9fZbCpJdWhY6XJfdWwtok4eaqdmlCYjWl7epc0BO5teygVJkRIVIqU3sy56rwZe9PXfm7o_LPiy36eOmHy8dLBdv3KoaX61jhYLK9ucBIWGRZM9P6xZIo8uybV_YWtsc47aW3Fimo2hzBL5d-tZ5b-XI0G0sBVjfSvFYakPdGWmZMede-IjHC",
+        "status": null
+      },
+      {
+        "id": "msg_030a91ed09a6b4d5016b1f34fa5fe487d28795459ed4edfd3e",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"item_id\":\"N6-75328d201187a12643f0\",\"trial_count\":1,\"decision\":\"hold\",\"trial_groups\":[[\"R1\",\"R2\"]]}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1797207290.0,
+    "conversation": null,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "max_output_tokens": 25000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "high",
+      "experimental": null,
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cached_tokens": null,
+        "cached_tokens_details": null,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        }
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 683,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 75,
+      "output_tokens_details": {
+        "reasoning_tokens": 31
+      },
+      "total_tokens": 758
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false
+  },
+  "response_sha256": "e8ad118e05e1b41c105b2993fe9a606cba1f735a14bb0e8c6430349c9c8abcdc",
+  "request_id": "req_aba8d52a84084572a2129e77260b9f03",
+  "actual_generations": 1,
+  "elapsed_s": 1.0,
+  "raw_response": "{\"item_id\":\"N6-75328d201187a12643f0\",\"trial_count\":1,\"decision\":\"hold\",\"trial_groups\":[[\"R1\",\"R2\"]]}",
+  "raw_sha256": "f5091e6af9cf27b54951686afbef41fe35aa75140a1dc0ed577860c2f93de24a",
+  "capped": false,
+  "output": {
+    "item_id": "N6-75328d201187a12643f0",
+    "trial_count": 1,
+    "decision": "hold",
+    "trial_groups": [
+      [
+        "R1",
+        "R2"
+      ]
+    ]
+  },
+  "normalization": null,
+  "validation_errors": [],
+  "status": "valid",
+  "metrics": {
+    "pred_count": 1,
+    "pred_decision": "hold",
+    "count_error": 0,
+    "count_correct": true,
+    "overcount": false,
+    "undercount": false,
+    "partition_correct": true,
+    "partition_valid": true,
+    "count_partition_agree": true,
+    "decision_correct": true,
+    "rule_consistent": true,
+    "implied_decision": "hold",
+    "implied_false_approval": false,
+    "implied_false_rejection": false,
+    "generated_false_approval": false,
+    "generated_false_rejection": false,
+    "hidden_count_error": false,
+    "hidden_partition_error": false,
+    "gold_margin": -1,
+    "pred_margin": -1,
+    "positive_error_to_flip": 1
+  }
+}

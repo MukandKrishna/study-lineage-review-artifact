@@ -1,0 +1,1 @@
+{"revision_protocol":"n6-origin-gate-v1","seed":20261213,"dtype":"bfloat16","attention":"eager","max_new_tokens":512,"max_context":8192,"do_sample":false,"num_beams":1,"use_model_defaults":false,"runtime_pins":{"torch":"2.8.0+cu128","transformers":"4.57.3","huggingface-hub":"0.36.0","safetensors":"0.6.2"},"pilot_family":"CF-P1","repetitions":1,"thresholds":[3,2]}

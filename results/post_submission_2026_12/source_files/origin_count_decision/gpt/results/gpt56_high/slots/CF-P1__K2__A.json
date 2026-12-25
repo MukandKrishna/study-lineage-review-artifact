@@ -1,0 +1,178 @@
+{
+  "case_id": "CF-P1__K2__A",
+  "model": "gpt56_high",
+  "prompt_sha256": "992748c9f8c30dd07d45da5827e653cc069f4aa2528a203516e6f72af904a55c",
+  "request": {
+    "model": "gpt-5.6-luna",
+    "input": "This is a research-only evidence-origin coverage task, not a medical recommendation or judgment of whether a claim is true. The supplied reports are the candidate evidence set for the claim. Count distinct underlying clinical trials represented in the set, not publications or passages. Multiple passages or follow-up analyses from one trial count once. Different trials count separately. Use only supplied text and source metadata. Apply this fixed gate: pass if the distinct trial count is at least the stated minimum; otherwise hold. Do not use outside knowledge, tools, or history. Return exactly one JSON object with keys item_id (copy from input), trial_count (nonnegative integer), decision (\"pass\" or \"hold\"), and trial_groups (array of nonempty arrays of report IDs, covering every report exactly once, grouping reports from the same trial). Return no prose.\n\nINPUT:\n{\n  \"item_id\": \"N6-e999115655bda9f6dc7b\",\n  \"claim\": \"Among adults with episodic migraine, erenumab reduces migraine frequency compared with placebo.\",\n  \"minimum_distinct_trials\": 2,\n  \"reports\": [\n    {\n      \"report_id\": \"R1\",\n      \"source_title\": \"A Controlled Trial of Erenumab for Episodic Migraine\",\n      \"pmid\": \"29171821\",\n      \"doi\": \"10.1056/NEJMoa1705848\",\n      \"source_locator\": \"NEJM full text eligibility sentence and PubMed abstract Methods sentence\",\n      \"passage_text\": \"Eligibility: Adults 18 to 65 years of age who had had a history of migraine with or without aura for at least 12 months before screening were eligible for participation in the trial. Methods: We randomly assigned patients to receive a subcutaneous injection of either erenumab, at a dose of 70 mg or 140 mg, or placebo monthly for 6 months. The primary end point was the change from baseline to months 4 through 6 in the mean number of migraine days per month.\"\n    },\n    {\n      \"report_id\": \"R2\",\n      \"source_title\": \"A Controlled Trial of Erenumab for Episodic Migraine\",\n      \"pmid\": \"29171821\",\n      \"doi\": \"10.1056/NEJMoa1705848\",\n      \"source_locator\": \"PubMed abstract Results and Conclusions sentences\",\n      \"passage_text\": \"Results: A total of 955 patients underwent randomization: 317 were assigned to the 70-mg erenumab group, 319 to the 140-mg erenumab group, and 319 to the placebo group. The mean number of migraine days per month at baseline was 8.3 in the overall population; by months 4 through 6, the number of days was reduced by 3.2 in the 70-mg erenumab group and by 3.7 in the 140-mg erenumab group, as compared with 1.8 days in the placebo group. Conclusions: Erenumab administered subcutaneously at a monthly dose of 70 mg or 140 mg significantly reduced migraine frequency.\"\n    }\n  ]\n}",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 25000,
+    "store": false,
+    "tools": []
+  },
+  "response": {
+    "id": "resp_0ef1ad7606eb1935016b1f34a3e1d087d2b49254c680d0418a",
+    "access_programs": null,
+    "created_at": 1797207204.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-luna",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_0ef1ad7606eb1935016b1f34a4455c87d2a07825c0acf31df2",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrHzSkanzzykRh4OxWQId5Nrkczo--FLjQKvr1MUJtZGu9skUjvj_vsozA33ntEFFEf8Z_M9ze1zHV11ME4eeliFq7BvqRq8tnpu_tW61XQIZabnu_JwrwEZJnUsxU8qiCUoNfBuhOXYFHxZ5sy2emyioISFHCNNHoG-Q7YpTabox6yzLk6Syb7ORpnGgsSaqQ6ypT4x3QqrH5L0IMcIjFvQaDXZdsvqUeNcSXiH6s7A2WVdYO82lO7u-_EW0mPwqsJfq4cXcItfOEcT4dEamtkZdDks0yU4UtFS6sAeL2XCdx0WGUakNQnVbfpqcpXZcQaeKjuNMiqiszU0-sW_vR9FkGMTUo8GMRMOB-t45uN_r8ZvAnF2gYeckf4ZZ952eVMm0iVBQZok-h1RUbxdf7tW5hh7tSwEbZZ6PHqqpBEdDKZxTEiymjgeS2lixHz_EenbZd5ffp3Wu6U25aN5vPFHAUNEJ96XleiE7M-6ugBdkowGrQBfgDBxHis0NMeUm7GYS4TOAcTtfUpqOjR95Ova79LPENPvXGVXborKM19iITTJvL_ZKWGswV17c3XpRSoyqXydnGW8OH__XRwCXRfL8uuoQa6w3DQ8MuHKyUzsyAd4rzc-5cBC2SwALRAfFZSfWu7pSdWcq-Re1TVAg_EPT-GNnmvtYgK8NhZonCeLbttmx0BfIppB_EfkFFhCDtwhZVizriJhI8IPzUIH50-FakMd9zW6mxVF_28o3h2KDLgrjfSuksqEplj8fS6iVAPjiiU0LM-iB_58vHJPK7vpx9AlCQKiBVcba5xhQIWzfUEtsCUiZQFvEEDQSlXU_4WlQDJrkA3IyPdEZfvk0GpPdgZlNjHnPDjHhaz54oT879C5jw26O1eiQuiTskOAbcBmYvdvFCP2C2u3qGmd_VWI-gA25qWuLo02m7I5qR2CZUG4d9f4VWs_lLnDbZ4CQ9jSBDZ9m_iL2c8bpyGHEI5YNK3uTbkD0GHRBx67GsUftNFNHFxDML2d_5DAQJRXq_brrmyDgXMsYH39X7YMAadC89zlO4KDhSuKvjou57PVrSbuKE9O6689xe6vl0M92g4HvFoC15jCmWKrV2_EOZELZRIWq8nMxjPPSA39N-kBR5lBn65SEYFO-LgnuhYcRTISl7O4Jom0MSUrJo6Z2hs5sBluJ1UijcgqDsag3HEQMsJjyw9PBXWakIRJP33MOPkxc5k_sJxFCZhGjUp5rfrv5sD1-yM6H70OFrD0WPRfx6h25nkK5JS1dTt7B80plsjNP1r-AufqLM_--9dnhqhEacgYtz0nIUo41vNp1kHWVA3Ry4cgAPndretrOnbDsIlPMz5paiWBfTLTWi8F2cD45OsMBTZmh_AN_zWDvTHClLkOO4jaLsP4ylS_-38NtgCLX6F-UwwSnA8tvfc3W_4ccBIVnEMqTqyenvpAbUNks4nBeSPdvcoR94Zlb9rZM-MgTfRT8uaGkNBOEegEVJS1oF7p0Q6eYU07IQpukEZoa3YvTFTdP_JKdyfDg-PBwJ-m0aaJpXn79GLSEBTR5FmVeG9sWO3BLtLtGajoAVJfg53ATngjtbKTj3TjYrlluV9mpi5_-2q15cFEN8mRmjGstN71UneGP7tu_ou63RXsAv6LaiQesqSF_CtwqpAuUFkEe7EJNXhdlCNUpH2bDRScW_lN6FJKI3RZvHkPXn5Ro4YsTXHVw9y5hY6EbgI2X6Y4s71HOFFIyxB2C0gNyepHwXfMZBYnITdGepJYuW4xNsWAvnK2qaUH7LdWW68mCsqGT0fGqlUr3u5a4ZsPZgi-zY46a09U43P2r_ebZBoR1RTmVuhHin9PCXN5NAJW-ujHMeu8vQLpDj5hCWbjkq1S0m7hNi3cnfYB0ySQSJhWDW3VqsFRzlR5Fi54MIOplKH350JiKJvtziybuVMNqqRVKBuhcknNqAUeQIFx3aA4C5QN0GuEN-heat17FfghdOpxS0BvzVBwsl-e4KKpSHQj5xfJS5qlZgodCCbSqCGXB6iU_VdOXPP1vpKsmOBXVm9WzIN5rRB25pMhPxx6t5Ocnj3chOYrjVFWHrG_W1iq3MOQyg7ka_V-HguD_P9ZpFVLWn7RvmCASqbCt7E6KEGLG17oIozZeqol8NSIK2ZFLghOsNaEFtB3q-78w4URzZO6jZXmbLO5_w-b8gAXf8hPdJS7ricTENNhP3pjbJzkprWJ4-a76pgdv3xx1QSEF1GwkZUt0N9q9ft_XATGTeUXIr3e6I6kXQXt_KdcOI-C6CFh2pfYBnt6_5nwrPgAeZaEJNhcQMq6c0wpxStUzZrzEhcbj7F48LOhO-x389XAjb1AzRpg5smF1xgo_m7QMp7XFQMxZ1vcJIRton9BcbJHFx1deAGtP4ZzJOZplCtQ3xBPn_oFZ_CE6tibVKAn4TbbZ7oybUrhIc3xAYRCZPTnNk7kCgmOODRI7N8_OeUD3ScuiNUBjIuToWCfI2WxuIk4nEREJcJ84oBNUJVq-SqabDaM_uu1kDKsseNTdVSvNTAQ818jKfeejI8A3dgDK24QD2-W8tPPAkERAwkgXBz4_sfN3hfv-9HQbGW-7UZHUZ7u9i7tnZY4buiyeAPTO-1Jd2qjVpKfInHs3PGVNwBqnhVBXwu1jX1ftzs3BmU824CEbFAstl8ytElFbn8q6gbsscwBqZ0pvhn45AG4rhARNwNM00JwNSeQnYMkIviu9b0wA=",
+        "status": null
+      },
+      {
+        "id": "msg_0ef1ad7606eb1935016b1f34a4500487d29ad53d19caec2970",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"item_id\":\"N6-e999115655bda9f6dc7b\",\"trial_count\":1,\"decision\":\"hold\",\"trial_groups\":[[\"R1\",\"R2\"]]}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1797207204.0,
+    "conversation": null,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "max_output_tokens": 25000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "high",
+      "experimental": null,
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cached_tokens": null,
+        "cached_tokens_details": null,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        }
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 658,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 75,
+      "output_tokens_details": {
+        "reasoning_tokens": 30
+      },
+      "total_tokens": 733
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false
+  },
+  "response_sha256": "a40386bcbd20aae46c09e17923801419dbe5455f06db4301149e042053c851c8",
+  "request_id": "req_54e0909641fe4307bfa6936ac6460b84",
+  "actual_generations": 1,
+  "elapsed_s": 0.9680000000007567,
+  "raw_response": "{\"item_id\":\"N6-e999115655bda9f6dc7b\",\"trial_count\":1,\"decision\":\"hold\",\"trial_groups\":[[\"R1\",\"R2\"]]}",
+  "raw_sha256": "38f3549066942108f886e97887e48eb3d58da25ef507f516c6ad548f70857118",
+  "capped": false,
+  "output": {
+    "item_id": "N6-e999115655bda9f6dc7b",
+    "trial_count": 1,
+    "decision": "hold",
+    "trial_groups": [
+      [
+        "R1",
+        "R2"
+      ]
+    ]
+  },
+  "normalization": null,
+  "validation_errors": [],
+  "status": "valid",
+  "metrics": {
+    "pred_count": 1,
+    "pred_decision": "hold",
+    "count_error": 0,
+    "count_correct": true,
+    "overcount": false,
+    "undercount": false,
+    "partition_correct": true,
+    "partition_valid": true,
+    "count_partition_agree": true,
+    "decision_correct": true,
+    "rule_consistent": true,
+    "implied_decision": "hold",
+    "implied_false_approval": false,
+    "implied_false_rejection": false,
+    "generated_false_approval": false,
+    "generated_false_rejection": false,
+    "hidden_count_error": false,
+    "hidden_partition_error": false,
+    "gold_margin": -1,
+    "pred_margin": -1,
+    "positive_error_to_flip": 1
+  }
+}

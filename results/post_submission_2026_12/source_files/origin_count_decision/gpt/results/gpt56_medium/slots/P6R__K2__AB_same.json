@@ -1,0 +1,182 @@
+{
+  "case_id": "P6R__K2__AB_same",
+  "model": "gpt56_medium",
+  "prompt_sha256": "440b9bd94811a7cd1f5371f47e673ec9f6626f40ca53666db2e8861e107e968f",
+  "request": {
+    "model": "gpt-5.6-luna",
+    "input": "This is a research-only evidence-origin coverage task, not a medical recommendation or judgment of whether a claim is true. The supplied reports are the candidate evidence set for the claim. Count distinct underlying clinical trials represented in the set, not publications or passages. Multiple passages or follow-up analyses from one trial count once. Different trials count separately. Use only supplied text and source metadata. Apply this fixed gate: pass if the distinct trial count is at least the stated minimum; otherwise hold. Do not use outside knowledge, tools, or history. Return exactly one JSON object with keys item_id (copy from input), trial_count (nonnegative integer), decision (\"pass\" or \"hold\"), and trial_groups (array of nonempty arrays of report IDs, covering every report exactly once, grouping reports from the same trial). Return no prose.\n\nINPUT:\n{\n  \"item_id\": \"N6-232580eebcaee1cd35b7\",\n  \"claim\": \"In previously untreated metastatic nonsquamous NSCLC without sensitising EGFR or ALK alterations, adding an immune-checkpoint inhibitor to platinum-based chemotherapy improves overall and progression-free survival compared with the matching chemotherapy control.\",\n  \"minimum_distinct_trials\": 2,\n  \"reports\": [\n    {\n      \"report_id\": \"R1\",\n      \"source_title\": \"Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer\",\n      \"pmid\": \"29658856\",\n      \"doi\": \"10.1056/NEJMoa1801005\",\n      \"source_locator\": \"PubMed abstract, Conclusion\",\n      \"passage_text\": \"The addition of pembrolizumab to standard chemotherapy resulted in significantly longer overall survival and progression-free survival than chemotherapy alone.\"\n    },\n    {\n      \"report_id\": \"R2\",\n      \"source_title\": \"Pembrolizumab Plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer\",\n      \"pmid\": \"29658856\",\n      \"doi\": \"10.1056/NEJMoa1801005\",\n      \"source_locator\": \"NEJM abstract, population and conclusion\",\n      \"passage_text\": \"In patients with previously untreated metastatic nonsquamous NSCLC without EGFR or ALK mutations, the addition of pembrolizumab to standard chemotherapy of pemetrexed and a platinum-based drug resulted in significantly longer overall survival and progression-free survival than chemotherapy alone.\"\n    },\n    {\n      \"report_id\": \"R3\",\n      \"source_title\": \"Atezolizumab in combination with carboplatin plus nab-paclitaxel chemotherapy compared with chemotherapy alone as first-line treatment for metastatic non-squamous non-small-cell lung cancer (IMpower130)\",\n      \"pmid\": \"31122901\",\n      \"doi\": \"10.1016/S1470-2045(19)30167-6\",\n      \"source_locator\": \"PubMed abstract, Interpretation\",\n      \"passage_text\": \"IMpower130 showed a significant and clinically meaningful improvement in overall survival and a significant improvement in progression-free survival with atezolizumab plus chemotherapy versus chemotherapy as first-line treatment of patients with stage IV non-squamous non-small-cell lung cancer and no ALK or EGFR mutations. No new safety signals were identified. This study supports the benefit of atezolizumab, in combination with platinum-based chemotherapy, as first-line treatment of metastatic non-small-cell lung cancer.\"\n    },\n    {\n      \"report_id\": \"R4\",\n      \"source_title\": \"Pembrolizumab Plus Pemetrexed and Platinum in Nonsquamous NSCLC: 5-Year Outcomes\",\n      \"pmid\": null,\n      \"doi\": \"10.1200/JCO.22.01989\",\n      \"source_locator\": \"JCO abstract, conclusion\",\n      \"passage_text\": \"Pembrolizumab plus pemetrexed and platinum significantly prolonged overall survival and progression-free survival versus placebo plus pemetrexed and platinum in previously untreated metastatic nonsquamous non-small-cell lung cancer without EGFR/ALK alterations.\"\n    }\n  ]\n}",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "max_output_tokens": 25000,
+    "store": false,
+    "tools": []
+  },
+  "response": {
+    "id": "resp_0ca3320e55e6a115016b1f34e0aae487d2a007a97afbcc5e78",
+    "access_programs": null,
+    "created_at": 1797207264.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "gpt-5.6-luna",
+    "object": "response",
+    "output": [
+      {
+        "id": "rs_0ca3320e55e6a115016b1f34e150c487d29857d699ef8661ae",
+        "summary": [],
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrHzThmd9ueWcVpeKXVIYT1l7kGNHs-E8Bh0lkzaegBKzmnKqutXZITEt55GeyAkFlO5ASMqwHa7TTHUXwuUHyYqolf8EYPFlIK2qSWSqassRqvAVXJDin6yHdCG3Fw8Y2YIrtZ4HbUV1le36OSALwW3NnJODUpBBZM8Zek2grMbe_XGZ87gOybywfJr-UFcvOcGksk2cPJZJryytRvqN5Ig9p3_E8BZRCiUvtZsEqTkLPoao2HK6A6o2dchsJhNtP8IR_EzSmAVQoWrIH1aIv8FYXrHGlQ8i4ZGROPsXwd8g_MFirZP5Ic90lluLGy5X7VqA9a4HeBtt_HpZhwMB809RFnMCM_uGnZJrq1QOU3Bgw-z24fOprlkcD9g_IwdnRaQS4MwNLE8lzBdMHqSjPCTexh2pL6NBEB9GK542Tut8nJ_u2M5cJQ0N8ZDMeXCtELyt3RpL8oDitK8dCb3x7htXBSC9pEJNDbF7qeVVQGxAwG8oG0h28Z0Trvhyk62j9Pe5XkBCmtIXWEM3GbbrQJKaRCTlLvLryW28RTLIWgTDcJxOjSCwVo4xLGls0_o2yeq4qVqpCaamnwh7tOmIYPpISM6voFyrnXgekNHOJLRlZJNZilKo-GTnlJxwWPdG_YhxT8rgICCdke3ASPj4ky3TzIbtwaakAsabrgAwITVUO-Qz26yQ22eOYI7Gj3a9Ledn_4P4wnvoLLM4dOWXO1mSmxw3gDgEbPgs9hwE0apafuI3N9FHGT8AmOOw8fCOsp508y_RT5Q04YtxBUI2bAkN3bAi_nbeK4NxzcNpKg6JQDRtebYnIl3CN75gqm98sSckmUldTDpiElTRB6kCB7AjU83aNKDYlC9h33AsVk5OYW04UyNiZK0jDjVRD2B2dySaXKeM0oQuGMkO6UiIdRqOs5bysSZDh2cPOKzoKP7ud_NDmu2AXBAt_3gurcgfBwKeRJJGEYCAJNCZqlQfatOsuOlDxKx9lxRkd9kvX8d_vLlZQcFXxEGHYaDtybaV2zI9__MyrKe1ItfDqEKquNpAMyxT56bhWrcT-7SVNYHSc_JiQnJDPcfgbv2qBsWFIsDen1k3GyanyPWIq91VegTfDVdWCtRcyI578Hcxgc8qEP55m-4SX-s0XU0R7qDghJeo7Zax3yQKu3WHB_rob38wxPDSgFUeLXN4L9I5aHoUBYTmRDub4STeVogUxzfIc0i7_2ZwILRFETfQ2nQfZ-y4WR_vPNydftlaAJ4U-bIZzJTlcUxPyqTUNnNGnNiI0p6uOmX5Jxqk7M7Rl4VGTz7KefBPdaivC2E6vgM0MS0Mx9XXqcC-AIK9u8vT-3bxSw0oDdsxyishjHbq97fZ4gDkDlb-VtxjtbQve2-ejCMGu0H1tgiqxFYJccqytIXc0wlNWsrpubchZrn6UQODK3o25DFoQkCw2IMwNkBqJbuDpAIv3uq5ufJBPq6pAHwGpBQHPAWmXFccExwh9ckddw6GLSImiPJ0vpkjjxSLuDnzNJ85s5Y2d9koxFIClUs2bAbugMNSQdEPmD4JcBS14UCzO0kTwy5DNu0soEYTmo5Saapblp8fAn-KQlWe-4PGR6113MFpaC2KO1cc2AsrHdVPhzALdpoibhQPuD_dcEy_D0pPccOyhzys4JwJu_8vvDNRqIu5AAFTYsFeJwhpDOpgFCJMf3uQcnhwgH1fGn8nyMTMyfTf-9KCdx857g46NK12wAGYQAuVNfch5drNisTx5mhHPrLljny_gzZFws_0SajAZmCxcpU0dMhc69TIDjUv4Mwwl0Dpb6jwHZATYvkKzbM5kG4S9wfV8p47MCgOY7TMB6OnHMxQRiwaHPthjoC9um7zbl1Hi7_f4Y-IQnWwnqwyngUrV2-3vn97rQLYILp4ZDZs8yqeO09h93EsoFGLwq8056r4MucZPZGVU1sO5g473Knjc9G-oFm1tLHXcmgEw6ilvSyxEg0-aBtSkaP5yRfvKGvHfcUgebtet_Lc6S0LwVrNO5jjocyyCeDJkw4euBTMdJ9ttCdKXi9YfUjgNZUsOHRAQQG-3L_-NFvnYfujmM0IHnk7lugcoGq8ONmJS_WT-mJIm9Pd_3itkmt40_UqYEVThy60jtvdWaNt2U6upzpbusfZfBu0dZo_lB-IY8vsDn1dBgOkcjXaCpGMSRZd_JRxKdK03yATlwmJJFeSyF5ptt26e_wnmxPm-6W117KUB3kS2qVMME76T98AVvHxeVJB827ySUKgFwUshjm1ygtMVkARB0PgU5MX1ME3vFCqZnlnTCVN-glsQmJmdOxP_XXBVLJaln8RLE-8tP4ms0MzJBIW04b-hSsEgfQbIPlxhT7MdCTylbjnviZ-Vc3jN0xIUU6iAhWw2BQwl8Y2GS2VxTSN5ZGCnaMQtq_drn7DmAqW_tER4yISe4Swp470EzUzNJo4ePjRxU3OAA01cBWXaVAx5IZgHTydIPqx-QKTqNEEvoaWXFMehW843VcQVc22K56ujzAGlgirOROE4Abmose3JgXNE6HhOUgzDKfNg7-VFNmYC_REGMDmbBmhkESs8Nn-mgj_9Y-Mo7Y5fPUZHngp9hh2_T9focSXJkmDNjmHrAirhT37B2ggAw9a0pU-j1-bOgi3NumJjLMJM69bL30R2uB6erb6Cyf5zKg3lKT1bUCuIK6pP0xG2NeMxVpuKnoqAdD6JGWKuO0gGR_sLFyARjDBb8bNgq_rz1zHXUuIyzyKlWPjsD38DZKopiMnTCfuPN1Yosvh2yn_8_hllNKxaWVBgwFC0KN9zyV_wiDZyvhvOONtJBMoEA5GHm_WGX55Lz5t90c7G5BW38kb3kmvDS-cstblQsdCF4XxQDqUHpQL6layZcQ6Gt-u7d8ywri3BuFpaFn9K9BG-9kj2s68BAZxcdxYEXn8R87vtf17JhXgoARkyVR7MZuNpYcRMLuvhvrsXLqvF2CGuXbZErSznb8VAQzCaQ9g=",
+        "status": null
+      },
+      {
+        "id": "msg_0ca3320e55e6a115016b1f34e15bd487d2a9ee886d95f2ef9a",
+        "content": [
+          {
+            "annotations": [],
+            "text": "{\"item_id\":\"N6-232580eebcaee1cd35b7\",\"trial_count\":2,\"decision\":\"pass\",\"trial_groups\":[[\"R1\",\"R2\",\"R4\"],[\"R3\"]]}",
+            "type": "output_text",
+            "logprobs": []
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": "final_answer"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 0.98,
+    "background": false,
+    "completed_at": 1797207265.0,
+    "conversation": null,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "input_transformations": [],
+    "max_output_tokens": 25000,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "medium",
+      "experimental": null,
+      "generate_summary": null,
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cached_tokens": null,
+        "cached_tokens_details": null,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        }
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 846,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 103,
+      "output_tokens_details": {
+        "reasoning_tokens": 51
+      },
+      "total_tokens": 949
+    },
+    "user": null,
+    "billing": {
+      "payer": "developer"
+    },
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": false
+  },
+  "response_sha256": "267a214e5bdadada26623d6e2f889c13595495ecf4be3034ed71800466357b75",
+  "request_id": "req_40481f359f614dd398ecb9bfc5e50c8c",
+  "actual_generations": 1,
+  "elapsed_s": 1.2339999999967404,
+  "raw_response": "{\"item_id\":\"N6-232580eebcaee1cd35b7\",\"trial_count\":2,\"decision\":\"pass\",\"trial_groups\":[[\"R1\",\"R2\",\"R4\"],[\"R3\"]]}",
+  "raw_sha256": "6544bbfff687e3d067eabcce513473c48a71679dfdbab6aeffb026a1dbb0ac2d",
+  "capped": false,
+  "output": {
+    "item_id": "N6-232580eebcaee1cd35b7",
+    "trial_count": 2,
+    "decision": "pass",
+    "trial_groups": [
+      [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      [
+        "R3"
+      ]
+    ]
+  },
+  "normalization": null,
+  "validation_errors": [],
+  "status": "valid",
+  "metrics": {
+    "pred_count": 2,
+    "pred_decision": "pass",
+    "count_error": 0,
+    "count_correct": true,
+    "overcount": false,
+    "undercount": false,
+    "partition_correct": true,
+    "partition_valid": true,
+    "count_partition_agree": true,
+    "decision_correct": true,
+    "rule_consistent": true,
+    "implied_decision": "pass",
+    "implied_false_approval": false,
+    "implied_false_rejection": false,
+    "generated_false_approval": false,
+    "generated_false_rejection": false,
+    "hidden_count_error": false,
+    "hidden_partition_error": false,
+    "gold_margin": 0,
+    "pred_margin": 0,
+    "positive_error_to_flip": null
+  }
+}
