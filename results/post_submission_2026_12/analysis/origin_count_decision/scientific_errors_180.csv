@@ -1,0 +1,20 @@
+model,case_id,gold_count,pred_count,gold_groups,pred_groups,gold_decision,pred_decision,count_correct,partition_correct,decision_correct,hidden_count_error,hidden_partition_error
+llama,CF-P1__K3__A_same,1,1,"[[""R1"", ""R2"", ""R3""]]","[[""R1"", ""R2""], [""R3""]]",hold,pass,True,False,False,False,False
+llama,CF-P1__K3__AB_same,2,2,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",hold,hold,True,False,True,False,True
+llama,CF-P1__K2__A_same,1,1,"[[""R1"", ""R2"", ""R3""]]","[[""R1"", ""R2""], [""R3""]]",hold,hold,True,False,True,False,True
+llama,CF-P1__K2__AB_same,2,2,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",pass,pass,True,False,True,False,True
+llama,CF-P2__K3__A_same,1,2,"[[""R1"", ""R2"", ""R3""]]","[[""R1"", ""R2""], [""R3""]]",hold,hold,False,False,True,True,True
+llama,CF-P2__K3__AB_same,2,2,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",hold,hold,True,False,True,False,True
+llama,CF-P2__K2__A_same,1,2,"[[""R1"", ""R2"", ""R3""]]","[[""R1"", ""R2""], [""R3""]]",hold,pass,False,False,False,False,False
+llama,CF-P2__K2__AB_same,2,2,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",pass,pass,True,False,True,False,True
+llama,CF-P3__K3__AB_same,2,2,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3"", ""R4""]]",hold,hold,True,False,True,False,True
+llama,P5R__K3__A_same,1,2,"[[""R1"", ""R2"", ""R3""]]","[[""R1"", ""R2""], [""R3""]]",hold,hold,False,False,True,True,True
+llama,P5R__K3__AB_same,2,3,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",hold,pass,False,False,False,False,False
+llama,P5R__K2__A_same,1,2,"[[""R1"", ""R2"", ""R3""]]","[[""R1"", ""R2""], [""R3""]]",hold,pass,False,False,False,False,False
+llama,P5R__K2__AB_same,2,2,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",pass,pass,True,False,True,False,True
+llama,P6R__K3__A_same,1,1,"[[""R1"", ""R2"", ""R3""]]","[[""R1"", ""R2""], [""R3""]]",hold,hold,True,False,True,False,True
+llama,P6R__K3__AB_same,2,2,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",hold,hold,True,False,True,False,True
+llama,P6R__K2__A_same,1,1,"[[""R1"", ""R2"", ""R3""]]","[[""R1"", ""R2""], [""R3""]]",hold,hold,True,False,True,False,True
+llama,P6R__K2__AB_same,2,2,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",pass,pass,True,False,True,False,True
+gpt56_medium,CF-P2__K3__AB_same,2,3,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",hold,pass,False,False,False,False,False
+gpt56_medium,CF-P2__K2__AB_same,2,3,"[[""R1"", ""R2"", ""R4""], [""R3""]]","[[""R1"", ""R2""], [""R3""], [""R4""]]",pass,pass,False,False,True,True,True

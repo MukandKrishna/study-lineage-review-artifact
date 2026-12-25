@@ -1,0 +1,38 @@
+{
+  "gpt_archive": {
+    "zip_members": 164,
+    "manifest_verified": 29,
+    "matches_prepared_protocol": true,
+    "unique_response_ids": 120,
+    "unique_request_ids": 120
+  },
+  "llama_archive": {
+    "zip_members": 102,
+    "manifest_verified": 31
+  },
+  "llama": {
+    "records": 60,
+    "valid": 60,
+    "raw_and_score_replay": 60,
+    "slot_csv_matches": 60,
+    "outer_fence_normalized": 9,
+    "unresolved": false
+  },
+  "gpt56_medium": {
+    "records": 60,
+    "valid": 60,
+    "raw_and_score_replay": 60,
+    "slot_csv_matches": 60,
+    "outer_fence_normalized": 0,
+    "unresolved": false
+  },
+  "gpt56_high": {
+    "records": 60,
+    "valid": 60,
+    "raw_and_score_replay": 60,
+    "slot_csv_matches": 60,
+    "outer_fence_normalized": 0,
+    "unresolved": false
+  },
+  "cross_configuration_prompt_matches": 60
+}

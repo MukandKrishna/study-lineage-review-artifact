@@ -1,0 +1,3 @@
+model,input_tokens,output_tokens,total_tokens,reasoning_tokens,cache_write_tokens,cached_tokens,mean_elapsed_s,median_elapsed_s
+gpt56_medium,54579,5251,59830,2310,21599,0,1.2604,1.047
+gpt56_high,54579,6508,61087,3569,21599,0,1.3112,1.2575

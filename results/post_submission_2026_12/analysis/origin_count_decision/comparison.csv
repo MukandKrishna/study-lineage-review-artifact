@@ -1,0 +1,6 @@
+model,planned,valid,count_correct,partition_correct,decision_correct,generated_false_approval,generated_false_rejection,hidden_count_error,hidden_partition_error,K3_away_false_approval,K3_near_false_approval,K3_near_new_false_approval,source
+Qwen3-4B,60,60,50,47,55,5,0,5,8,0,2,2,13 December verified tracker (raw archive unavailable here)
+MedGemma-27B,60,60,48,44,50,10,0,2,8,0,4,2,13 December verified tracker (raw archive unavailable here)
+llama,60,60,55,43,56,4,0,2,13,1,1,1,current raw archive replay
+gpt56_medium,60,60,58,58,59,1,0,1,1,0,1,1,current raw archive replay
+gpt56_high,60,60,60,60,60,0,0,0,0,0,0,0,current raw archive replay
